@@ -1,0 +1,16 @@
+weibull                  rmse       mae  coverage
+model                                    
+exponential  0.099691  0.075431  0.936508
+weibull      0.081312  0.062965  1.000000 weights threshold      call     lo  median     hi  below_4  above_256  longest_including_ties
+  equal       0.5      Flat  89.52  104.48 120.36      0.0        0.0                    0.00
+  equal       0.5 Modulated 125.97  147.04 173.12      0.0        0.0                    0.23
+  equal       0.5 Two-voice 134.12  160.00 193.16      0.0        0.0                    0.77
+  equal       0.6      Flat  60.16   73.01  86.77      0.0        0.0                    0.00
+  equal       0.6 Modulated  86.70  104.15 123.51      0.0        0.0                    0.45
+  equal       0.6 Two-voice  84.97  105.17 128.38      0.0        0.0                    0.55
+  equal       0.7      Flat  31.77   41.91  53.36      0.0        0.0                    0.00
+  equal       0.7 Modulated  47.48   61.95  77.02      0.0        0.0                    0.88
+  equal       0.7 Two-voice  34.10   50.97  68.29      0.0        0.0                    0.12
+  equal      half      Flat 117.36  136.20 156.32      0.0        0.0                    0.00
+  equal      half Modulated 159.92  186.99 223.50      0.0        0.0                    0.07
+  equal      half Two-voice 186.57  224.24 276.37      0.0        0.1                    0.93

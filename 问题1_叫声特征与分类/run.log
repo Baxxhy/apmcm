@@ -1,0 +1,3 @@
+/root/Baxxhy/project/apmcm/问题1_叫声特征与分类/analysis.py:78: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  fs,v=wavfile.read(file);v=v.astype(float)
+invalid quartiles 0 nonpositive 0

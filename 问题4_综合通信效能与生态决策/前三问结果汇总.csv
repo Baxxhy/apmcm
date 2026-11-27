@@ -1,0 +1,26 @@
+question,measure,stratum,estimate,unit,source_file
+1,Holm omnibus p,F01,0.0826829704935664,p,kw.csv
+1,Holm omnibus p,Fpeak,0.0194357350074885,p,kw.csv
+1,two-voice recall,repeated RF,0.0277777777777777,probability,validation.csv
+2,fidelity crossing 0.5,Flat,104.47532653808594,m,ranges.csv
+2,fidelity crossing 0.5,Modulated,147.04367065429688,m,ranges.csv
+2,fidelity crossing 0.5,Two-voice,160.00482177734375,m,ranges.csv
+2,fidelity crossing 0.7,Flat,41.91166687011719,m,ranges.csv
+2,fidelity crossing 0.7,Modulated,61.95084381103516,m,ranges.csv
+2,fidelity crossing 0.7,Two-voice,50.96881866455078,m,ranges.csv
+3,paired natural-control risk difference,ResponseYesNo,0.5179856115107914,probability difference,paired_bootstrap.csv
+3,paired natural-control risk difference,HeadsUpYesNo,0.302158273381295,probability difference,paired_bootstrap.csv
+3,paired natural-control risk difference,VocalYesNo,0.5107913669064749,probability difference,paired_bootstrap.csv
+3,paired natural-control risk difference,ApproachYesNo,0.1654676258992805,probability difference,paired_bootstrap.csv
+3,conditional median latency,control HeadsUp,1.454446114556645,s,latency.csv
+3,conditional median latency,control Vocal,5.563891133182249,s,latency.csv
+3,conditional median latency,control Approach,,s,latency.csv
+3,conditional median latency,flat HeadsUp,1.7760970269438396,s,latency.csv
+3,conditional median latency,flat Vocal,3.3659489097270363,s,latency.csv
+3,conditional median latency,flat Approach,12.666196009142377,s,latency.csv
+3,conditional median latency,mod HeadsUp,1.807145208721399,s,latency.csv
+3,conditional median latency,mod Vocal,2.889862421693957,s,latency.csv
+3,conditional median latency,mod Approach,12.209495616365851,s,latency.csv
+3,conditional median latency,tv HeadsUp,1.967944432886215,s,latency.csv
+3,conditional median latency,tv Vocal,3.89389569680386,s,latency.csv
+3,conditional median latency,tv Approach,11.692069017768354,s,latency.csv

@@ -1,0 +1,528 @@
+01:46:51 - cmdstanpy - INFO - compiling stan file /root/Baxxhy/project/apmcm/问题2_信号衰减与有效通信距离/decay.stan to exe file /root/Baxxhy/project/apmcm/问题2_信号衰减与有效通信距离/decay
+01:47:06 - cmdstanpy - INFO - compiled model executable: /root/Baxxhy/project/apmcm/问题2_信号衰减与有效通信距离/decay
+01:47:06 - cmdstanpy - INFO - CmdStan start processing
+01:47:06 - cmdstanpy - INFO - Chain [1] start processing
+01:47:06 - cmdstanpy - INFO - Chain [2] start processing
+01:47:06 - cmdstanpy - INFO - Chain [3] start processing
+01:47:06 - cmdstanpy - INFO - Chain [4] start processing
+01:47:07 - cmdstanpy - INFO - Chain [4] done processing
+01:47:07 - cmdstanpy - INFO - Chain [1] done processing
+01:47:08 - cmdstanpy - INFO - Chain [3] done processing
+01:47:08 - cmdstanpy - INFO - Chain [2] done processing
+01:47:08 - cmdstanpy - WARNING - Non-fatal error during sampling:
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Consider re-running with show_console=True if the above output is unclear!
+/tmp/apmcm-arviz/arviz/stats/stats.py:1667: UserWarning: For one or more samples the posterior variance of the log predictive densities exceeds 0.4. This could be indication of WAIC starting to fail. 
+See http://arxiv.org/abs/1507.04544 for details
+  warnings.warn(
+01:47:09 - cmdstanpy - INFO - CmdStan start processing
+01:47:09 - cmdstanpy - INFO - Chain [1] start processing
+01:47:09 - cmdstanpy - INFO - Chain [2] start processing
+01:47:09 - cmdstanpy - INFO - Chain [3] start processing
+01:47:09 - cmdstanpy - INFO - Chain [4] start processing
+01:47:11 - cmdstanpy - INFO - Chain [2] done processing
+01:47:11 - cmdstanpy - INFO - Chain [3] done processing
+01:47:11 - cmdstanpy - INFO - Chain [4] done processing
+01:47:11 - cmdstanpy - INFO - Chain [1] done processing
+01:47:11 - cmdstanpy - WARNING - Non-fatal error during sampling:
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Consider re-running with show_console=True if the above output is unclear!
+01:47:12 - cmdstanpy - INFO - CmdStan start processing
+01:47:12 - cmdstanpy - INFO - Chain [1] start processing
+01:47:12 - cmdstanpy - INFO - Chain [2] start processing
+01:47:12 - cmdstanpy - INFO - Chain [3] start processing
+01:47:12 - cmdstanpy - INFO - Chain [4] start processing
+01:47:14 - cmdstanpy - INFO - Chain [2] done processing
+01:47:14 - cmdstanpy - INFO - Chain [4] done processing
+01:47:14 - cmdstanpy - INFO - Chain [3] done processing
+01:47:14 - cmdstanpy - INFO - Chain [1] done processing
+01:47:14 - cmdstanpy - WARNING - Non-fatal error during sampling:
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Consider re-running with show_console=True if the above output is unclear!
+01:47:15 - cmdstanpy - INFO - CmdStan start processing
+01:47:15 - cmdstanpy - INFO - Chain [1] start processing
+01:47:15 - cmdstanpy - INFO - Chain [2] start processing
+01:47:15 - cmdstanpy - INFO - Chain [3] start processing
+01:47:15 - cmdstanpy - INFO - Chain [4] start processing
+01:47:16 - cmdstanpy - INFO - Chain [3] done processing
+01:47:17 - cmdstanpy - INFO - Chain [2] done processing
+01:47:17 - cmdstanpy - INFO - Chain [1] done processing
+01:47:17 - cmdstanpy - INFO - Chain [4] done processing
+01:47:17 - cmdstanpy - WARNING - Non-fatal error during sampling:
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Consider re-running with show_console=True if the above output is unclear!
+01:47:18 - cmdstanpy - INFO - CmdStan start processing
+01:47:18 - cmdstanpy - INFO - Chain [1] start processing
+01:47:18 - cmdstanpy - INFO - Chain [2] start processing
+01:47:18 - cmdstanpy - INFO - Chain [3] start processing
+01:47:18 - cmdstanpy - INFO - Chain [4] start processing
+01:47:19 - cmdstanpy - INFO - Chain [1] done processing
+01:47:19 - cmdstanpy - INFO - Chain [3] done processing
+01:47:19 - cmdstanpy - INFO - Chain [4] done processing
+01:47:19 - cmdstanpy - INFO - Chain [2] done processing
+01:47:19 - cmdstanpy - WARNING - Non-fatal error during sampling:
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Consider re-running with show_console=True if the above output is unclear!
+01:47:20 - cmdstanpy - INFO - CmdStan start processing
+01:47:20 - cmdstanpy - INFO - Chain [1] start processing
+01:47:20 - cmdstanpy - INFO - Chain [2] start processing
+01:47:20 - cmdstanpy - INFO - Chain [3] start processing
+01:47:20 - cmdstanpy - INFO - Chain [4] start processing
+01:47:22 - cmdstanpy - INFO - Chain [3] done processing
+01:47:22 - cmdstanpy - INFO - Chain [4] done processing
+01:47:22 - cmdstanpy - INFO - Chain [1] done processing
+01:47:22 - cmdstanpy - INFO - Chain [2] done processing
+01:47:22 - cmdstanpy - WARNING - Non-fatal error during sampling:
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Consider re-running with show_console=True if the above output is unclear!
+01:47:23 - cmdstanpy - INFO - CmdStan start processing
+01:47:23 - cmdstanpy - INFO - Chain [1] start processing
+01:47:23 - cmdstanpy - INFO - Chain [2] start processing
+01:47:23 - cmdstanpy - INFO - Chain [3] start processing
+01:47:23 - cmdstanpy - INFO - Chain [4] start processing
+01:47:25 - cmdstanpy - INFO - Chain [3] done processing
+01:47:25 - cmdstanpy - INFO - Chain [1] done processing
+01:47:25 - cmdstanpy - INFO - Chain [4] done processing
+01:47:25 - cmdstanpy - INFO - Chain [2] done processing
+01:47:25 - cmdstanpy - WARNING - Non-fatal error during sampling:
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Consider re-running with show_console=True if the above output is unclear!
+01:47:26 - cmdstanpy - INFO - CmdStan start processing
+01:47:26 - cmdstanpy - INFO - Chain [1] start processing
+01:47:26 - cmdstanpy - INFO - Chain [2] start processing
+01:47:26 - cmdstanpy - INFO - Chain [3] start processing
+01:47:26 - cmdstanpy - INFO - Chain [4] start processing
+01:47:27 - cmdstanpy - INFO - Chain [2] done processing
+01:47:28 - cmdstanpy - INFO - Chain [4] done processing
+01:47:28 - cmdstanpy - INFO - Chain [1] done processing
+01:47:28 - cmdstanpy - INFO - Chain [3] done processing
+01:47:28 - cmdstanpy - WARNING - Non-fatal error during sampling:
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Consider re-running with show_console=True if the above output is unclear!
+01:47:29 - cmdstanpy - INFO - CmdStan start processing
+01:47:29 - cmdstanpy - INFO - Chain [1] start processing
+01:47:29 - cmdstanpy - INFO - Chain [2] start processing
+01:47:29 - cmdstanpy - INFO - Chain [3] start processing
+01:47:29 - cmdstanpy - INFO - Chain [4] start processing
+01:47:32 - cmdstanpy - INFO - Chain [4] done processing
+01:47:32 - cmdstanpy - INFO - Chain [2] done processing
+01:47:32 - cmdstanpy - INFO - Chain [1] done processing
+01:47:32 - cmdstanpy - INFO - Chain [3] done processing
+01:47:32 - cmdstanpy - WARNING - Non-fatal error during sampling:
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Consider re-running with show_console=True if the above output is unclear!
+/tmp/apmcm-arviz/arviz/stats/stats.py:1667: UserWarning: For one or more samples the posterior variance of the log predictive densities exceeds 0.4. This could be indication of WAIC starting to fail. 
+See http://arxiv.org/abs/1507.04544 for details
+  warnings.warn(
+01:47:34 - cmdstanpy - INFO - CmdStan start processing
+01:47:34 - cmdstanpy - INFO - Chain [1] start processing
+01:47:34 - cmdstanpy - INFO - Chain [2] start processing
+01:47:34 - cmdstanpy - INFO - Chain [3] start processing
+01:47:34 - cmdstanpy - INFO - Chain [4] start processing
+01:47:36 - cmdstanpy - INFO - Chain [2] done processing
+01:47:36 - cmdstanpy - INFO - Chain [1] done processing
+01:47:37 - cmdstanpy - INFO - Chain [3] done processing
+01:47:37 - cmdstanpy - INFO - Chain [4] done processing
+01:47:37 - cmdstanpy - WARNING - Non-fatal error during sampling:
+Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Consider re-running with show_console=True if the above output is unclear!
+01:47:38 - cmdstanpy - INFO - CmdStan start processing
+01:47:38 - cmdstanpy - INFO - Chain [1] start processing
+01:47:38 - cmdstanpy - INFO - Chain [2] start processing
+01:47:38 - cmdstanpy - INFO - Chain [3] start processing
+01:47:38 - cmdstanpy - INFO - Chain [4] start processing
+01:47:40 - cmdstanpy - INFO - Chain [1] done processing
+01:47:40 - cmdstanpy - INFO - Chain [2] done processing
+01:47:40 - cmdstanpy - INFO - Chain [3] done processing
+01:47:40 - cmdstanpy - INFO - Chain [4] done processing
+01:47:40 - cmdstanpy - WARNING - Non-fatal error during sampling:
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Consider re-running with show_console=True if the above output is unclear!
+01:47:41 - cmdstanpy - INFO - CmdStan start processing
+01:47:41 - cmdstanpy - INFO - Chain [1] start processing
+01:47:41 - cmdstanpy - INFO - Chain [2] start processing
+01:47:41 - cmdstanpy - INFO - Chain [3] start processing
+01:47:41 - cmdstanpy - INFO - Chain [4] start processing
+01:47:44 - cmdstanpy - INFO - Chain [1] done processing
+01:47:44 - cmdstanpy - INFO - Chain [3] done processing
+01:47:44 - cmdstanpy - INFO - Chain [2] done processing
+01:47:44 - cmdstanpy - INFO - Chain [4] done processing
+01:47:44 - cmdstanpy - WARNING - Non-fatal error during sampling:
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Consider re-running with show_console=True if the above output is unclear!
+01:47:45 - cmdstanpy - INFO - CmdStan start processing
+01:47:45 - cmdstanpy - INFO - Chain [1] start processing
+01:47:45 - cmdstanpy - INFO - Chain [2] start processing
+01:47:45 - cmdstanpy - INFO - Chain [3] start processing
+01:47:45 - cmdstanpy - INFO - Chain [4] start processing
+01:47:47 - cmdstanpy - INFO - Chain [2] done processing
+01:47:47 - cmdstanpy - INFO - Chain [3] done processing
+01:47:47 - cmdstanpy - INFO - Chain [4] done processing
+01:47:48 - cmdstanpy - INFO - Chain [1] done processing
+01:47:48 - cmdstanpy - WARNING - Non-fatal error during sampling:
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Consider re-running with show_console=True if the above output is unclear!
+01:47:49 - cmdstanpy - INFO - CmdStan start processing
+01:47:49 - cmdstanpy - INFO - Chain [1] start processing
+01:47:49 - cmdstanpy - INFO - Chain [2] start processing
+01:47:49 - cmdstanpy - INFO - Chain [3] start processing
+01:47:49 - cmdstanpy - INFO - Chain [4] start processing
+01:47:51 - cmdstanpy - INFO - Chain [2] done processing
+01:47:51 - cmdstanpy - INFO - Chain [4] done processing
+01:47:51 - cmdstanpy - INFO - Chain [3] done processing
+01:47:51 - cmdstanpy - INFO - Chain [1] done processing
+01:47:51 - cmdstanpy - WARNING - Non-fatal error during sampling:
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Consider re-running with show_console=True if the above output is unclear!
+01:47:52 - cmdstanpy - INFO - CmdStan start processing
+01:47:52 - cmdstanpy - INFO - Chain [1] start processing
+01:47:52 - cmdstanpy - INFO - Chain [2] start processing
+01:47:52 - cmdstanpy - INFO - Chain [3] start processing
+01:47:52 - cmdstanpy - INFO - Chain [4] start processing
+01:47:54 - cmdstanpy - INFO - Chain [4] done processing
+01:47:55 - cmdstanpy - INFO - Chain [3] done processing
+01:47:55 - cmdstanpy - INFO - Chain [2] done processing
+01:47:55 - cmdstanpy - INFO - Chain [1] done processing
+01:47:55 - cmdstanpy - WARNING - Non-fatal error during sampling:
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Consider re-running with show_console=True if the above output is unclear!
+01:47:56 - cmdstanpy - INFO - CmdStan start processing
+01:47:56 - cmdstanpy - INFO - Chain [1] start processing
+01:47:56 - cmdstanpy - INFO - Chain [2] start processing
+01:47:56 - cmdstanpy - INFO - Chain [3] start processing
+01:47:56 - cmdstanpy - INFO - Chain [4] start processing
+01:47:58 - cmdstanpy - INFO - Chain [4] done processing
+01:47:58 - cmdstanpy - INFO - Chain [3] done processing
+01:47:58 - cmdstanpy - INFO - Chain [1] done processing
+01:47:58 - cmdstanpy - INFO - Chain [2] done processing
+01:47:58 - cmdstanpy - WARNING - Non-fatal error during sampling:
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is -nan, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'decay.stan', line 42, column 15 to column 57)
+Consider re-running with show_console=True if the above output is unclear!

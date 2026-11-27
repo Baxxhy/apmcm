@@ -1,0 +1,99 @@
+module,file,contents,sha256
+问题1_叫声特征与分类,analysis.py,95 lines,2249ed1086e8464c98222ce8e1faece1ef6a5c9ba59f3c436bc2241705521934
+问题1_叫声特征与分类,audio.pdf,1 pages,2457617e863c7600921b691932d588c9215fbf1f9f0341e9b88cf34da245df1d
+问题1_叫声特征与分类,audio_examples.csv,"(3, 4)",f2c5930c661d4aa8b76cbefcdd876286551e5ae68385ab6440c4ecbbbafa8713
+问题1_叫声特征与分类,audio_examples.py,9 lines,e89900502a6f04d003822b355e93d045b85ee64664b80073ad3ad4fcb690988a
+问题1_叫声特征与分类,audit.csv,"(30, 5)",4296ae1081e306c6db59169190c10cde616007601813145bde568b08fcb704f4
+问题1_叫声特征与分类,bayes.py,38 lines,092df395895e9005c96cdb62ad443deba996c730df30e5013e07f3ffb6ef4594
+问题1_叫声特征与分类,bayes_validation.csv,"(2, 8)",23944c1e285ca1459a527ff8d20c73250bc6671dd833f18f7a908c51b195ea80
+问题1_叫声特征与分类,bootstrap.csv,"(6, 5)",1575815dd3020d9230bc6dbe54168bda2e6f59facf53df8e7843da8386cdd308
+问题1_叫声特征与分类,calls.stan,16 lines,ac87e33b2906b407e16cbe364b25dae08cf0a6c5882f21529e71d674cacfc78e
+问题1_叫声特征与分类,correlation.pdf,1 pages,b3680ec770490bdb5d110d33a93d531a5c34ed9d7360603a35962f655023bca5
+问题1_叫声特征与分类,correlations.csv,"(10, 11)",b383dd46e73713bd10ff594784000678c1f8240fb7fe39f1f54251af4f268700
+问题1_叫声特征与分类,descriptive.csv,"(5, 81)",f7ea32c5e5e73ab5a2f56cf1828318ada2d9924d5d10fc15570235439b639b07
+问题1_叫声特征与分类,diagnostics.csv,"(32, 6)",fea5a4a76ab69dbfd1a2a64f217dbd24d0e70dd4839c77fb25eda83196f5c5c6
+问题1_叫声特征与分类,distributions.pdf,1 pages,599639f1150ddcbdb6e191d5a9e6c1aebc2a37c2a8a3cea2a0a76c33da9e59f6
+问题1_叫声特征与分类,dunn.csv,"(25, 6)",6ad70d7e7094ff91c9580f4e027f6fd4aee6c6642e0a02abab9732a37d3c5092
+问题1_叫声特征与分类,kw.csv,"(9, 5)",47dee2f8e92742bd2f96663b234a3462bb03f170ff422aa24d902e6203b1b3de
+问题1_叫声特征与分类,multivariate.csv,"(2, 3)",5c673e3dfc8d64bdd9981ee030f8fd336f0e9fa4d417f610c0c97dbdea1a7417
+问题1_叫声特征与分类,posterior.csv,"(12, 6)",df8e14911585c77c6a91c02c58e2a88dda31c20483834f05a31b662666f2a194
+问题1_叫声特征与分类,posterior_effects.pdf,1 pages,46595d44e651f141ad2a73c0049b3df98490b0aa2a4a55a0cd615777b5dfd931
+问题1_叫声特征与分类,ppc.csv,"(3, 5)",544c7feb5ec97a14d34d38a9f9bf6c9561769712a10d4562f61f1cf6fde00316
+问题1_叫声特征与分类,robustness.py,27 lines,e9ac0b666f987a9ff30540e2a5fdcda02628157d4f977a9e18b2a19ff9295d79
+问题1_叫声特征与分类,scatter_pca.pdf,1 pages,e214f0f1a6843f82cf9a0dc8281ace2dcbff267f898cb5bace576099d0d56907
+问题1_叫声特征与分类,stan_summary.csv,"(15, 11)",1d91221ff1a9084d18b42bd9f5e1957fe78ab19ac423de298a48ca08f7c84065
+问题1_叫声特征与分类,summarize.py,32 lines,1dacf518353b3926c80fa24b29d3c9b20113031499fff8dbb4b36821c2e106bf
+问题1_叫声特征与分类,validation.csv,"(10, 8)",f1b0c7360e03597a38269dc43c0f66275f53600e04fa0ee921b8528f5760a1ed
+问题1_叫声特征与分类,复现.md,2 lines,8a9b255321ffe85764892a5b03a565ea337d8f6a4eda1e6a48821486c0315ccd
+问题1_叫声特征与分类,数据审计.md,11 lines,28be09c9da07c2911bb61fe4e457c65e97fcacd2df1a68ee47739978b1e731ec
+问题1_叫声特征与分类,第一问论文.md,79 lines,7144bd5a4faed89b1e380dc1165c41b0f7ba483267ef57b3e78182501334f2d8
+问题2_信号衰减与有效通信距离,audit.py,26 lines,ba901f78a50146a19bf1ad7fb9c326183490074dbe50ed1adbe29eb7fc361687
+问题2_信号衰减与有效通信距离,bootstrap.csv,"(27, 6)",0054aecae734865769e39f50e8be96bce3bff65b56e75b415c9e677c317a27a9
+问题2_信号衰减与有效通信距离,bootstrap.npz,"{'coefficients': (128, 9, 3)}",6f0d6bef849bb8df2fff01b7aac3f6aa8042a8a2bd6f0f2724d081ca128248d1
+问题2_信号衰减与有效通信距离,decay.stan,43 lines,b3387b67c6c732dafef8f3c2ca79cc1e5cbca597f26c4591cd1db6bce9b23738
+问题2_信号衰减与有效通信距离,diagnostics.csv,"(16, 7)",f92d139237031b6b4e4b949a5cceb3825e9c50510619d05bbb15265b7ce66f23
+问题2_信号衰减与有效通信距离,exponential.npz,"{'a': (4400, 9), 'h': (4400, 9), 's': (4400, 9), 'mu': (4400, 9, 7), 'rep': (4400, 9, 7)}",40f2e0b7da920b269457116357f440aeb818cf78529f91b4dde6001317c49e1d
+问题2_信号衰减与有效通信距离,features.py,17 lines,cb307512b7b920c8566f16841b8fc2c0d24778af5655785b3030cddb14cd3283
+问题2_信号衰减与有效通信距离,figures.pdf,7 pages,af49e12a91fc00a85c1312a20ad72e35ea8c4cfc4ce6bcb5e4e96393406c1777
+问题2_信号衰减与有效通信距离,fit.py,40 lines,5d9509986967fae457004211842ce256e6aaf69221143544447ead683464cd09
+问题2_信号衰减与有效通信距离,held_distance.csv,"(126, 8)",e5a95a1bde3f2b9ffb8ade1fde1a4b8ab5548fd95165eb1ac5cf31dcf6beb579
+问题2_信号衰减与有效通信距离,initial_diagnostics.csv,"(16, 7)",348900b84a7345ecc1a72e27c8dd7bed215c4c7efe471311ed17710b10b99210
+问题2_信号衰减与有效通信距离,observed_fidelity.csv,"(21, 7)",92bb20f6637fb2fbef55844fd47cd5eef959ecdbb5ed2ecc3292c72554afaed0
+问题2_信号衰减与有效通信距离,paper.py,81 lines,5d6990559cff166fdf6a16380731f645776468c0d51da07e1a64580fb7ef0506
+问题2_信号衰减与有效通信距离,parameters.csv,"(27, 6)",79b35f6452e53ee078fb7806c2c81a24845c8caea3e3837bfeb9d3e464f9bbe9
+问题2_信号衰减与有效通信距离,playback_fields.csv,"(40, 8)",9bef548e5f74e17243b4d4a6d2f919f6f285e7ffb33455ef1957fbdd2b712cd4
+问题2_信号衰减与有效通信距离,ppc.csv,"(9, 4)",7829ee6cee08b3dac896578d7ae9419afc6cc1250d865016686803b36d61e253
+问题2_信号衰减与有效通信距离,propagation_cells.csv,"(63, 14)",54536560908b2edc264fdecee69bea6369937bcff2ca21a3b27cbd1d4cd1b1ac
+问题2_信号衰减与有效通信距离,ranges.csv,"(96, 9)",20dc0872282dcccffe1b8b82f3804d70c4ccba22752d9f48cfb5de6d00870f32
+问题2_信号衰减与有效通信距离,results.py,99 lines,db68bf626421e149ab8582035d8cb713a5e55edac8d397640f8dc3cdc4fa3984
+问题2_信号衰减与有效通信距离,scores.csv,"(2, 4)",76804215a2eac6b533b1ffda0acede438d7e2449500f68ba83e2ce3cc3454261
+问题2_信号衰减与有效通信距离,waic.csv,"(2, 5)",abbedd69dfb644dd6329c464194c009816599b41b31877b471ae27b04511c4ee
+问题2_信号衰减与有效通信距离,weibull.npz,"{'a': (4400, 9), 'h': (4400, 9), 's': (4400, 9), 'mu': (4400, 9, 7), 'rep': (4400, 9, 7)}",6ec13a7d4f71e4017f1272911bc86f22a4cc1e8720c87c1e341b98754a1d49e3
+问题2_信号衰减与有效通信距离,复现.md,13 lines,1656ebc65a11a8875b0aa7f1026a4afc49f7a8fc92c01f23ea815dbbc942b90a
+问题2_信号衰减与有效通信距离,第一阶段审计.md,65 lines,6ffed3fd1571dcf9c29b72ab662fe2afd8ef8a1dedac81bba5f8a86fe92d6122
+问题2_信号衰减与有效通信距离,第二问论文.md,97 lines,5268f256faefbc7f5f724ae42752627423d1106838fe182010d574acbb12b59f
+问题3_行为响应与生态机制,audit.py,22 lines,783fc5001850e6b7aa109f075fd12845a98079130648b3ee9441a5402c47a555
+问题3_行为响应与生态机制,coding_checks.csv,"(15, 4)",179133a57368dd95e352e3fe7d4d29467f18b3021fe3092fa8eb7d7e26076c62
+问题3_行为响应与生态机制,coefficients.csv,"(174, 6)",80a5d4bb5340997276b369209d94c017344a934b63b18424fba9038decb730d8
+问题3_行为响应与生态机制,conditions.csv,"(12, 8)",554e756d7949baf0aaa93417be03495636017bd5f2ab34cd479cc4955e197ef9
+问题3_行为响应与生态机制,contrasts.csv,"(702, 8)",e37de5f0b692db310171e0ef70192ff475a664fb1e09fc21a9e876854796aef3
+问题3_行为响应与生态机制,coupling.csv,"(36, 7)",7e64ccb551b148e70d91d349e162fca4e7cd3cf2433235596b163cfafad91dee
+问题3_行为响应与生态机制,cv.csv,"(556, 6)",7c44e4e9b14a4706131d70dbff7a765cd432bca1567190bb65f0979d80ac7646
+问题3_行为响应与生态机制,cv_scores.csv,"(2, 3)",cbe93a5d16b6c347c49a23d68324cec84c628b562c3ff9c562e3afc02dfba285
+问题3_行为响应与生态机制,diagnostics.csv,"(17, 6)",cf4157e1588f3ae92b7468d07ea7243714ab973fc6d6b3a458c708724daead73
+问题3_行为响应与生态机制,distance_contrasts.csv,"(60, 6)",85f1384d46797859cf15bf1b640c260fb4bebbbe40b71da1ac1c99359fd44b5c
+问题3_行为响应与生态机制,distance_steps.csv,"(20, 8)",0eeaa890e38a117ba2847c726c32cbb007289ea28825c25c5876a184e2c5d8d8
+问题3_行为响应与生态机制,exploration.pdf,5 pages,f762a7e9ccd276a85a11630e2072fda51cb1d81b8cbe8e3b5cc7eeec91f3aa99
+问题3_行为响应与生态机制,explore.py,22 lines,49346a61a68b327a7b9d84794d94f7d6d71fd8b1d3cc1d5cfa2d7d01ff1bd118
+问题3_行为响应与生态机制,field_audit.csv,"(41, 12)",b7ca2178b7654a4cee0f4fbaf4eb7982107373de7c2dd94c25c38e9159782ec4
+问题3_行为响应与生态机制,figures.pdf,10 pages,a873bbda2c535b8d5640f018473cb71512bf82767cf9af5c6d93469b63d21ffb
+问题3_行为响应与生态机制,intensities.csv,"(14, 11)",b0c15f5d9f9acdeb52fe66aa8b59e75c5e5fc7c7b3110d4a47dfe8f9b58b3c78
+问题3_行为响应与生态机制,interpret.py,94 lines,b13242fa907644032f5ee7a4b40d139b6178fde499b6edf80d3479f91ac50e22
+问题3_行为响应与生态机制,joint.csv,"(288, 7)",c3679bf467c8ac872c233f23f8ec8e2616652054ea7d0815c07b4aa3b9ab5cdd
+问题3_行为响应与生态机制,joint_ppc.csv,"(32, 6)",a74d310e2b8ee368cfe0ba8f67a119723665ab6fbea0338129f3f989e32f2514
+问题3_行为响应与生态机制,km_check.csv,"(671, 7)",79597701cfea6eb3a9168659eb6e3dd1f671aaf3838a5b337e27869b4e827a30
+问题3_行为响应与生态机制,latency.csv,"(108, 15)",047106326dac76746513a3af9a3a1cbf4eb443197689e834f5d58201081ee797
+问题3_行为响应与生态机制,latency.npz,"{'b': (5200, 8, 3), 'sigma': (5200, 3)}",bca85a82eb1c9ea659b6d23c8a7a9a21c9804ce93469e27e43a2daf559006e5a
+问题3_行为响应与生态机制,latency_alt.npz,"{'b': (5200, 8, 3), 'sigma': (5200, 3)}",707aa15a8bed475edbaa92a80b9d0774d624179e5f6a37e214e0c71c8d6eb67b
+问题3_行为响应与生态机制,latency_ppc.csv,"(6, 6)",432c1a54c725bdef4ff05f55752b1352d910d262f6a2feb528c811c8bfda52a6
+问题3_行为响应与生态机制,main.npz,"{'b': (5200, 16, 3), 'sg': (5200,), 'st': (5200,)}",781e7585d0fc0d0649efc641be997a0f591db1ea2bf4924dc249b19a10b3c10c
+问题3_行为响应与生态机制,model.py,29 lines,d49adddc5527f9b235e7c69f24ee4ce1a6e378a690c1596b8485500bd22ae1d5
+问题3_行为响应与生态机制,paired_bootstrap.csv,"(4, 4)",3eb972abbada28b05fa0434535a7c78dce1081e202a43c43960937107f16ee55
+问题3_行为响应与生态机制,patterns.csv,"(4, 9)",9ab9669a03e807568cbbcf13ae3f69c5d6f35ce6f056fc0169ab5a4280783464
+问题3_行为响应与生态机制,predictions.py,81 lines,09277209af439ee9b19889e973a096dd9d5c162e709998b2dea4759866a2b23e
+问题3_行为响应与生态机制,probabilities.csv,"(540, 8)",eb62654e24413048ce82503ffca403a0e2188a94e2f8ad7b7ad99a245dbf3ce9
+问题3_行为响应与生态机制,report.py,117 lines,212e0ae81b0388a3f41c15fdbeafa925ae4461cb2ff32a329e69073238cc2120
+问题3_行为响应与生态机制,response.stan,20 lines,eb7da024191de9fd4745743cf23974693cf71859dfb49537ddfed214a8b503b9
+问题3_行为响应与生态机制,scenario_support.csv,"(36, 5)",fa4f622e370205fdea9654a29672c564ad91717acc4e030792ad4abe5006ffd8
+问题3_行为响应与生态机制,sensitivity.csv,"(60, 6)",76cb31cfd21641513022c0161312f5001dd2be2a9fe9818c9a01b83273830579
+问题3_行为响应与生态机制,sensitivity.py,24 lines,cd932a4e4df72403ac8af57230e8b7214c981647e906e0668b88357073e7150d
+问题3_行为响应与生态机制,simple.npz,"{'b': (5200, 16, 3), 'sg': (5200,), 'st': (5200,)}",365be559ea0ca64e2b1ce82a3f392740100928a1d0448a417755ea1279b9aa66
+问题3_行为响应与生态机制,solve.py,53 lines,fb502dfc8279b3baf848202a571bc028155dfce3ad0c737c68689a48cfc3ec1a
+问题3_行为响应与生态机制,survival.csv,"(1309, 6)",033e46f5ec78d557152c49bacf74cc092cbd4724eee056f80c623bbf8353aa88
+问题3_行为响应与生态机制,tight.npz,"{'b': (5200, 16, 3), 'sg': (5200,), 'st': (5200,)}",2b3b9dbd17e42ed7a0a4bbb209779faf393472d951986ffab123343c4df228f8
+问题3_行为响应与生态机制,time.stan,13 lines,f7b3f7e3986018d132492a936904d09edcbc98866e679cb912f0c2e02f6864f4
+问题3_行为响应与生态机制,time_cv.csv,"(172, 4)",acb63c1f07e74997c802876ea463a951220682521e77033359e46c7688d4ba00
+问题3_行为响应与生态机制,中文分析报告.md,25 lines,f91dadf2009a1474ea6391f2ee194faf84cbc12e7f6417f5e88578fc833b44a5
+问题3_行为响应与生态机制,复现说明.md,19 lines,c87b496595257a2889391e4ef6a0055985eb75f3335acd83399d15fbd717b1e2
+问题3_行为响应与生态机制,数据审计.md,29 lines,584aef4a8d703b2369a2b0e69d14e4a4e0e71e64bfba7ca88fdd375e846cc4a9
+问题3_行为响应与生态机制,第三问英文论文.md,193 lines,22b677205620ca84a28baa13af358671c871a569a41941c69460a3f29e081159

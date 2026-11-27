@@ -1,0 +1,4 @@
+01:57:10 - cmdstanpy - INFO - compiling stan file /root/Baxxhy/project/apmcm/问题3_行为响应与生态机制/response.stan to exe file /root/Baxxhy/project/apmcm/问题3_行为响应与生态机制/response
+01:57:28 - cmdstanpy - INFO - compiled model executable: /root/Baxxhy/project/apmcm/问题3_行为响应与生态机制/response
+01:57:28 - cmdstanpy - INFO - compiling stan file /root/Baxxhy/project/apmcm/问题3_行为响应与生态机制/time.stan to exe file /root/Baxxhy/project/apmcm/问题3_行为响应与生态机制/time
+01:57:42 - cmdstanpy - INFO - compiled model executable: /root/Baxxhy/project/apmcm/问题3_行为响应与生态机制/time

@@ -1,0 +1,16 @@
+behavior,check,n,csv_lines
+HeadsUp,positive_missing_time,0,
+HeadsUp,negative_recorded_time,0,
+HeadsUp,positive_zero_time,9,"30,38,58,59,83,108,118,126,265"
+HeadsUp,flag_intensity_disagree,0,
+HeadsUp,time_outside_window,0,
+Vocal,positive_missing_time,0,
+Vocal,negative_recorded_time,4,"60,134,236,279"
+Vocal,positive_zero_time,0,
+Vocal,flag_intensity_disagree,4,"60,134,236,279"
+Vocal,time_outside_window,0,
+Approach,positive_missing_time,0,
+Approach,negative_recorded_time,5,"47,92,135,223,224"
+Approach,positive_zero_time,0,
+Approach,flag_intensity_disagree,0,
+Approach,time_outside_window,0,

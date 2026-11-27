@@ -1,0 +1,64 @@
+file,call,dimension,distance_m,rows,valid,missing,min,mean,median,max,IQR_flags,outside_range,duplicate_profiles_in_file
+Data03_correlation1m_flat_call_spectrogram.csv,Flat,spectrogram,4,300,300,0,0.624,0.9078900000000001,0.916,0.989,9,0,0
+Data03_correlation1m_flat_call_spectrogram.csv,Flat,spectrogram,8,300,300,0,0.724,0.8919566666666666,0.903,0.983,8,0,0
+Data03_correlation1m_flat_call_spectrogram.csv,Flat,spectrogram,16,300,300,0,0.741,0.9049033333333334,0.9105000000000001,0.978,7,0,0
+Data03_correlation1m_flat_call_spectrogram.csv,Flat,spectrogram,32,300,290,10,0.68,0.8687241379310345,0.8805000000000001,0.971,4,0,0
+Data03_correlation1m_flat_call_spectrogram.csv,Flat,spectrogram,64,300,250,50,0.587,0.733444,0.74,0.851,0,0,0
+Data03_correlation1m_flat_call_spectrogram.csv,Flat,spectrogram,128,300,230,70,0.26,0.41191739130434785,0.412,0.606,7,0,0
+Data03_correlation1m_flat_call_spectrogram.csv,Flat,spectrogram,256,300,290,10,0.051,0.16596896551724138,0.1375,0.358,0,0,0
+Data04_correlation1m_modulated_call_spectrogram.csv,Modulated,spectrogram,4,300,300,0,0.75,0.87247,0.876,0.958,1,0,0
+Data04_correlation1m_modulated_call_spectrogram.csv,Modulated,spectrogram,8,300,300,0,0.724,0.9130266666666668,0.9255,0.973,18,0,0
+Data04_correlation1m_modulated_call_spectrogram.csv,Modulated,spectrogram,16,300,300,0,0.549,0.8409133333333333,0.8574999999999999,0.97,10,0,0
+Data04_correlation1m_modulated_call_spectrogram.csv,Modulated,spectrogram,32,300,300,0,0.735,0.8343199999999998,0.838,0.912,0,0,0
+Data04_correlation1m_modulated_call_spectrogram.csv,Modulated,spectrogram,64,300,300,0,0.642,0.8422066666666665,0.846,0.915,3,0,0
+Data04_correlation1m_modulated_call_spectrogram.csv,Modulated,spectrogram,128,300,230,70,0.45,0.6178956521739131,0.607,0.816,0,0,0
+Data04_correlation1m_modulated_call_spectrogram.csv,Modulated,spectrogram,256,300,300,0,0.126,0.24954333333333334,0.2475,0.436,13,0,0
+Data05_correlation1m_twovoice_call_spectrogram.csv,Two-voice,spectrogram,4,300,300,0,0.693,0.8240666666666666,0.8285,0.949,0,0,0
+Data05_correlation1m_twovoice_call_spectrogram.csv,Two-voice,spectrogram,8,300,300,0,0.773,0.8799566666666666,0.8865000000000001,0.954,1,0,0
+Data05_correlation1m_twovoice_call_spectrogram.csv,Two-voice,spectrogram,16,300,300,0,0.609,0.7889133333333334,0.785,0.91,0,0,0
+Data05_correlation1m_twovoice_call_spectrogram.csv,Two-voice,spectrogram,32,300,270,30,0.687,0.8106851851851852,0.815,0.916,0,0,0
+Data05_correlation1m_twovoice_call_spectrogram.csv,Two-voice,spectrogram,64,300,290,10,0.754,0.8455137931034483,0.8425,0.922,0,0,0
+Data05_correlation1m_twovoice_call_spectrogram.csv,Two-voice,spectrogram,128,300,190,110,0.63,0.7404000000000001,0.749,0.821,2,0,0
+Data05_correlation1m_twovoice_call_spectrogram.csv,Two-voice,spectrogram,256,300,210,90,0.215,0.31758571428571425,0.311,0.463,9,0,0
+Data06_correlation1m_flat_call_amplitude_spectrum.csv,Flat,amplitude spectrum,4,300,300,0,0.696,0.9226866666666667,0.927,0.995,7,0,0
+Data06_correlation1m_flat_call_amplitude_spectrum.csv,Flat,amplitude spectrum,8,300,300,0,0.544,0.8681200000000001,0.899,0.983,26,0,0
+Data06_correlation1m_flat_call_amplitude_spectrum.csv,Flat,amplitude spectrum,16,300,300,0,0.763,0.9178066666666667,0.9265000000000001,0.988,6,0,0
+Data06_correlation1m_flat_call_amplitude_spectrum.csv,Flat,amplitude spectrum,32,300,290,10,0.335,0.7547172413793103,0.837,0.976,0,0,0
+Data06_correlation1m_flat_call_amplitude_spectrum.csv,Flat,amplitude spectrum,64,300,250,50,0.498,0.7116079999999999,0.7135,0.88,0,0,0
+Data06_correlation1m_flat_call_amplitude_spectrum.csv,Flat,amplitude spectrum,128,300,230,70,0.299,0.45303913043478256,0.452,0.651,0,0,0
+Data06_correlation1m_flat_call_amplitude_spectrum.csv,Flat,amplitude spectrum,256,300,290,10,0.059,0.19214827586206895,0.1685,0.418,0,0,0
+Data07_correlation1m_modulated_call_amplitude_spectrum.csv,Modulated,amplitude spectrum,4,300,300,0,0.743,0.8763366666666665,0.881,0.969,0,0,0
+Data07_correlation1m_modulated_call_amplitude_spectrum.csv,Modulated,amplitude spectrum,8,300,300,0,0.716,0.9175333333333333,0.929,0.982,15,0,0
+Data07_correlation1m_modulated_call_amplitude_spectrum.csv,Modulated,amplitude spectrum,16,300,300,0,0.524,0.8444466666666667,0.86,0.977,8,0,0
+Data07_correlation1m_modulated_call_amplitude_spectrum.csv,Modulated,amplitude spectrum,32,300,300,0,0.708,0.8470666666666666,0.847,0.934,0,0,0
+Data07_correlation1m_modulated_call_amplitude_spectrum.csv,Modulated,amplitude spectrum,64,300,300,0,0.628,0.8597833333333331,0.867,0.942,8,0,0
+Data07_correlation1m_modulated_call_amplitude_spectrum.csv,Modulated,amplitude spectrum,128,300,230,70,0.46,0.6796391304347826,0.675,0.876,0,0,0
+Data07_correlation1m_modulated_call_amplitude_spectrum.csv,Modulated,amplitude spectrum,256,300,300,0,0.137,0.27796333333333334,0.263,0.514,4,0,0
+Data08_correlation1m_twovoice_call_amplitude_spectrum.csv,Two-voice,amplitude spectrum,4,300,300,0,0.658,0.8249433333333334,0.8274999999999999,0.954,2,0,0
+Data08_correlation1m_twovoice_call_amplitude_spectrum.csv,Two-voice,amplitude spectrum,8,300,300,0,0.762,0.8797166666666666,0.886,0.957,2,0,0
+Data08_correlation1m_twovoice_call_amplitude_spectrum.csv,Two-voice,amplitude spectrum,16,300,300,0,0.551,0.78963,0.788,0.921,0,0,0
+Data08_correlation1m_twovoice_call_amplitude_spectrum.csv,Two-voice,amplitude spectrum,32,300,270,30,0.663,0.819262962962963,0.822,0.937,4,0,0
+Data08_correlation1m_twovoice_call_amplitude_spectrum.csv,Two-voice,amplitude spectrum,64,300,290,10,0.751,0.8485689655172414,0.846,0.928,1,0,0
+Data08_correlation1m_twovoice_call_amplitude_spectrum.csv,Two-voice,amplitude spectrum,128,300,190,110,0.665,0.7717526315789475,0.773,0.845,9,0,0
+Data08_correlation1m_twovoice_call_amplitude_spectrum.csv,Two-voice,amplitude spectrum,256,300,210,90,0.248,0.37096190476190477,0.3655,0.592,11,0,0
+Data09_correlation1m_flat_call_envelope.csv,Flat,envelope,4,300,300,0,0.204,0.6501733333333333,0.6835,0.946,0,0,0
+Data09_correlation1m_flat_call_envelope.csv,Flat,envelope,8,300,300,0,0.16,0.5948466666666667,0.6445000000000001,0.918,0,0,0
+Data09_correlation1m_flat_call_envelope.csv,Flat,envelope,16,300,300,0,0.264,0.65699,0.676,0.887,1,0,0
+Data09_correlation1m_flat_call_envelope.csv,Flat,envelope,32,300,290,10,0.16,0.5294586206896552,0.56,0.881,0,0,0
+Data09_correlation1m_flat_call_envelope.csv,Flat,envelope,64,300,250,50,0.12,0.342928,0.3655,0.578,0,0,0
+Data09_correlation1m_flat_call_envelope.csv,Flat,envelope,128,300,230,70,0.098,0.21135652173913044,0.206,0.417,3,0,0
+Data09_correlation1m_flat_call_envelope.csv,Flat,envelope,256,300,290,10,0.09,0.1696344827586207,0.163,0.331,5,0,0
+Data10_correlation1m_modulated_call_envelope.csv,Modulated,envelope,4,300,300,0,0.474,0.67484,0.681,0.878,0,0,0
+Data10_correlation1m_modulated_call_envelope.csv,Modulated,envelope,8,300,300,0,0.469,0.7541533333333332,0.7735000000000001,0.887,16,0,0
+Data10_correlation1m_modulated_call_envelope.csv,Modulated,envelope,16,300,300,0,0.405,0.6559200000000001,0.6405000000000001,0.908,0,0,0
+Data10_correlation1m_modulated_call_envelope.csv,Modulated,envelope,32,300,300,0,0.318,0.5601666666666667,0.554,0.747,0,0,0
+Data10_correlation1m_modulated_call_envelope.csv,Modulated,envelope,64,300,300,0,0.413,0.59889,0.6285000000000001,0.768,0,0,0
+Data10_correlation1m_modulated_call_envelope.csv,Modulated,envelope,128,300,230,70,0.124,0.36196521739130433,0.3675,0.593,0,0,0
+Data10_correlation1m_modulated_call_envelope.csv,Modulated,envelope,256,300,300,0,0.099,0.22344666666666674,0.2105,0.464,4,0,0
+Data11_correlation1m_twovoice_call_envelope.csv,Two-voice,envelope,4,300,300,0,0.402,0.6264233333333333,0.627,0.841,0,0,0
+Data11_correlation1m_twovoice_call_envelope.csv,Two-voice,envelope,8,300,300,0,0.398,0.63376,0.6335,0.855,0,0,0
+Data11_correlation1m_twovoice_call_envelope.csv,Two-voice,envelope,16,300,300,0,0.22,0.51502,0.515,0.728,0,0,0
+Data11_correlation1m_twovoice_call_envelope.csv,Two-voice,envelope,32,300,270,30,0.264,0.5057518518518519,0.5115000000000001,0.695,1,0,0
+Data11_correlation1m_twovoice_call_envelope.csv,Two-voice,envelope,64,300,290,10,0.44,0.5621103448275863,0.556,0.733,5,0,0
+Data11_correlation1m_twovoice_call_envelope.csv,Two-voice,envelope,128,300,190,110,0.336,0.44940526315789475,0.4475,0.59,1,0,0
+Data11_correlation1m_twovoice_call_envelope.csv,Two-voice,envelope,256,300,210,90,0.083,0.13912380952380954,0.141,0.22,1,0,0

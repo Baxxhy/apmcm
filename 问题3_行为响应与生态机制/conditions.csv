@@ -1,0 +1,13 @@
+CallType,Context,n,tracks,dist_min,dist_max,size_med,any_response
+control,after,36,1,5,200,6.0,7
+control,commuting,65,1,5,200,15.0,6
+control,searching,38,1,20,200,2.0,5
+flat,after,12,7,5,200,6.0,8
+flat,commuting,25,9,5,150,14.0,11
+flat,searching,11,8,50,150,2.0,10
+mod,after,9,6,30,120,10.0,6
+mod,commuting,15,6,20,150,14.0,6
+mod,searching,9,6,10,150,2.0,9
+tv,after,15,7,20,200,4.0,5
+tv,commuting,25,9,20,150,15.0,18
+tv,searching,18,7,40,200,2.0,17

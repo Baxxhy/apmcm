@@ -1,0 +1,4 @@
+example,sample_rate_Hz,clip_seconds,whole_clip_Welch_peak_Hz
+flat,12000,1.21125,978.515625
+modulated,12000,1.0,793.9453125
+two-voice,12000,1.0,843.75

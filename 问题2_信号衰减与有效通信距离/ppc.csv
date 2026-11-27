@@ -1,0 +1,10 @@
+call,dimension,covered_of_7,mean_residual
+Flat,spectrogram,7,-0.008186732415304912
+Flat,amplitude spectrum,7,-0.010854485902115943
+Flat,envelope,7,-0.007130940772642765
+Modulated,spectrogram,7,0.0006750272969347374
+Modulated,amplitude spectrum,7,0.0020323757937625547
+Modulated,envelope,7,0.004421599565647567
+Two-voice,spectrogram,7,-0.0005859338160280296
+Two-voice,amplitude spectrum,7,-0.0010487499932445973
+Two-voice,envelope,7,0.004974038303822275

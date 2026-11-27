@@ -1,0 +1,31 @@
+type,feature,missing,IQR_flags,csv_lines
+flat,Duration,0,0,[]
+flat,F01,0,0,[]
+flat,F02,44,0,[]
+flat,Fpeak,0,6,"[4, 40, 67, 68, 79, 102]"
+flat,Q25,0,3,"[18, 43, 104]"
+flat,Q50,0,2,"[63, 93]"
+flat,Q75,0,0,[]
+flat,PulseRate,44,0,[]
+flat,Bandwidth,0,0,[]
+flat,Asymmetry,0,0,[]
+mod,Duration,0,1,[107]
+mod,F01,0,1,[16]
+mod,F02,40,0,[]
+mod,Fpeak,0,0,[]
+mod,Q25,0,5,"[6, 15, 50, 56, 81]"
+mod,Q50,0,2,"[50, 56]"
+mod,Q75,0,0,[]
+mod,PulseRate,6,0,[]
+mod,Bandwidth,0,0,[]
+mod,Asymmetry,0,3,"[6, 15, 107]"
+tv,Duration,0,2,"[26, 27]"
+tv,F01,0,1,[87]
+tv,F02,0,3,"[38, 47, 87]"
+tv,Fpeak,0,0,[]
+tv,Q25,0,1,[49]
+tv,Q50,0,3,"[49, 84, 98]"
+tv,Q75,0,1,[49]
+tv,PulseRate,4,1,[29]
+tv,Bandwidth,0,0,[]
+tv,Asymmetry,0,4,"[37, 49, 90, 98]"

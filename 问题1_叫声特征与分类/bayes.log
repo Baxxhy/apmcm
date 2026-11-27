@@ -1,0 +1,290 @@
+01:31:51 - cmdstanpy - INFO - compiling stan file /root/Baxxhy/project/apmcm/问题1_叫声特征与分类/calls.stan to exe file /root/Baxxhy/project/apmcm/问题1_叫声特征与分类/calls
+01:33:52 - cmdstanpy - INFO - compiled model executable: /root/Baxxhy/project/apmcm/问题1_叫声特征与分类/calls
+01:33:52 - cmdstanpy - INFO - CmdStan start processing
+01:33:52 - cmdstanpy - INFO - Chain [1] start processing
+01:33:52 - cmdstanpy - INFO - Chain [2] start processing
+01:33:52 - cmdstanpy - INFO - Chain [3] start processing
+01:33:52 - cmdstanpy - INFO - Chain [4] start processing
+01:33:52 - cmdstanpy - INFO - Chain [2] done processing
+01:33:52 - cmdstanpy - INFO - Chain [4] done processing
+01:33:52 - cmdstanpy - INFO - Chain [1] done processing
+01:33:52 - cmdstanpy - INFO - Chain [3] done processing
+01:33:54 - cmdstanpy - INFO - CmdStan start processing
+01:33:54 - cmdstanpy - INFO - Chain [1] start processing
+01:33:54 - cmdstanpy - INFO - Chain [2] start processing
+01:33:54 - cmdstanpy - INFO - Chain [3] start processing
+01:33:54 - cmdstanpy - INFO - Chain [4] start processing
+01:33:54 - cmdstanpy - INFO - Chain [4] done processing
+01:33:54 - cmdstanpy - INFO - Chain [3] done processing
+01:33:54 - cmdstanpy - INFO - Chain [2] done processing
+01:33:54 - cmdstanpy - INFO - Chain [1] done processing
+01:33:54 - cmdstanpy - INFO - CmdStan start processing
+01:33:54 - cmdstanpy - INFO - Chain [1] start processing
+01:33:54 - cmdstanpy - INFO - Chain [2] start processing
+01:33:54 - cmdstanpy - INFO - Chain [3] start processing
+01:33:54 - cmdstanpy - INFO - Chain [4] start processing
+01:33:55 - cmdstanpy - INFO - Chain [1] done processing
+01:33:55 - cmdstanpy - INFO - Chain [2] done processing
+01:33:55 - cmdstanpy - INFO - Chain [3] done processing
+01:33:55 - cmdstanpy - INFO - Chain [4] done processing
+01:33:55 - cmdstanpy - INFO - CmdStan start processing
+01:33:55 - cmdstanpy - INFO - Chain [1] start processing
+01:33:55 - cmdstanpy - INFO - Chain [2] start processing
+01:33:55 - cmdstanpy - INFO - Chain [3] start processing
+01:33:55 - cmdstanpy - INFO - Chain [4] start processing
+01:33:55 - cmdstanpy - INFO - Chain [1] done processing
+01:33:55 - cmdstanpy - INFO - Chain [2] done processing
+01:33:55 - cmdstanpy - INFO - Chain [3] done processing
+01:33:55 - cmdstanpy - INFO - Chain [4] done processing
+01:33:56 - cmdstanpy - INFO - CmdStan start processing
+01:33:56 - cmdstanpy - INFO - Chain [1] start processing
+01:33:56 - cmdstanpy - INFO - Chain [2] start processing
+01:33:56 - cmdstanpy - INFO - Chain [3] start processing
+01:33:56 - cmdstanpy - INFO - Chain [4] start processing
+01:33:56 - cmdstanpy - INFO - Chain [3] done processing
+01:33:56 - cmdstanpy - INFO - Chain [2] done processing
+01:33:56 - cmdstanpy - INFO - Chain [1] done processing
+01:33:56 - cmdstanpy - INFO - Chain [4] done processing
+01:33:56 - cmdstanpy - INFO - CmdStan start processing
+01:33:56 - cmdstanpy - INFO - Chain [1] start processing
+01:33:56 - cmdstanpy - INFO - Chain [2] start processing
+01:33:56 - cmdstanpy - INFO - Chain [3] start processing
+01:33:56 - cmdstanpy - INFO - Chain [4] start processing
+01:33:57 - cmdstanpy - INFO - Chain [4] done processing
+01:33:57 - cmdstanpy - INFO - Chain [2] done processing
+01:33:57 - cmdstanpy - INFO - Chain [3] done processing
+01:33:57 - cmdstanpy - INFO - Chain [1] done processing
+01:33:57 - cmdstanpy - INFO - CmdStan start processing
+01:33:57 - cmdstanpy - INFO - Chain [1] start processing
+01:33:57 - cmdstanpy - INFO - Chain [2] start processing
+01:33:57 - cmdstanpy - INFO - Chain [3] start processing
+01:33:57 - cmdstanpy - INFO - Chain [4] start processing
+01:33:57 - cmdstanpy - INFO - Chain [4] done processing
+01:33:57 - cmdstanpy - INFO - Chain [2] done processing
+01:33:57 - cmdstanpy - INFO - Chain [3] done processing
+01:33:57 - cmdstanpy - INFO - Chain [1] done processing
+01:33:58 - cmdstanpy - INFO - CmdStan start processing
+01:33:58 - cmdstanpy - INFO - Chain [1] start processing
+01:33:58 - cmdstanpy - INFO - Chain [2] start processing
+01:33:58 - cmdstanpy - INFO - Chain [3] start processing
+01:33:58 - cmdstanpy - INFO - Chain [4] start processing
+01:33:58 - cmdstanpy - INFO - Chain [2] done processing
+01:33:58 - cmdstanpy - INFO - Chain [4] done processing
+01:33:58 - cmdstanpy - INFO - Chain [1] done processing
+01:33:58 - cmdstanpy - INFO - Chain [3] done processing
+01:33:58 - cmdstanpy - INFO - CmdStan start processing
+01:33:58 - cmdstanpy - INFO - Chain [1] start processing
+01:33:58 - cmdstanpy - INFO - Chain [2] start processing
+01:33:58 - cmdstanpy - INFO - Chain [3] start processing
+01:33:58 - cmdstanpy - INFO - Chain [4] start processing
+01:33:59 - cmdstanpy - INFO - Chain [2] done processing
+01:33:59 - cmdstanpy - INFO - Chain [3] done processing
+01:33:59 - cmdstanpy - INFO - Chain [4] done processing
+01:33:59 - cmdstanpy - INFO - Chain [1] done processing
+01:33:59 - cmdstanpy - INFO - CmdStan start processing
+01:33:59 - cmdstanpy - INFO - Chain [1] start processing
+01:33:59 - cmdstanpy - INFO - Chain [2] start processing
+01:33:59 - cmdstanpy - INFO - Chain [3] start processing
+01:33:59 - cmdstanpy - INFO - Chain [4] start processing
+01:33:59 - cmdstanpy - INFO - Chain [3] done processing
+01:33:59 - cmdstanpy - INFO - Chain [1] done processing
+01:33:59 - cmdstanpy - INFO - Chain [4] done processing
+01:33:59 - cmdstanpy - INFO - Chain [2] done processing
+01:34:00 - cmdstanpy - INFO - CmdStan start processing
+01:34:00 - cmdstanpy - INFO - Chain [1] start processing
+01:34:00 - cmdstanpy - INFO - Chain [2] start processing
+01:34:00 - cmdstanpy - INFO - Chain [3] start processing
+01:34:00 - cmdstanpy - INFO - Chain [4] start processing
+01:34:00 - cmdstanpy - INFO - Chain [1] done processing
+01:34:00 - cmdstanpy - INFO - Chain [4] done processing
+01:34:00 - cmdstanpy - INFO - Chain [2] done processing
+01:34:00 - cmdstanpy - INFO - Chain [3] done processing
+01:34:00 - cmdstanpy - INFO - CmdStan start processing
+01:34:00 - cmdstanpy - INFO - Chain [1] start processing
+01:34:00 - cmdstanpy - INFO - Chain [2] start processing
+01:34:00 - cmdstanpy - INFO - Chain [3] start processing
+01:34:00 - cmdstanpy - INFO - Chain [4] start processing
+01:34:01 - cmdstanpy - INFO - Chain [1] done processing
+01:34:01 - cmdstanpy - INFO - Chain [3] done processing
+01:34:01 - cmdstanpy - INFO - Chain [2] done processing
+01:34:01 - cmdstanpy - INFO - Chain [4] done processing
+01:34:01 - cmdstanpy - INFO - CmdStan start processing
+01:34:01 - cmdstanpy - INFO - Chain [1] start processing
+01:34:01 - cmdstanpy - INFO - Chain [2] start processing
+01:34:01 - cmdstanpy - INFO - Chain [3] start processing
+01:34:01 - cmdstanpy - INFO - Chain [4] start processing
+01:34:01 - cmdstanpy - INFO - Chain [3] done processing
+01:34:01 - cmdstanpy - INFO - Chain [4] done processing
+01:34:01 - cmdstanpy - INFO - Chain [1] done processing
+01:34:01 - cmdstanpy - INFO - Chain [2] done processing
+01:34:02 - cmdstanpy - INFO - CmdStan start processing
+01:34:02 - cmdstanpy - INFO - Chain [1] start processing
+01:34:02 - cmdstanpy - INFO - Chain [2] start processing
+01:34:02 - cmdstanpy - INFO - Chain [3] start processing
+01:34:02 - cmdstanpy - INFO - Chain [4] start processing
+01:34:02 - cmdstanpy - INFO - Chain [4] done processing
+01:34:02 - cmdstanpy - INFO - Chain [1] done processing
+01:34:02 - cmdstanpy - INFO - Chain [2] done processing
+01:34:02 - cmdstanpy - INFO - Chain [3] done processing
+01:34:02 - cmdstanpy - INFO - CmdStan start processing
+01:34:02 - cmdstanpy - INFO - Chain [1] start processing
+01:34:02 - cmdstanpy - INFO - Chain [2] start processing
+01:34:02 - cmdstanpy - INFO - Chain [3] start processing
+01:34:02 - cmdstanpy - INFO - Chain [4] start processing
+01:34:03 - cmdstanpy - INFO - Chain [4] done processing
+01:34:03 - cmdstanpy - INFO - Chain [2] done processing
+01:34:03 - cmdstanpy - INFO - Chain [3] done processing
+01:34:03 - cmdstanpy - INFO - Chain [1] done processing
+01:34:03 - cmdstanpy - INFO - CmdStan start processing
+01:34:03 - cmdstanpy - INFO - Chain [1] start processing
+01:34:03 - cmdstanpy - INFO - Chain [2] start processing
+01:34:03 - cmdstanpy - INFO - Chain [3] start processing
+01:34:03 - cmdstanpy - INFO - Chain [4] start processing
+01:34:03 - cmdstanpy - INFO - Chain [1] done processing
+01:34:04 - cmdstanpy - INFO - Chain [2] done processing
+01:34:04 - cmdstanpy - INFO - Chain [4] done processing
+01:34:04 - cmdstanpy - INFO - Chain [3] done processing
+01:34:04 - cmdstanpy - INFO - CmdStan start processing
+01:34:04 - cmdstanpy - INFO - Chain [1] start processing
+01:34:04 - cmdstanpy - INFO - Chain [2] start processing
+01:34:04 - cmdstanpy - INFO - Chain [3] start processing
+01:34:04 - cmdstanpy - INFO - Chain [4] start processing
+01:34:04 - cmdstanpy - INFO - Chain [3] done processing
+01:34:04 - cmdstanpy - INFO - Chain [2] done processing
+01:34:04 - cmdstanpy - INFO - Chain [4] done processing
+01:34:04 - cmdstanpy - INFO - Chain [1] done processing
+01:34:04 - cmdstanpy - INFO - CmdStan start processing
+01:34:04 - cmdstanpy - INFO - Chain [1] start processing
+01:34:04 - cmdstanpy - INFO - Chain [2] start processing
+01:34:04 - cmdstanpy - INFO - Chain [3] start processing
+01:34:04 - cmdstanpy - INFO - Chain [4] start processing
+01:34:05 - cmdstanpy - INFO - Chain [4] done processing
+01:34:05 - cmdstanpy - INFO - Chain [3] done processing
+01:34:05 - cmdstanpy - INFO - Chain [1] done processing
+01:34:05 - cmdstanpy - INFO - Chain [2] done processing
+01:34:05 - cmdstanpy - INFO - CmdStan start processing
+01:34:05 - cmdstanpy - INFO - Chain [1] start processing
+01:34:05 - cmdstanpy - INFO - Chain [2] start processing
+01:34:05 - cmdstanpy - INFO - Chain [3] start processing
+01:34:05 - cmdstanpy - INFO - Chain [4] start processing
+01:34:06 - cmdstanpy - INFO - Chain [1] done processing
+01:34:06 - cmdstanpy - INFO - Chain [3] done processing
+01:34:06 - cmdstanpy - INFO - Chain [2] done processing
+01:34:06 - cmdstanpy - INFO - Chain [4] done processing
+01:34:06 - cmdstanpy - INFO - CmdStan start processing
+01:34:06 - cmdstanpy - INFO - Chain [1] start processing
+01:34:06 - cmdstanpy - INFO - Chain [2] start processing
+01:34:06 - cmdstanpy - INFO - Chain [3] start processing
+01:34:06 - cmdstanpy - INFO - Chain [4] start processing
+01:34:06 - cmdstanpy - INFO - Chain [1] done processing
+01:34:06 - cmdstanpy - INFO - Chain [2] done processing
+01:34:06 - cmdstanpy - INFO - Chain [3] done processing
+01:34:07 - cmdstanpy - INFO - Chain [4] done processing
+01:34:07 - cmdstanpy - INFO - CmdStan start processing
+01:34:07 - cmdstanpy - INFO - Chain [1] start processing
+01:34:07 - cmdstanpy - INFO - Chain [2] start processing
+01:34:07 - cmdstanpy - INFO - Chain [3] start processing
+01:34:07 - cmdstanpy - INFO - Chain [4] start processing
+01:34:07 - cmdstanpy - INFO - Chain [1] done processing
+01:34:07 - cmdstanpy - INFO - Chain [2] done processing
+01:34:07 - cmdstanpy - INFO - Chain [4] done processing
+01:34:07 - cmdstanpy - INFO - Chain [3] done processing
+01:34:07 - cmdstanpy - INFO - CmdStan start processing
+01:34:07 - cmdstanpy - INFO - Chain [1] start processing
+01:34:07 - cmdstanpy - INFO - Chain [2] start processing
+01:34:07 - cmdstanpy - INFO - Chain [3] start processing
+01:34:07 - cmdstanpy - INFO - Chain [4] start processing
+01:34:08 - cmdstanpy - INFO - Chain [1] done processing
+01:34:08 - cmdstanpy - INFO - Chain [4] done processing
+01:34:08 - cmdstanpy - INFO - Chain [3] done processing
+01:34:08 - cmdstanpy - INFO - Chain [2] done processing
+01:34:08 - cmdstanpy - INFO - CmdStan start processing
+01:34:08 - cmdstanpy - INFO - Chain [1] start processing
+01:34:08 - cmdstanpy - INFO - Chain [2] start processing
+01:34:08 - cmdstanpy - INFO - Chain [3] start processing
+01:34:08 - cmdstanpy - INFO - Chain [4] start processing
+01:34:09 - cmdstanpy - INFO - Chain [3] done processing
+01:34:09 - cmdstanpy - INFO - Chain [1] done processing
+01:34:09 - cmdstanpy - INFO - Chain [2] done processing
+01:34:09 - cmdstanpy - INFO - Chain [4] done processing
+01:34:09 - cmdstanpy - INFO - CmdStan start processing
+01:34:09 - cmdstanpy - INFO - Chain [1] start processing
+01:34:09 - cmdstanpy - INFO - Chain [2] start processing
+01:34:09 - cmdstanpy - INFO - Chain [3] start processing
+01:34:09 - cmdstanpy - INFO - Chain [4] start processing
+01:34:09 - cmdstanpy - INFO - Chain [4] done processing
+01:34:09 - cmdstanpy - INFO - Chain [2] done processing
+01:34:09 - cmdstanpy - INFO - Chain [3] done processing
+01:34:10 - cmdstanpy - INFO - Chain [1] done processing
+01:34:10 - cmdstanpy - INFO - CmdStan start processing
+01:34:10 - cmdstanpy - INFO - Chain [1] start processing
+01:34:10 - cmdstanpy - INFO - Chain [2] start processing
+01:34:10 - cmdstanpy - INFO - Chain [3] start processing
+01:34:10 - cmdstanpy - INFO - Chain [4] start processing
+01:34:10 - cmdstanpy - INFO - Chain [2] done processing
+01:34:10 - cmdstanpy - INFO - Chain [1] done processing
+01:34:10 - cmdstanpy - INFO - Chain [4] done processing
+01:34:10 - cmdstanpy - INFO - Chain [3] done processing
+01:34:10 - cmdstanpy - INFO - CmdStan start processing
+01:34:10 - cmdstanpy - INFO - Chain [1] start processing
+01:34:10 - cmdstanpy - INFO - Chain [2] start processing
+01:34:10 - cmdstanpy - INFO - Chain [3] start processing
+01:34:10 - cmdstanpy - INFO - Chain [4] start processing
+01:34:11 - cmdstanpy - INFO - Chain [4] done processing
+01:34:11 - cmdstanpy - INFO - Chain [2] done processing
+01:34:11 - cmdstanpy - INFO - Chain [3] done processing
+01:34:11 - cmdstanpy - INFO - Chain [1] done processing
+01:34:11 - cmdstanpy - INFO - CmdStan start processing
+01:34:11 - cmdstanpy - INFO - Chain [1] start processing
+01:34:11 - cmdstanpy - INFO - Chain [2] start processing
+01:34:11 - cmdstanpy - INFO - Chain [3] start processing
+01:34:11 - cmdstanpy - INFO - Chain [4] start processing
+01:34:12 - cmdstanpy - INFO - Chain [1] done processing
+01:34:12 - cmdstanpy - INFO - Chain [2] done processing
+01:34:12 - cmdstanpy - INFO - Chain [4] done processing
+01:34:12 - cmdstanpy - INFO - Chain [3] done processing
+01:34:12 - cmdstanpy - INFO - CmdStan start processing
+01:34:12 - cmdstanpy - INFO - Chain [1] start processing
+01:34:12 - cmdstanpy - INFO - Chain [2] start processing
+01:34:12 - cmdstanpy - INFO - Chain [3] start processing
+01:34:12 - cmdstanpy - INFO - Chain [4] start processing
+01:34:13 - cmdstanpy - INFO - Chain [4] done processing
+01:34:13 - cmdstanpy - INFO - Chain [2] done processing
+01:34:13 - cmdstanpy - INFO - Chain [1] done processing
+01:34:13 - cmdstanpy - INFO - Chain [3] done processing
+01:34:13 - cmdstanpy - INFO - CmdStan start processing
+01:34:13 - cmdstanpy - INFO - Chain [1] start processing
+01:34:13 - cmdstanpy - INFO - Chain [2] start processing
+01:34:13 - cmdstanpy - INFO - Chain [3] start processing
+01:34:13 - cmdstanpy - INFO - Chain [4] start processing
+01:34:13 - cmdstanpy - INFO - Chain [2] done processing
+01:34:13 - cmdstanpy - INFO - Chain [4] done processing
+01:34:13 - cmdstanpy - INFO - Chain [3] done processing
+01:34:13 - cmdstanpy - INFO - Chain [1] done processing
+01:34:14 - cmdstanpy - INFO - CmdStan start processing
+01:34:14 - cmdstanpy - INFO - Chain [1] start processing
+01:34:14 - cmdstanpy - INFO - Chain [2] start processing
+01:34:14 - cmdstanpy - INFO - Chain [3] start processing
+01:34:14 - cmdstanpy - INFO - Chain [4] start processing
+01:34:14 - cmdstanpy - INFO - Chain [4] done processing
+01:34:14 - cmdstanpy - INFO - Chain [3] done processing
+01:34:14 - cmdstanpy - INFO - Chain [2] done processing
+01:34:14 - cmdstanpy - INFO - Chain [1] done processing
+01:34:14 - cmdstanpy - INFO - CmdStan start processing
+01:34:14 - cmdstanpy - INFO - Chain [1] start processing
+01:34:14 - cmdstanpy - INFO - Chain [2] start processing
+01:34:14 - cmdstanpy - INFO - Chain [3] start processing
+01:34:14 - cmdstanpy - INFO - Chain [4] start processing
+01:34:15 - cmdstanpy - INFO - Chain [4] done processing
+01:34:15 - cmdstanpy - INFO - Chain [3] done processing
+01:34:15 - cmdstanpy - INFO - Chain [2] done processing
+01:34:15 - cmdstanpy - INFO - Chain [1] done processing
+01:34:15 - cmdstanpy - INFO - CmdStan start processing
+01:34:15 - cmdstanpy - INFO - Chain [1] start processing
+01:34:15 - cmdstanpy - INFO - Chain [2] start processing
+01:34:15 - cmdstanpy - INFO - Chain [3] start processing
+01:34:15 - cmdstanpy - INFO - Chain [4] start processing
+01:34:15 - cmdstanpy - INFO - Chain [4] done processing
+01:34:15 - cmdstanpy - INFO - Chain [3] done processing
+01:34:15 - cmdstanpy - INFO - Chain [1] done processing
+01:34:15 - cmdstanpy - INFO - Chain [2] done processing
