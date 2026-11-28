@@ -1,0 +1,2 @@
+model,chains,warmup,sampling,rhat_max,bulk_ess_min,tail_ess_min,divergences,depth_limit
+chain_datefold3,4,1000,1000,1.0045,546.297,694.709,0,0

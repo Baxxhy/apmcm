@@ -1,0 +1,2 @@
+fit,draws,max_rhat,min_bulk_ess,min_tail_ess,divergences,depth_hits
+repeat_sensitivity,4000,1.0038,914.986,1306.65,0,0

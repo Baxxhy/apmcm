@@ -1,0 +1,9 @@
+{
+  "seed": 2811926,
+  "bootstrap_replicates": 1500,
+  "joined_score_draw_values": 40500,
+  "joined_radius_draw_values": 40500,
+  "checked_score_summary_rows": 81,
+  "score_quantile_max_abs_difference": 1.3052234570931631e-08,
+  "radius_quantile_match": true
+}

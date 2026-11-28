@@ -1,0 +1,2 @@
+model,chains,warmup,sampling,rhat_max,bulk_ess_min,tail_ess_min,divergences,depth_limit
+mixed_response_datefold4,4,1000,1000,1.00724,1248.42,1305.95,0,0

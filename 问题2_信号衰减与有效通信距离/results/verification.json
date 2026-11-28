@@ -1,0 +1,11 @@
+{
+  "raw_values": 17550,
+  "template_cells": 63,
+  "exported_draws": 2000,
+  "validation_records": 315,
+  "stan_fits_checked": 23,
+  "max_weight_error": 2.4980018054066022e-15,
+  "max_fusion_error": 6.280389019952537e-08,
+  "max_range_quantile_error_m": 6.070559393833719e-06,
+  "max_auc_quantile_error_m": 3.1518732157564955e-07
+}

@@ -1,0 +1,30 @@
+{
+  "input_sha256": "1328f92601a84d81dbf8e1404fa0eeabc36cdf17a7626d9746aa62794827d02e",
+  "checks": {
+    "108 calls and sixteen dates": true,
+    "ordered positive quartiles": true,
+    "structural F02 eligibility": true,
+    "documented pulse measurements": true,
+    "no duplicate complete rows": true,
+    "peak frequency omnibus": true,
+    "peak frequency Cliff delta": true,
+    "annotation-only rule": true,
+    "Bayes gates: all rows and dates": true,
+    "Bayes gates: metrics independently recomputed": true,
+    "Bayes gates: confusion": true,
+    "Elastic Net gates: all rows and dates": true,
+    "Elastic Net gates: metrics independently recomputed": true,
+    "Elastic Net gates: confusion": true,
+    "RF gates: all rows and dates": true,
+    "RF gates: metrics independently recomputed": true,
+    "RF gates: confusion": true,
+    "Training prior: all rows and dates": true,
+    "Training prior: metrics independently recomputed": true,
+    "Training prior: confusion": true,
+    "SHAP reproduces OOF model probabilities": true,
+    "all 17 four-chain fits meet diagnostics": true,
+    "posterior labels and samples": true,
+    "new-date predictive quadrature agrees to 1e-5": true
+  },
+  "mean_profile_quadrature_delta": 7.807718427343957e-08
+}

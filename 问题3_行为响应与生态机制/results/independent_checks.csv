@@ -1,0 +1,12 @@
+check,max_error,tolerance,pass
+paired 2x2 cells,0.0,0.0,True
+paired risk difference,0.0,1e-13,True
+exact McNemar,0.0,1e-30,True
+JS divergence in bits,1.1102230246251565e-16,1e-12,True
+complete grid simplex,1.1920928955078125e-07,2e-07,True
+fresh 31-node marginal vs 13-node saved grid,3.048052673176871e-06,0.0002,True
+RMST analytic vs direct survival integration,8.015561547836114e-10,2e-06,True
+capped positive NB mean vs enumerated mass,5.684341886080802e-14,1e-10,True
+each raw trial appears in exactly one fold,0.0,0.0,True
+date/paired-group crossings,0.0,0.0,True
+held-out joint log loss recomputed,4.440892098500626e-16,1e-11,True

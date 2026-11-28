@@ -1,0 +1,2 @@
+model,chains,warmup,sampling,rhat_max,bulk_ess_min,tail_ess_min,divergences,depth_limit
+mixed_response,4,1000,1000,1.00521,703.46,1161.44,0,0

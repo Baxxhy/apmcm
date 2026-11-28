@@ -1,3 +1,23 @@
+# The original no-argument analysis remains available for reproducibility.
+import sys
+
+if __name__ == "__main__" and sys.argv[1:] == ["--upgrade"]:
+    from pathlib import Path
+    import subprocess
+    root_path = Path(__file__).resolve().parent
+    steps = [
+        ("hill_fit.py",),
+        ("hill_fit.py", "--folds", "-1", "--crossed-sensitivity"),
+        ("legacy_compare.py",),
+        ("bootstrap.py",),
+        ("model_compare.py",),
+        ("upgrade_report.py",),
+        ("verify_upgrade.py",),
+    ]
+    for step in steps:
+        subprocess.run([sys.executable, *step], cwd=root_path, check=True)
+    raise SystemExit(0)
+
 from features import *
 from scipy.special import expit,logit
 from scipy.stats import norm

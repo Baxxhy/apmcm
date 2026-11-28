@@ -1,0 +1,13 @@
+model,actual,flat,mod,tv
+Bayes gates,flat,20,12,12
+Bayes gates,mod,19,11,10
+Bayes gates,tv,10,10,4
+Elastic Net gates,flat,35,8,1
+Elastic Net gates,mod,24,15,1
+Elastic Net gates,tv,14,10,0
+RF gates,flat,23,13,8
+RF gates,mod,12,18,10
+RF gates,tv,7,14,3
+Training prior,flat,38,6,0
+Training prior,mod,40,0,0
+Training prior,tv,21,3,0

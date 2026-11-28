@@ -1,0 +1,2 @@
+model,chains,warmup,sampling,rhat_max,bulk_ess_min,tail_ess_min,divergences,depth_limit
+hurdle,4,1000,1000,1.00724,889.394,1579.89,0,0

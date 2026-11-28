@@ -1,0 +1,2 @@
+model,chains,warmup,sampling,rhat_max,bulk_ess_min,tail_ess_min,divergences,depth_limit
+cure_aft_datefold2,4,1000,1000,1.00474,1555.22,1805.5,0,0

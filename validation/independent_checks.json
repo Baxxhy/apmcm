@@ -1,0 +1,18 @@
+{
+  "draws": 1000,
+  "score_max_absolute_error": 1.4889009414265075e-08,
+  "radius_draw_mismatches": 0,
+  "representative_score_draw_values": 270000,
+  "representative_radius_draw_values": 270000,
+  "recomputed_pareto": true,
+  "recomputed_eligible_ranking": true,
+  "recomputed_participant_medians": true,
+  "scenario_rows": 2430,
+  "radius_rows": 2430,
+  "paired_difference": 0.5179856115107914,
+  "unpaired_experiments": true,
+  "input_sha256": {
+    "propagation_posterior.npz": "9917c10ff45bc783e0c3f9176295ffe6fb8c7a6caf2cbc83bbbaa7cd671f7505",
+    "ising_grid.npz": "dde641488566b4880c71d9caa5a4914467a9f64dd77570c546465fed1df33f52"
+  }
+}

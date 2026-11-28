@@ -1,0 +1,2 @@
+fit,draws,max_rhat,min_bulk_ess,min_tail_ess,divergences,depth_hits
+held_64,4000,1.0042,772.067,1133.42,0,0
