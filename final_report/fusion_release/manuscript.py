@@ -28,7 +28,7 @@ def triplet(frame, key, digits=1):
     return " / ".join(f"{v:.{digits}f}" for v in t)
 
 
-def build():
+def manuscript_values():
     d={}
     tests=csv("q1_permutation_tests")
     specs=["raw6_primary","derived6_new","derived6_legacy"]
@@ -190,6 +190,11 @@ def build():
              q2rhat=f"{dp.max_rhat.max():.4f}",q1rhat=f"{dg.max_rhat.max():.4f}")
     mc=csv("q4_monte_carlo")
     d.update(mcse=f"{100*mc.shuffle_mcse.max():.2f}",half=f"{100*mc.absolute_half_sample_difference.max():.2f}")
+    return d
+
+
+def build():
+    d=manuscript_values()
     for template,output in [("manuscript_en.md.in","Integrated_paper.md"),("findings_zh.md.in","四问综合报告.md")]:
         (DEST/output).write_text(Template((HERE/template).read_text()).substitute(d).strip()+"\n",encoding="utf-8")
 
