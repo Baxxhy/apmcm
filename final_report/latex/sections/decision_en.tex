@@ -1,0 +1,161 @@
+\section{Communication effectiveness and conservation}\label{sec:decisions}
+
+\subsection{What a single playback can achieve}\label{sec:decision-estimand}
+
+The production measurements distinguish call types imperfectly. Propagation trials quantify how a known signal changes with distance, while paired playbacks quantify how a group responds to a natural call and to waves. The common identifier across the three experiments is call type. An individual call's peak frequency, its received spectrum and the behavior it caused cannot be linked trial by trial. We therefore transfer the three-channel fidelity $F_c(d)$ from the propagation analysis and the eight-state group distribution from the playback model. Using the observed call type avoids multiplying ecological effectiveness by the accuracy of a researcher's audio classifier.
+
+For call $c$, activity $s$, distance $d$ and group size $N$, let $b=(H,V,A)\in\{0,1\}^3$ denote any combination of head raising, vocalizing and approaching within 60~s. The joint probabilities $p_c(b)$ include simultaneous records of different behaviors in one observation window. We assign weights $w=(0.20,0.35,0.45)$ to orientation, vocal contact and possible recruitment. These weights express a management preference. The utility contrast and acoustic communication effectiveness score are
+\begin{align*}
+ u(b)&=w^\top b, & U_c&=\sum_b u(b)p_c(b),\\
+ \Delta U_c&=U_c-U_0, &
+ \mathrm{ACE}_c&=F_c(d)[\Delta U_c]_+, \qquad [z]_+=\max(z,0).
+\end{align*}
+The wave control supplies $U_0$ at matching covariates. The signed $\Delta U_c$ retains potential disadvantages. To summarize the observed activity mix, we average the three activity-specific scores with weights $(65,38,36)/139$ for commuting, searching and after feeding. Taking the positive part within activity prevents a loss in one activity from cancelling a gain assigned value in another.
+
+\paragraph{One draw from observations to a score.}
+Consider the first saved joint draw (behavioral chain 1, sample 405), eight commuting birds, 100~m and a two-voice call. Its three marginal behavior probabilities are $(0.3441,0.6499,0.2098)$, compared with $(0.0712,0.0483,0.0078)$ for waves. Weighting them gives $U_c=0.3907$, $U_0=0.0347$ and $\Delta U_c=0.3561$. The corresponding searching and after-feeding gains are 0.4196 and 0.4041. The sampled equal-channel fidelity is 0.6722, giving the activity-standardized score
+\[
+ 0.6722\{65(0.3561)+38(0.4196)+36(0.4041)\}/139\simeq0.2594 .
+\]
+This draw passes $F\geq0.50$ and $\mathrm{ACE}\geq0.08$ at 100~m. Its score, which combines marginal probabilities within one coherent draw, differs from the median score across future groups and tracks.
+
+\begin{table}[!htbp]\centering\small
+\caption{Decomposition of the worked draw at 100 m. The final column adds to the standardized ACE before rounding.}\label{tab:decision-draw}
+\begin{tabular}{lrrrrr}\toprule
+Activity & $U_c$ & $U_0$ & $\Delta U_c$ & ACE & Weighted contribution\\\midrule
+Commuting &.3907&.0347&.3561&.2393&.1119\\
+Searching &.4759&.0564&.4196&.2820&.0771\\
+After feeding &.4442&.0401&.4041&.2716&.0703\\\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Interpretation.}
+Both a physical correlation and a surveyor's assigned utility enter ACE. An observed joint probability of reception and action would require measured received sound and behavior in the same playback. The existing playback distance effect is already included in $p_c$.
+
+\subsection{A radius that passes both requirements continuously}\label{sec:decision-radius}
+
+Each of 1,600 simulations combines an independently sampled acoustic curve with a playback parameter draw. The isotonic branch samples the ten possible three-block multisets with their multinomial probabilities, independently by call. The Weibull branch draws nine channel curves jointly from the fitted propagation model. Within either branch, all stimuli share one simulated new-group intercept. Each natural call has its own new-track intercept, reused at all distances and activities. Waves have no natural-track effect. This construction preserves the paired behavioral comparison across a hypothetical group's exposures.
+
+Let $G=\{5+0.1j:j=0,\ldots,1950\}$ metres. For the chosen activity or standardized mix, define
+\[
+ R_c=\max\{r\in G:\ F_c(x)\geq\tau,\ \mathrm{ACE}_c(x)\geq\kappa
+                    \text{ for every }x\in G,\ 5\leq x\leq r\}.
+\]
+Failure at 5~m gives an empty interval coded as zero. Passing every point gives a right-censored value at 200~m. A later recovery cannot extend the connected radius. In the worked draw the first two-voice failure was acoustic at 172.6~m, giving $R_c=172.5$~m. The flat call failed its utility floor at 5~m in the same simulated group.
+
+\ResultTable{rtable}{Decision radius (m) for eight birds and the observed activity mix, with equal acoustic weights and $\kappa=0.08$. Entries are medians and central 95\% draw ranges.}{tab:radii}
+
+\PaperFigure{q4_decision_figure}{Matched decision radii and central 95\% ranges. Zero includes new-group/new-track draws that fail already at 5~m.}{fig:radii}{1.00}
+
+At $\tau=0.50$, the three starting-failure frequencies were 7.2\%, 4.3\% and 5.6\%. Neither propagation branch identifies an unconditional field range. The isotonic interval incorporates the assumed source blocks and future playback heterogeneity. The Weibull range also depends on its curve and error model. At the intermediate threshold of 0.60 the baseline isotonic medians were 58.1, 104.6 and 141.2~m.
+
+\subsection{Choosing a call at 50, 100 and 150 metres}\label{sec:decision-distance}
+
+Table~\ref{tab:decision-distances} follows the same group-size and activity policy across distance. As fidelity decreases, a group may still respond to playback, yet the two decision requirements can cease to hold. This difference is largest at sparsely sampled long distances.
+\begin{table}[!htbp]\centering\small
+\caption{Standardized baseline medians for eight birds. Each triplet follows flat, modulated and two-voice order. Natural trial counts are observed across group sizes.}\label{tab:decision-distances}
+\begin{tabular}{rllll}\toprule
+Distance (m) & Fidelity & Any response & ACE & Natural trials\\\midrule
+50 & .639 / .756 / .721 & .643 / .625 / .648 & .142 / .186 / .191 & 4 / 8 / 9\\
+100 & .443 / .625 / .678 & .592 / .557 / .615 & .091 / .133 / .163 & 14 / 5 / 11\\
+150 & .317 / .484 / .567 & .573 / .532 / .606 & .062 / .096 / .131 & 3 / 3 / 2\\\bottomrule
+\end{tabular}
+\end{table}
+
+Figure~\ref{fig:decision-eligibility} assigns one vote per draw at a specified distance. Among calls passing both thresholds, the largest ACE wins, with ties split equally. If none passes, the entire vote goes to that outcome. This pointwise rule supports a decision at a specified site. Ranking $R_c$ answers whether a call can meet requirements continuously from the near boundary.
+
+\PaperFigure{decision_detail_eligibility}{Eligible highest-score call at each distance and threshold, including draws with no eligible call. Baseline isotonic fidelity, zero loss, eight birds and $\kappa=0.08$.}{fig:decision-eligibility}{.93}
+
+We also evaluate Pareto membership on three objectives: fidelity, signed utility gain and gain in approach probability. A call is dominated if another call equals or exceeds it on every objective and exceeds it on at least one. Approach also contributes to utility. More than one call can belong to the front, even if every call fails an absolute cutoff.
+
+At 100~m under the strict tier, two-voice was non-dominated in 96.1\% of draws and had the largest unscreened score in 59.9\%. It was an eligible winner in 0.0\%. All three calls failed in 97.1\% of draws. At 150~m with the loose threshold, two-voice won 73.25\% of draws; at 0.60 none was eligible. For the longest nonempty radius at 0.70, isotonic gave modulated and two-voice 48.0\% and 48.3\% of votes, while Weibull gave 78.0\% and 17.8\%. The strict-tier choice depends on the propagation branch as well as on the location of the receiver.
+
+\subsection{Acoustic disturbance and sensitivity to decision preferences}\label{sec:decision-noise}
+
+To represent adverse sea conditions or additional background noise, scale the entire correlation curve by $F'=(1-\delta)F$, with $\delta$ between 0 and 0.20. Under one mapping behavior stays fixed. Under a second mapping each eight-state vector moves toward its matched wave control,
+\[
+\begin{gathered}
+ h(f,t)=\{1+\exp[-(f-t)/0.06]\}^{-1},\qquad
+ \eta=\min\{1,h(F',\tau)/h(F,0.50)\},\\
+ p'_c(b)=p_0(b)+\eta[p_c(b)-p_0(b)] .
+\end{gathered}
+\]
+This convex mixture preserves valid joint probabilities and scales response contrasts by $\eta$. At $\tau=0.50$ and zero loss $\eta=1$. A stricter $\tau$ can induce contraction even at zero proportional loss, so a pure threshold comparison uses the fixed-behavior mapping.
+
+\begin{table}[!htbp]\centering\small
+\caption{Median isotonic radii (m) as fidelity falls. The same draws, group size of eight, activity mix, $\tau=0.50$ and $\kappa=0.08$ apply in all rows.}\label{tab:decision-noise}
+\begin{tabular}{r rrr rrr}\toprule
+ &\multicolumn{3}{c}{Behavior held fixed}&\multicolumn{3}{c}{Behavior contracts}\\
+Loss & Flat & Modulated & Two-voice & Flat & Modulated & Two-voice\\\midrule
+0\%  &81.3&130.9&169.6&81.3&130.9&169.6\\
+5\%  &74.9&121.7&161.5&73.1&120.9&160.2\\
+10\% &68.5&111.6&152.9&65.5&109.2&151.7\\
+15\% &59.9&101.5&143.8&51.8&96.5&138.9\\
+20\% &47.8&91.2&134.3&40.4&83.2&123.7\\\bottomrule
+\end{tabular}
+\end{table}
+
+Under the contraction mapping at 100~m, a 20\% loss shifted the median probabilities of any behavior from 0.592 / 0.557 / 0.615 to 0.250 / 0.358 / 0.466. In the fixed-behavior case only the radii change. Neither the 20\% correlation decrement nor the assumed logistic width of 0.06 has a measured decibel equivalent.
+
+\begin{table}[!htbp]\centering\small
+\caption{Joint sensitivity to the behavioral weights and the minimum acceptable score. Cells report median radii (m) for flat / modulated / two-voice. Baseline isotonic branch, $\tau=0.50$, zero loss.}\label{tab:decision-weights}
+\begin{tabular}{llll}\toprule
+$w_H,w_V,w_A$ & $\kappa=0.05$ & $\kappa=0.08$ & $\kappa=0.12$\\\midrule
+$.20,.35,.45$ &84.7 / 144.3 / 169.7&81.3 / 130.9 / 169.6&69.6 / 117.1 / 162.6\\
+$1/3,1/3,1/3$ &84.7 / 144.5 / 169.7&81.3 / 136.8 / 169.6&75.9 / 126.3 / 161.9\\
+$.10,.25,.65$ &81.3 / 142.5 / 169.7&72.6 / 130.1 / 168.0&26.2 / 84.8 / 129.0\\\bottomrule
+\end{tabular}
+\end{table}
+
+Raising the floor penalizes a weak approach gain especially strongly when approach has weight 0.65. Under this preference the flat-call median falls from 72.6 to 26.2~m as $\kappa$ increases from 0.08 to 0.12. The baseline radius ordering persists over these nine combinations. The 684 policy settings include fixed sensitivity alternatives; no distribution over decision-makers' preferences was assumed.
+
+\subsection{Behavioral context and expected participation}\label{sec:decision-participation}
+
+\ResultTable{ctx}{Group outcomes at 100 m. Triplets give flat, modulated and two-voice predictions in order for eight birds, no loss and baseline weights. The unscreened best-score and Pareto frequencies answer relative questions.}{tab:context}
+
+Searching gives higher predicted any-response probabilities than commuting for each call. The model shares distance effects and information across contexts. At 100~m there were five modulated playbacks across activities and none during searching. The displayed searching values consequently have no direct observations for that call, activity and distance. At 150~m, none of the three natural-call types was played to a group of exactly eight. Counts across all group sizes are given in Table~\ref{tab:decision-distances}.
+
+\begin{table}[!htbp]\centering\small
+\caption{Marginal and multiple-response probabilities at 100 m under the standardized baseline. Each entry is a median after mixing the activity-specific state probabilities within draws.}\label{tab:decision-behaviors}
+\begin{tabular}{lrrrrr}\toprule
+Stimulus & Any & Two or more & Head-up & Vocal & Approach\\\midrule
+Waves &.108&.008&.063&.041&.009\\
+Flat &.592&.199&.297&.480&.027\\
+Modulated &.557&.204&.292&.398&.102\\
+Two-voice &.615&.194&.212&.530&.099\\\bottomrule
+\end{tabular}
+\end{table}
+
+For instance, two-voice has a higher median vocal probability than modulated, while their median approach probabilities are close. Table~\ref{tab:decision-behaviors} integrates over all states containing the named behavior. Several birds can contribute different behaviors to one group record. The 60~s observation window, actual time among responders and restricted mean waiting time retain the separate definitions from the playback analysis; the ACE weights value occurrence and assign no extra credit for a faster response.
+
+Let $Y$ denote the number participating and $q=E[Y/N\mid Y>0]$. Then $E[Y]=NqP(Y>0)$. At 100~m for eight birds, $q=0.25$ gives expected counts of 1.18 / 1.11 / 1.23, $q=0.50$ gives 2.37 / 2.23 / 2.46 and $q=0.75$ gives 3.55 / 3.34 / 3.69. At the same $q=0.50$ the medians are 0.77 / 0.73 / 0.78 for two birds and 4.75 / 4.43 / 4.92 for twenty. Values below one are possible for an unconditional expectation. Feasibility requires $Nq\geq1$ conditional on a responding group. Individual trajectories would be needed to estimate $q$.
+
+A population-average alternative integrates new group and track effects before taking utility contrasts. Its 100~m ACE medians are 0.097 / 0.149 / 0.174, compared with 0.091 / 0.133 / 0.163 for a paired future group and its particular tracks. The first target concerns many future playbacks, the second the variability facing a single new group.
+
+\subsection{Evidence limits, independent checks and field decisions}\label{sec:decision-verification}
+
+\paragraph{What the unpaired experiments identify.}
+A separate event calculation shows how much depends on the linkage assumption. Consider modulated calls at 150~m, eight birds and the standardized activity mix. Define $A$ as a randomly drawn isotonic source configuration meeting $F\geq0.50$, and $B$ as any visible response in a predictive 60~s playback. The sampled acoustic fraction is $a=0.2575$; averaging the conditional response probabilities gives $b=0.5333$. No observations pair these events in a common trial. If their modeled marginals are transported to a common target population, the Fréchet bounds are
+\[
+ \max(0,a+b-1)\leq P(A\cap B)\leq\min(a,b),
+ \qquad P(A\cap B)\in[0,0.2575].
+\]
+A further independence assumption gives $ab=0.1373$. These plug-in bounds describe possible dependence under specified modeled marginals. They do not quantify sampling uncertainty. Here the acoustic event refers to a modeled similarity crossing and the behavioral event includes responses also possible under waves. ACE separately values expected excess utility. Neither quantity identifies a hearing threshold.
+
+\paragraph{Verification depth.}
+An independent implementation reconstructed the first failed distance and reason on all 1,600 draws of 16 core policies, and on 16 stratified draws of each remaining policy (four per behavioral chain). Each draw covers three calls, three activities and their standardized average, or 12 outputs. The two tiers give $16\cdot1600\cdot12=307\,200$ and $668\cdot16\cdot12=128\,256$ directly reconstructed radii, a total of $435\,456$. In addition, all $13\,132\,800$ saved first-failure records were used to recompute all 8,208 summary rows, including near failures, censoring, tied ranks and field support. At representative distances the largest Monte Carlo standard error for an unscreened winner frequency was 1.25 percentage points; the largest difference between two halves was 4.38 points. At the baseline median first failures of 81.4 / 131.0 / 169.7~m, the numbers of corresponding natural playbacks within 10~m were 11 / 0 / 0. Numerical agreement and local empirical support address different uncertainties.
+
+\begin{table}[!htbp]\centering\small
+\caption{First failed constraint over all draws in the baseline isotonic policy. Percentages use full precision before rounding. No draw was right-censored.}\label{tab:decision-fail}
+\begin{tabular}{lrrrl}\toprule
+Call & Fidelity only & ACE only & Both & Trials within 10 m of median failure\\\midrule
+Flat &69.50\%&30.50\%&0.00\%&11\\
+Modulated &63.13\%&36.88\%&0.00\%&0\\
+Two-voice &73.56\%&26.38\%&0.06\%&0\\\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Field experiment and management.}
+The paired wave comparison establishes a group response advantage for natural calls. The original field study proposed contact and recruitment functions~\cite{ecology}; the natural-call comparisons here leave the recruitment ranking uncertain. To separate transmission from behavior, record a calibrated received spectrum and ambient noise at the observed group during each playback. Link that recording to the stimulus, distance, sea state, group size, individual tracks and event times under one trial identifier. Balance independent tracks and activities in the sparsely sampled 100--200~m interval, retaining paired wave controls. These data would estimate the channel-to-recognition relation, the participation fraction and the dependence illustrated above.
+
+In a foraging area with documented overlap between vessels and penguin groups, compare a rerouting or reduced-speed period against both its local baseline and a comparable untreated area. Log passage distance, speed, exposure and penguin activity. Report changes in received spectra and in response probabilities at comparable sea states and group sizes. The decision radii prioritize monitoring distances; a vessel setback requires a locally calibrated exposure--response relationship.

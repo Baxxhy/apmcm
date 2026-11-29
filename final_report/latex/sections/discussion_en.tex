@@ -1,0 +1,31 @@
+\section{What the three experiments establish together}
+\subsection{Call identity, contact and recruitment}
+
+A flat call had a higher source peak frequency than a modulated call in these recordings. If the distinguishing measurements at the source also determined the most effective long-range stimulus, one might expect the most identifiable call to retain the highest fidelity and elicit the strongest response. Figure~\ref{fig:synthesis} shows why that inference would be premature. Two-voice calls were frequently assigned to other classes on new recording dates, yet their acoustic range was the longest under the relaxed isotonic criterion. A listener may respond to a recognizable component of a signal even when the source measurements available to the analyst have limited predictive power. The experiments measure distinct parts of this explanation and leave the perceptual mechanism open.
+
+\PaperFigure{fusion_evidence}{Three cross-checks on the interpretation. (a) Random-forest confusion counts on held-out dates. (b) Isotonic block-sensitivity ranges and Weibull posterior intervals at three fidelity thresholds. (c) New-track prediction of the eight behavior states under two date partitions.}{fig:synthesis}{1.00}
+
+The ecological distinction matters for interpretation of approach. The original field study proposed contact and recruitment functions~\cite{ecology}. The paired wave comparison here shows that groups distinguish natural stimuli behaviorally. Identifying one natural type as a stronger recruitment signal would require a direct between-type contrast in approach, ideally with receiver levels and individual trajectories measured at the same time. A model that predicts all eight states well can support this future contrast without resolving it in the current sample.
+
+\subsection{What changes when the target is a new group?}
+
+A planner estimating an average response over many groups asks a different question from an observer about to play a single track to an unfamiliar group. Under each parameter draw the population calculation integrates the latent effects of group and track before taking the utility contrast. For a future encounter, the prediction retains those effects and shares the group intercept between the call and its control. Taking the positive part after these two operations need not give the same ACE. The sampling target also affects the width of the interval.
+
+\input{sections/target_table}
+
+At 100~m the two-voice ACE spans 0.033--0.360 for a future group and track, compared with 0.116--0.237 for the population-average calculation. The narrowing is consistent across types. Reporting only the latter would conceal how frequently a single group could fall below the decision floor. An informative follow-up would re-use some tracks across independently sampled groups and record the received spectrum for each, separating between-track differences from changes in exposure. Increasing the number of presentations of a single track would leave the first source of uncertainty unresolved.
+
+Predictions are conditional on recordings at the available site and distances. Leave-date validation tests sensitivity to date-specific conditions inside that study; leave-distance validation tests the cost of filling a missing distance. Neither exercise supplies an independent outcome for the integrated radius. The absence of such an outcome is the principal limitation when translating these results into habitat management.
+
+\PaperReferences
+\Needspace{8\baselineskip}
+\appendix
+\section{Reproducing three headline results}
+\label{app:replication}
+
+The listing uses the field pairs for the behavioral contrast, the 21 held-distance fused predictions for the endpoint comparison, and the 1,600 saved first-failure indices for the baseline decision. Running it from the repository root yields \texttt{51.8}, \texttt{95.6} and the median radius triplet \texttt{[81.3 130.9 169.6]}. The first value is in percentage points, the second is a percentage of a squared-error difference, and the last three are metres. The code keeps the three denominators separate.
+
+{\footnotesize\verbatiminput{code/reproduce_headlines.py}}
+
+A first-failure index of zero represents an empty admissible interval. An index equal to the grid length records a right-censored radius at the last grid point. This indexing convention makes it possible to reproduce the median with all draws included. The full analysis uses Python, NumPy, pandas, SciPy, scikit-learn, Matplotlib, CmdStanPy and CmdStan 2.36.0. The archived release provides the raw-input hashes, fixed folds, fitted model sources, posterior draws, and the extended independent verification routine.
+\href{https://github.com/Baxxhy/apmcm/tree/b8f42a9b7e4a3e9128701be814c839a311cea626/final_report/fusion_release}{Numerical release and complete analysis code.}

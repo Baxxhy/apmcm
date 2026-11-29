@@ -1,0 +1,255 @@
+\section{Behavioral responses to playback at sea}\label{sec:playback}
+
+\subsection{What changes when a group hears a natural call?}
+
+Each of 139 groups heard a natural penguin call and a wave control on the same date.
+Observers recorded whether any bird raised its head (\(H\)), vocalized (\(V\)), or approached
+(\(A\)) during the next 60~s \cite{dataset,ecology}. Different members could perform the three
+actions. The two presentations to each group form one experimental pair.
+
+Across 12 dates, groups ranged from 1 to 40 birds (median eight). Flat, modulated and
+two-voice calls used 11, 7 and 10 recordings for 48, 33 and 58 groups, respectively. All
+controls used one wave recording. Each group heard only one natural type. Call--wave
+comparisons share the group and its activity, whereas natural types are compared across
+groups. Distance changed within 90 pairs and group size within two. Each presentation
+therefore uses its own recorded distance and size.
+
+\begin{table}[!htbp]\centering
+\caption{Paired outcomes for 139 groups. Each row counts both presentations of every group.
+The last column is the observed call minus wave risk difference in percentage points.}
+\label{tab:behpaired}\small
+\begin{tabular}{@{}lrrrrr@{}}\toprule
+Response & Neither & Waves only & Call only & Both & Difference (pp)\\\midrule
+Any behavior & 47 & 2 & 74 & 16 & 51.8\\
+Head raising & 81 & 3 & 45 & 10 & 30.2\\
+Vocalizing & 61 & 2 & 73 & 3 & 51.1\\
+Approaching & 116 & 0 & 23 & 0 & 16.5\\\bottomrule
+\end{tabular}
+\end{table}
+
+Response rates were \(90/139=64.7\%\) for calls and \(18/139=12.9\%\) for waves. Their paired
+risk difference was \(\widehat{\Delta}=(74-2)/139=0.518\). Under equal marginal probabilities
+each discordant pair favors either stimulus with probability one half. An exact two-sided
+McNemar test on the 76 discordant pairs gives
+\(p=7.75\times10^{-20}\). Resampling the 139 intact pairs 2,000 times gives a 95\% interval
+of 43.2--60.4 percentage points. A multinomial model for the four paired outcomes with a
+Dirichlet\((\tfrac12,\tfrac12,\tfrac12,\tfrac12)\) prior gives a posterior median difference of
+51.0 points and a 95\% credible interval of 42.2--59.8 points.
+
+Vocalizing showed the largest marginal increase. Natural calls elicited responses from 36 of
+38 searching groups, 35 of 65 commuting groups and 19 of 36 groups after feeding. The
+corresponding wave counts were 5, 6 and 7. We standardize subsequent comparisons for
+activity, distance and group size.
+
+In 15 of 48 flat-call trials a group raised a head and vocalized without approaching. Vocalizing
+alone was the most frequent nonzero pattern for two-voice calls (18 of 58). No wave-control trial
+produced two or more behaviors. Pooling natural types, the eight-state distribution has a
+Jensen--Shannon divergence of 0.315 bits from the control distribution. Swapping call and wave
+labels within each pair gives a permutation \(p=0.0001\) (9,999 permutations). This comparison
+retains shifts in the mix of responses that the binary indicator of any behavior discards.
+
+\begin{table}[!htbp]\centering\small
+\caption{Observed trials in each joint state. The digits denote head raising, vocalizing and approaching.}
+\label{tab:behobserved}
+\begin{tabular}{@{}lrrrrrrrrr@{}}\toprule
+Stimulus & 000 & 001 & 010 & 011 & 100 & 101 & 110 & 111 & Total\\\midrule
+Waves & 121 & 0 & 5 & 0 & 13 & 0 & 0 & 0 & 139\\
+Flat & 19 & 0 & 8 & 0 & 2 & 1 & 15 & 3 & 48\\
+Modulated & 12 & 0 & 3 & 3 & 4 & 1 & 6 & 4 & 33\\
+Two-voice & 18 & 1 & 18 & 2 & 4 & 1 & 7 & 7 & 58\\\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Predicting eight response patterns}\label{sec:eightstate}
+
+We encode each 60-s trial by \(b=(h,v,a)\in\{0,1\}^3\). For example, \(110\) denotes head
+raising and vocalizing with no observed approach. The primary model predicts all eight
+patterns jointly. Conditional on covariates \(x\), group effect \(u_g\) and track effect \(v_t\),
+the probability of pattern \(b\) is
+\begin{equation}
+ p_b(x,u_g,v_t)=P(H=h\mid x,u_g,v_t)\,
+ P(V=v\mid h,x,u_g,v_t)\,P(A=a\mid h,v,x,u_g,v_t).
+ \label{eq:chain}
+\end{equation}
+Each conditional logit includes stimulus type, activity, \(\log(d/80)\) for distance in meters
+and \(\log(N/8)\) for the observed group size. The second logit adds \(h\), and the third adds
+\(h\) and \(v\). This ordering factors a joint distribution of events seen during the same
+minute. It makes no assumption about which bird moved first. A group intercept enters both
+presentations and all three logits. A track intercept enters the natural-call logits whenever
+that recording is played. We use zero-centered normal priors on fixed effects, with standard
+deviations of 2 for intercepts, 1.6 for stimulus contrasts, 0.75 for activity, 0.65 for log
+distance and log size, and 1 for preceding behaviors. The group and track scales have half-normal
+priors with scales 0.7 and 0.5.
+
+For a new group hearing a new natural recording, we integrate the product in
+Eq.~\eqref{eq:chain} over its shared effects using 13-point Gauss--Hermite quadrature. Integrating
+the joint probability preserves the dependence induced by the shared effects.
+Summing the resulting states gives the chance of any response, \(1-p_{000}\), and of two or
+more responses, \(p_{011}+p_{101}+p_{110}+p_{111}\).
+
+\ResultTable{patterns}{Posterior mean probabilities for eight commuting birds at 100~m. The three digits denote head raising, vocalizing and approaching. Trial counts include all observed group sizes at this stimulus, activity and distance.}{tab:patterns}
+
+At these settings, a flat call increases \(P(110)\) by 0.179 relative to waves
+(pointwise 95\% credible interval 0.083--0.297). A two-voice call increases \(P(010)\) by 0.244
+(0.132--0.378), and a modulated call increases \(P(111)\) by 0.066 (0.016--0.157).
+Each contrast subtracts its matched control within the same posterior draw. All four
+commuting groups hearing a modulated call at 100~m showed no visible response. Only one of
+those groups had eight members. The fitted \(P(000)=0.466\) pools observations from other
+distances, activities and group sizes.
+
+The complementary Ising model assigns probability proportional to
+\(\exp(\theta^\top b+J_{HV}hv+J_{HA}ha+J_{VA}va)\), summing over eight states to normalize
+it. Its pair coefficients describe conditional log odds ratios at fixed group and track
+effects. For a two-voice call under the same conditions, \(J_{HV}\) has median 1.02
+(0.11--1.96). Head raising and vocalizing were positively associated at fixed approach
+status. The data permit the two actions to come from different birds.
+
+\begin{table}[!htbp]\centering\small
+\caption{Conditional associations in the Ising model for eight commuting birds at 100~m.
+Cells give posterior median log odds ratios and pointwise 95\% credible intervals.}
+\label{tab:behedges}
+\begin{tabular}{@{}lccc@{}}\toprule
+Stimulus & Head--vocal & Head--approach & Vocal--approach\\\midrule
+Waves & \(0.39\,[-0.68,1.47]\) & \(0.45\,[-0.81,1.68]\) & \(0.47\,[-0.74,1.71]\)\\
+Flat & \(1.16\,[0.30,2.02]\) & \(0.91\,[-0.18,2.00]\) & \(0.81\,[-0.34,1.95]\)\\
+Modulated & \(1.09\,[0.14,2.08]\) & \(0.90\,[-0.27,2.08]\) & \(0.98\,[-0.25,2.19]\)\\
+Two-voice & \(1.02\,[0.11,1.96]\) & \(1.07\,[-0.04,2.18]\) & \(0.87\,[-0.30,2.10]\)\\\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Predicting an encounter on a held-out date}
+
+We assess two uses of the model. A field prediction for a previously untested recording
+integrates over a new natural track. A repeat playback of a known recording can use its
+fitted track effect. Both predictions integrate over a new group. In the second case a
+recording absent from the training set still uses the new-track distribution. The wave
+control uses only the group effect.
+
+All observations from a date, including both presentations to each group, stay in the same
+fold \cite{blocked}. We fit each model under two five-fold allocations of the same 12 dates.
+The original allocation and the regenerated allocation share one fold. After matching the
+fold labels, 44 of the 139 pairs move between folds. They provide a sensitivity analysis to
+date allocation. The 113 and 114 natural-call presentations whose tracks had been heard in
+training under the two allocations also allow a direct assessment of track reuse.
+
+\ResultTable{q3cv}{Five-fold prediction under two groupings of the same dates. Both predictions concern a new group. The reuse rule conditions on a known natural track when available. Lower scores are better.}{tab:q3cv}
+
+The joint log loss averages \(-\log\widehat p_{b_i}\) for the actually observed pattern.
+The joint Brier score sums the eight squared probability errors per trial. The any-response
+Brier score instead compares \(1-\widehat p_{000}\) with the binary occurrence of at least
+one behavior. The empirical baseline estimates smoothed pattern frequencies separately for
+each stimulus. The ridge chain uses the same behavior order and regularized logistic
+regressions without group or track intercepts. For the original allocation its joint log
+loss was 1.1284. Allowing a separate log-distance slope for each stimulus raised it to 1.1499.
+The same change increased the loss for all six behavior orders, supporting a common distance
+slope within each stage of the primary chain.
+
+For new tracks, the Ising minus hierarchical-chain joint loss was \(-0.0116\)
+(\(-0.0333,0.0090\)) on the original allocation and \(-0.0116\) (\(-0.0330,0.0099\)) on the
+regenerated allocation. These 95\% intervals resample the 12 dates with their fixed
+out-of-fold losses. Ising also had the smaller any-response Brier score under both
+allocations. Track reuse improved joint loss only slightly. The ridge and empirical models
+exchanged rank when the dates were reassigned. We retain the chain for standardized response
+contrasts and for the communication index, and use Ising to characterize behavioral
+association. The differences on these dates give little evidence of a persistent advantage
+in predicting all eight outcomes.
+
+The aggregate scores include 139 wave controls, 121 of which have state \(000\).
+Table~\ref{tab:behtrack} isolates the natural tracks and compares repeated recordings on the same
+test rows. On both partitions the gain from conditioning on the recording is smaller than
+0.007 log-loss units among trials where reuse is possible. Both rules give the same prediction
+for a previously unheard natural recording.
+
+\begin{table}[!htbp]\centering\small
+\caption{Hierarchical-chain joint log loss on natural-call subsets. A track is seen if the
+held-out recording occurred on a training date.}
+\label{tab:behtrack}
+\begin{tabular}{@{}lrrccc@{}}\toprule
+Date partition & Seen \(n\) & Unseen \(n\) & Seen, new-track rule & Seen, reuse & Unseen\\\midrule
+Original & 113 & 26 & 1.6670 & 1.6636 & 1.7026\\
+Regenerated & 114 & 25 & 1.6866 & 1.6803 & 1.8003\\\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Group size, activity and time until the first response}\label{sec:waiting}
+
+At 100~m the predicted probability of any response to a two-voice call was 0.727, 0.573 and
+0.468 for commuting groups of 2, 8 and 20 birds. Holding group size at eight changes this
+probability to 0.671 for searching groups and 0.614 after feeding. Group size was observed
+in the field, and the response is triggered by the first individual to act. These comparisons
+describe groups encountered under different conditions. Local support varies sharply. At
+100~m, all four searching groups hearing two-voice calls responded, whereas no searching group
+heard a modulated call at that distance.
+
+\begin{table}[!htbp]\centering\small
+\caption{Posterior mean probability of any response at 100~m for groups of 2 / 8 / 20 birds,
+in that order. Each row varies group size while keeping the activity fixed.}
+\label{tab:behsize}
+\begin{tabular}{@{}lcccc@{}}\toprule
+Activity & Waves & Flat & Modulated & Two-voice\\\midrule
+Commuting & .192 / .115 / .084 & .714 / .562 / .460 & .685 / .534 / .438 & .727 / .573 / .468\\
+Searching & .233 / .146 / .110 & .786 / .648 / .550 & .755 / .615 / .521 & .805 / .671 / .571\\
+After feeding & .206 / .125 / .092 & .743 / .595 / .492 & .713 / .565 / .469 & .760 / .614 / .510\\\bottomrule
+\end{tabular}
+\end{table}
+
+For each behavior, \(T\) denotes time from stimulus onset to the first bird beginning that
+action. The event flags determine whether it occurred within 60~s. Four negative vocal flags
+had recorded latencies, as did five negative approach flags. We keep those trials as non-events.
+Nine head raises recorded at 0~s count as immediate events. Across all responders, mean onset
+times were 2.21, 4.69 and 10.13~s for head raising, vocalizing and approaching, with medians
+of 2.0, 3.1 and 8.0~s. If \(p=P(T\le60)\) and \(m=E[T\mid T\le60]\), the restricted mean is
+\begin{equation}
+ R_{60}=E[\min(T,60)]=p\,m+(1-p)60 .
+ \label{eq:rmst}
+\end{equation}
+Thus a group that stays still contributes its observed 60~s of waiting. For the primary
+predictions, \(p\) comes from the joint chain and \(m\) is pooled across the recorded events
+for that behavior.
+
+\ResultTable{latency}{Posterior mean event probability / restricted mean waiting time (s) for eight commuting birds. The last columns give the number tested and the three event counts at that distance across observed group sizes.}{tab:latency}
+
+From 50 to 150~m, the fitted probability of a head raise to a flat call falls from 0.44 to
+0.27, and its restricted mean rises from 34.6 to 44.5~s. The time assigned to a responding
+group in this calculation is the same at both distances. At 100~m the estimated restricted
+wait for a vocal response is 32.9~s for two-voice calls and 35.5~s for flat calls, largely
+reflecting the higher vocal incidence for two-voice calls. None of the 139 control trials
+contained an approach, so a control-specific time among approaching groups is unavailable.
+The absence of a visible response leaves perception unmeasured.
+For a flat call at 100~m the 95\% interval for restricted mean head-up waiting time is
+31.9--49.6~s, with the pooled mean among responders held fixed. This interval propagates
+uncertainty in the chance of observing a head raise.
+
+\subsection{Intensity and checks against field observations}\label{sec:intensity}
+
+Initiation, effort and waiting measure different parts of a response. The intensity model
+assigns probability \(1-p_+\) to zero and, conditional on a positive response, uses a
+zero-truncated negative binomial distribution. Separate group and natural-track effects enter
+the occurrence and positive-intensity components. Head-up and approach durations are measured
+in integer seconds. An observed duration of 60~s receives the probability of the whole upper
+tail, covering four head-up and seven approach records. Vocal intensity counts calls. Both of
+its components include \(\log(1+\text{pre-playback call count})\).
+
+\ResultTable{intensity}{Posterior medians of expected intensity, averaged across responding and nonresponding groups. Predictions concern eight commuting birds at 100~m with zero pre-playback calls.}{tab:intensity}
+
+For a flat call, the estimated mean head-up duration among groups that raised a head was
+19.60~s. Including silent or motionless trials gives 6.70~s per playback. Among groups that
+vocalized, a modulated call elicited an estimated mean of 3.76 calls, compared with 1.70
+per playback across all groups. In date holdouts the negative binomial and Poisson hurdle
+models gave vocal count log losses of 1.034 and 1.037, and mean absolute count errors of
+1.105 and 1.092. The two distributions gave similar predictions for this endpoint.
+
+A supplementary mixture-cure Weibull regression estimates a susceptible fraction \(\pi\) and
+survival \(S_u(t)=\exp[-(t/\lambda)^k]\) among susceptible groups. Its 60-s incidence is
+\(\pi[1-S_u(60)]\). Non-events are right-censored at 60~s and immediate head raises are
+interval-censored in the first half-second. On held-out dates, absolute errors in median
+onset among responders were 1.55, 3.22 and 6.02~s for the three behaviors. Training-fold
+pooled medians yielded 1.32, 3.00 and 6.00~s. These observations favor pooling event times
+for the main waiting-time estimates and provide limited information on eventual susceptibility.
+
+\PaperFigure{behavior_detail}{Group counts by stimulus and behavior pattern. Points mark observations and horizontal lines give 95\% posterior predictive intervals. Each cell is centered on its predictive median. The simulations retain fitted group and track effects for the field trials.}{fig:behavior_detail}{.93}
+
+All 32 observed counts fall inside their individual predictive intervals. For instance, 18
+two-voice trials produced vocalizing alone, against a replicated median of 15 and an interval
+of 7--25. The check measures fit to the sampled groups. Table~\ref{tab:q3cv} evaluates the
+separate task of predicting a new date.

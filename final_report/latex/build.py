@@ -9,7 +9,6 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 HERE = Path(__file__).resolve().parent
 DOCUMENTS = ("paper_en", "paper_zh")
-FIGURES = ("q4_decision_figure", "fusion_evidence", "q1_acoustic_figure")
 COMPILE_ERRORS = re.compile(
     r"Missing character:|There were undefined (?:references|citations)|"
     r"(?:Reference|Citation) .+? undefined|multiply defined|"
@@ -38,13 +37,12 @@ def source_bundle():
     target = HERE / "apmcm_bilingual_source.zip"
     files = {name: HERE / name for name in (
         "paper_en.tex", "paper_zh.tex", "apmcm-paper.sty", "tables.tex",
-        "references.tex", "build.py", "README.md",
+        "references.tex", "build.py", "README.md", "export_tables.py",
+        "figures_zh.py", "acoustic_details.py", "behavior_detail.py", "decision_detail_plot.py",
     )}
-    for figure in FIGURES:
-        local_path = HERE / "figures" / f"{figure}.pdf"
-        files[f"figures/{figure}.pdf"] = (local_path if local_path.is_file() else
-                                         HERE.parent / "fusion_release" / "results" / local_path.name)
-        files[f"figures/{figure}_zh.pdf"] = HERE / "figures" / f"{figure}_zh.pdf"
+    for pattern in ("sections/*.tex", "figures/*.pdf", "code/*.py"):
+        for path in HERE.glob(pattern):
+            files[path.relative_to(HERE).as_posix()] = path
     with ZipFile(target, "w") as archive:
         for name, source in sorted(files.items()):
             info = ZipInfo(name)

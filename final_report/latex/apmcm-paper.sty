@@ -15,14 +15,25 @@
 \else
   \newcommand{\PaperText}[2]{#1}
 \fi
-\RequirePackage[a4paper,top=22mm,bottom=21mm,left=20mm,right=20mm,headheight=15pt,headsep=6mm]{geometry}
+\RequirePackage[a4paper,top=22mm,bottom=22mm,left=21mm,right=21mm,headheight=15pt,headsep=6mm]{geometry}
 \RequirePackage{amsmath,amssymb,graphicx,booktabs,caption,float}
-\RequirePackage{fancyhdr,lastpage,titlesec,xcolor}
-\definecolor{paperink}{HTML}{174357}
-\definecolor{paperlink}{HTML}{146179}
+\RequirePackage{fancyhdr,lastpage,tabularx,array,verbatim,needspace}
+\RequirePackage[section]{placeins}
+\RequirePackage{flafter}
+\setcounter{topnumber}{3}
+\setcounter{bottomnumber}{2}
+\setcounter{totalnumber}{5}
+\setlength{\@fpsep}{12pt plus .25fil}
+\renewcommand{\topfraction}{.88}
+\renewcommand{\bottomfraction}{.80}
+\renewcommand{\textfraction}{.10}
+\renewcommand{\floatpagefraction}{.75}
+\ifdefined\PaperChinese
+  \linespread{1.16}
+\fi
 \RequirePackage[unicode,hidelinks]{hyperref}
-\hypersetup{colorlinks=true,linkcolor=paperink,urlcolor=paperlink,citecolor=paperlink,
-            pdfdisplaydoctitle=true,bookmarksnumbered=true}
+\pdfstringdefDisableCommands{\def\\{ }\def\enspace{ }}
+\hypersetup{pdfdisplaydoctitle=true,bookmarksnumbered=true}
 \renewcommand{\contentsname}{\PaperText{Contents}{目录}}
 \renewcommand{\refname}{\PaperText{References}{参考文献}}
 \renewcommand{\figurename}{\PaperText{Figure}{图}}
@@ -36,10 +47,6 @@
 \fi
 \fancyhead[R]{\small\sffamily\PaperText{Page \thepage\ of \pageref*{LastPage}}{第 \thepage\ 页，共 \pageref*{LastPage} 页}}
 \renewcommand{\headrulewidth}{0pt}
-\titleformat{\section}{\Large\sffamily\bfseries\color{paperink}}{\thesection}{.65em}{}
-\titleformat{\subsection}{\large\sffamily\bfseries\color{paperink}}{\thesubsection}{.65em}{}
-\titlespacing*{\section}{0pt}{1.25ex plus .35ex}{.7ex}
-\titlespacing*{\subsection}{0pt}{1.2ex plus .3ex}{.55ex}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{.43em plus .08em minus .05em}
 \setlength{\emergencystretch}{1.5em}
@@ -51,14 +58,16 @@
               justification=raggedright,singlelinecheck=false}
 \newcommand{\ResearchTitle}[2]{%
   \hypersetup{pdftitle={#1},pdfsubject={#2}}%
-  {\small\sffamily\color{paperink}#2\par}\vspace{1.2em}%
-  {\LARGE\bfseries\color{paperink}#1\par}\vspace{.3em}%
-  {\color{paperink}\hrule height .8pt}\vspace{1.05em}}
-\newcommand{\ResearchContents}{\tableofcontents\clearpage}
+  \begin{center}
+    {\small #2\par}\vspace{.7em}
+    {\LARGE\bfseries #1\par}
+  \end{center}}
+\newcommand{\ResearchContents}{\begingroup\fontsize{10pt}{12.5pt}\selectfont\setlength{\parskip}{0pt}\tableofcontents\endgroup\clearpage}
 \input{tables.tex}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
 \newsavebox{\papertablebox}
 \newcommand{\ResultTable}[3]{%
-  \begin{table}[H]\centering
+  \begin{table}[!htbp]\centering
   \caption{#2}\label{#3}%
   \begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}%
   \sbox{\papertablebox}{\csname PaperTable#1\endcsname}%
@@ -67,15 +76,13 @@
   \else\usebox{\papertablebox}\fi
   \endgroup\end{table}}
 \newcommand{\PaperFigure}[4]{%
-  \begin{figure}[H]\centering
+  \begin{figure}[!htbp]\centering
   \ifdefined\PaperChinese
     \includegraphics[width=#4\linewidth]{figures/#1_zh.pdf}%
   \else
-    \IfFileExists{figures/#1.pdf}
-      {\includegraphics[width=#4\linewidth]{figures/#1.pdf}}%
-      {\includegraphics[width=#4\linewidth]{../fusion_release/results/#1.pdf}}%
+    \includegraphics[width=#4\linewidth]{figures/#1.pdf}%
   \fi
   \caption{#2}\label{#3}\end{figure}}
 \newcommand{\PaperReferences}{%
-  \phantomsection\addcontentsline{toc}{subsection}{\refname}%
+  \FloatBarrier\phantomsection\addcontentsline{toc}{subsection}{\refname}%
   \input{references.tex}}

@@ -8,6 +8,7 @@ import re
 import subprocess
 import sys
 import tempfile
+import fitz
 from unittest.mock import patch
 
 import matplotlib
@@ -149,7 +150,11 @@ def main():
                 with matplotlib.rc_context():
                     render()
         for name in ("fusion_evidence", "q1_acoustic_figure", "q4_decision_figure"):
-            (out / f"{name}_zh.pdf").write_bytes((working / f"{name}.pdf").read_bytes())
+            for source, target in [(working / f"{name}.pdf", out / f"{name}_zh.pdf"),
+                                   (RELEASE / "results" / f"{name}.pdf", out / f"{name}.pdf")]:
+                with fitz.open(source) as doc:
+                    doc.recolor(1)
+                    doc.save(target, garbage=4, deflate=True)
 
 
 if __name__ == "__main__":

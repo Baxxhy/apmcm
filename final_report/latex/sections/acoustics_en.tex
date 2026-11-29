@@ -1,0 +1,151 @@
+\section{Call structure and cross-date identification}\label{sec:structure}
+\subsection{What was measured in the source calls?}\label{sec:production-audit}
+
+Data01 contains 108 labeled calls recorded on 16 dates, with 1--25 calls per date~\cite{dataset}. False Bay contributes 105 calls and Sea Point three. No row is duplicated. Dates identify shared recording conditions; the data provide no individual bird identifiers.
+
+Duration measures the length of the call, F01 the first fundamental, and Fpeak the frequency of maximum spectral energy. Q25, Q50 and Q75 mark the frequencies below which 25, 50 and 75\% of spectral energy occurs. These six measures are complete, positive, and all quartiles are correctly ordered. Six flat-call peak frequencies fell outside their class's \(1.5\,\mathrm{IQR}\) fences. We retained them because the recordings provide no evidence of a measurement error.
+
+\ResultTable{descriptive}{Source measurements. Values are median [first quartile, third quartile]. The last column counts measured flat, modulated and two-voice calls.}{tab:descriptive}
+
+\PaperFigure{q1_acoustic_figure}{Peak frequencies in 108 calls and one illustrative spectrogram per type. The 12~kHz example recordings were analysed using a 512-sample Hann window with 448-sample overlap. Shading gives power relative to each clip maximum.}{fig:q1_acoustic_figure}{.88}
+
+Only the 108 measured calls entered the classifier. Cutting the three examples into segments would repeat the same source in training and testing.
+
+\subsection{Feature differences and multivariate evidence}\label{sec:production-tests}
+
+Flat calls had a median peak of 916~Hz, against 831~Hz in modulated calls and 829.5~Hz in two-voice calls. Their corresponding mean (SD) was 868.9 (206.4), 667.4 (316.0) and 676.2 (321.2)~Hz. The relatively low first quartiles of the two latter types help explain the difference between mean and median. Median durations differ by just 0.02~s across the three types. A difference in average spectral position can therefore coexist with extensive overlap in individual measurements.
+
+F02 describes a second fundamental and is available for all 24 two-voice calls. Pulse rate was measured for 34 of 40 modulated calls and 20 of 24 two-voice calls. Flat calls have no measured pulse rate. The table does not distinguish an unmeasurable pulse train from a missing measurement in the other ten records. Both fields and their missingness indicators were excluded from classification. Coding F02 as zero elsewhere would disclose the two-voice label before the classifier saw a spectrum.
+
+We applied six Kruskal--Wallis tests, one per shared feature. We also permuted labels within each date and recomputed the rank statistic 4,999 times, preserving the number of calls of each type on each date. Holm correction was applied separately to each family of six \(p\)-values. The ordinary and restricted tests answer different questions when a date contributes an unusual mix of call types.
+
+\begin{table}[!htbp]\centering\small
+\caption{Univariate rank tests across the three call types. Both probability columns are Holm-adjusted within six features.}\label{tab:q1ranks}
+\begin{tabular}{lrrr}\toprule
+Feature & Kruskal--Wallis \(H\) & Ordinary \(p\) & Within-date \(p\)\\\midrule
+Duration & 2.523 & .8497 & .6288\\
+F01 & 9.144 & .0517 & .0070\\
+Fpeak & 12.276 & .0130 & .0036\\
+Q25 & 2.157 & .8497 & .9816\\
+Q50 & 6.425 & .1610 & .4472\\
+Q75 & 0.520 & .9816 & .8497\\\bottomrule
+\end{tabular}\end{table}
+
+Eighteen two-sided Mann--Whitney contrasts compared the six shared features in all three class pairs. A nineteenth compared pulse rates among measured modulated and two-voice calls. For flat against modulated, Fpeak yielded \(U=1240\), rank-biserial effect \(2U/(44\cdot40)-1=0.409\) and Holm-adjusted \(p=0.0244\). Equivalently, a random flat--modulated pair has an estimated 0.705 probability of ordering the peak higher for flat, counting ties as half. This contrast used the ordinary two-sided test; the date-restricted evidence above concerns the three-class omnibus test.
+
+For the joint test we standardized the six columns and used Euclidean distance in PERMANOVA~\cite{permanova}. With \(T=\sum_i\|z_i-\bar z\|^2\) and \(W=\sum_c\sum_{i\in c}\|z_i-\bar z_c\|^2\), the statistics are \(F^\ast=[(T-W)/2]/[W/105]\) and \(R^2=1-W/T\). PERMDISP~\cite{permdisp} compared distances to the observed class centroid, scaled by \(\sqrt{n_c/(n_c-1)}\). Both procedures used within-date permutations.
+
+\ResultTable{versions}{Joint differences and dispersion. The first row uses the six measured features; the others assess sensitivity to the feature representation and dispersion test.}{tab:versions}
+
+The primary result associates 4.87\% of total variation with type, with \(p=0.0216\) and dispersion \(p=0.1740\). Date blocking defines the null distribution. Replacing Q25 and Q75 by bandwidth \(B=Q75-Q25\) and quartile asymmetry \((Q75+Q25-2Q50)/B\) also changes dispersion (\(p=0.0288\)). The legacy calculation recomputed unadjusted centroid radii after each shuffle. These sensitivity results make the representation material to interpretation.
+
+\subsection{Identification on a new recording date}\label{sec:classification}
+
+Each of five fixed folds withheld whole dates, following the rationale for temporal blocking~\cite{blocked}. The folds contained 25, 21, 18, 26 and 18 calls from 1, 4, 4, 2 and 5 dates, respectively. Each call contributed one held-out prediction per model. Standardization for prediction used the corresponding training fold. Date, location, the two structurally incomplete features and the three example recordings did not enter the predictor matrix.
+
+The training-frequency model assigns the class proportions seen on its training dates. Ridge multinomial regression tests a linear boundary; shrinkage linear discriminant analysis stabilizes the common covariance estimate. The forest uses 300 trees, a minimum leaf size of four and a feature fraction of 0.8. A regularized Bayesian multinomial regression provides interpretable log odds. With flat as the reference, its probability for class \(c\) satisfies
+\begin{equation}
+ P(Y=c\mid z,\alpha,\beta)=
+ \frac{\exp(\alpha_c+z^\top\beta_c)}
+      {\sum_{j=1}^3\exp(\alpha_j+z^\top\beta_j)},\qquad
+ (\alpha_{\rm flat},\beta_{\rm flat})=(0,0).
+ \label{eq:call-classification}
+\end{equation}
+The other intercepts have \(\mathcal N(0,1.5^2)\) priors and standardized slopes \(\mathcal N(0,0.75^2)\) priors. We averaged predictive probabilities across posterior draws before computing scores. Accuracy weights each call equally; balanced accuracy weights each class's recall equally. Macro-F1 averages class-specific F1 scores. Log loss uses the probability assigned to the observed class and penalizes confident mistakes.
+
+\ResultTable{classification}{Prediction on held-out recording dates. Recalls are given in flat, modulated and two-voice order. Lower log loss is better.}{tab:classification}
+
+The forest recognized 43 of 108 calls. Of 44 flat calls, 20 were correct, 16 were assigned to modulated and 8 to two-voice. Of 40 modulated calls, 15 were assigned to flat and 6 to two-voice. Of 24 two-voice calls, 7 went to flat, 13 to modulated and only 4 were recognized. The forest improved macro-F1 over the frequency model (0.362 versus 0.234), while its log loss was slightly higher (1.101 versus 1.081). Group separation does not guarantee accurate prediction of an individual call.
+
+The full-data Bayesian coefficient for Fpeak was \(-0.71\;[-1.24,-0.21]\) for modulated versus flat calls per standard deviation; F01 was \(-0.60\;[-1.22,-0.04]\) for two-voice versus flat (medians and 95\% credible intervals). Across the five folds and full fit, maximum \(\widehat R=1.0036\) with zero divergences. Replicated class-count intervals were 31--56, 27--53 and 14--36, covering all three observed counts. This check concerns marginal counts; the held-date scores directly evaluate identity prediction.
+
+Fpeak and F01 are candidates for measuring spectral cues in future received recordings. Data03--11 give correlations for a complete spectrum or envelope, without individual Fpeak or F01 tracks; Data02 measures the playback group's response. Across these experiments we can carry forward call type and spectral fidelity. Estimating the behavioral effect of an individual sender's peak would require a shared recording or track identifier.
+
+\section{Acoustic propagation and effective range}\label{sec:propagation}
+\subsection{Three views of a received signal}\label{sec:channels}
+
+Nine matrices compare a received recording with a 1~m reference. Spectrogram correlation includes the time-frequency pattern; amplitude-spectrum correlation summarizes the distribution over frequency; envelope correlation measures similarity in amplitude over time. Each matrix has 300 rows and the same seven measured distances (4, 8, 16, 32, 64, 128 and 256~m). The data provide 17,550 of 18,900 potential correlations. The numbers missing were 420 for flat, 210 for modulated and 720 for two-voice. All measured correlations lie between 0.051 and 0.995.
+
+Let \(I_{cmk}\) be the set of valid rows for type \(c\), channel \(m\) and distance \(d_k\). The experimental summary is \(\bar y_{cmk}=|I_{cmk}|^{-1}\sum_{i\in I_{cmk}}y_{icmk}\). At 128~m only 190--230 values per cell remained, compared with 300 in every cell through 16~m. We omit missing entries when averaging and retain valid counts for fitting. An average at long distance describes the correlations that could be measured there. The files do not establish that measurement success is independent of signal quality.
+
+\PaperFigure{propagation_checks}{Open symbols in (a)--(c) are the measured channel means. Lines are the corresponding full-data isotonic fits. Panel (d) gives leave-distance RMSE across the three call types for the equal-weight composite at each distance.}{fig:propagation_checks}{.91}
+
+At 128~m, flat-call spectrogram, amplitude-spectrum and envelope means were 0.412, 0.453 and 0.211. For modulated calls they were 0.618, 0.680 and 0.362, and for two-voice 0.740, 0.772 and 0.449. By 256~m the two-voice spectral channels (0.318 and 0.371) still exceeded the other types, but its envelope correlation (0.139) was the lowest. A statement about long-range robustness therefore needs both a distance and a definition of retained structure.
+
+Short-distance measurements also fluctuate: the flat envelope mean fell from 0.650 at 4~m to 0.595 at 8~m before reaching 0.657 at 16~m. Our model allows this variation in the observed cells while constraining the latent degradation curve to be nonincreasing.
+
+\subsection{Two fitted curves and their assumptions}\label{sec:propagation-models}
+
+For each call and channel, the empirical fit is the count-weighted least-squares projection onto nonincreasing means:
+\begin{equation}
+ \min_{\mu_1\geq\cdots\geq\mu_7}\sum_{k=1}^7 |I_{cmk}|(\bar y_{cmk}-\mu_k)^2 .
+ \label{eq:isotonic}
+\end{equation}
+When adjacent fitted levels violate the order, pooling the cells replaces the two means with their count-weighted average. Repeating the operation gives the monotone sequence. For example, pooling the flat-call spectrogram means of 0.8920 at 8~m and 0.9049 at 16~m, with 300 observations each, gives 0.8984 at both distances. Between measured points we interpolate linearly in \(\log_2 d\), so doubling distance corresponds to one step on the fitting scale.
+
+To compare a smooth alternative we fitted a hierarchical Weibull degradation curve to the same cells:
+\begin{equation}
+ \mu_{cm}(d)=a_{cm}\exp\!\left[-\log 2\left(\frac{d-4}{h_{cm}}\right)^{s_m}\right],
+ \qquad d\geq4~\mathrm{m}.
+ \label{eq:weibull}
+\end{equation}
+Thus \(a_{cm}\) is similarity at 4~m and \(4+h_{cm}\) is the distance at which this initial similarity has halved. The half-scale is a descriptive parameter of one channel. It only coincides with an absolute recognition threshold when that threshold equals \(a_{cm}/2\).
+
+Within a channel, types share a prior mean for level and log half-scale. In the Stan model \(\operatorname{logit}a_{cm}=\alpha_m+0.4z_{cm}\), \(\log h_{cm}=\lambda_m+0.5v_{cm}\), with \(z_{cm},v_{cm}\sim\mathcal N(0,1)\). Priors are \(\alpha_m\sim\mathcal N(1.5,1)\), \(\lambda_m\sim\mathcal N(\log 128,0.8^2)\) and \(\log s_m\sim\mathcal N(0,0.4^2)\). The likelihood is Gaussian for the logit-transformed cell mean around \(\operatorname{logit}\mu_{cm}(d_k)\), with a channel-specific residual scale. Each available cell contributes one mean. The 300 correlations contributing to a cell do not constitute 300 independent estimates of its decay parameter.
+
+\begin{table}[!htbp]\centering\small
+\caption{Posterior median half-scales \(h_{cm}\) in metres. Add 4~m to obtain the distance to half the initial channel similarity.}\label{tab:q2half}
+\begin{tabular}{lrrr}\toprule
+Call & Spectrogram & Amplitude spectrum & Envelope\\\midrule
+Flat & 138.5 & 140.0 & 102.7\\
+Modulated & 183.0 & 205.3 & 145.8\\
+Two-voice & 231.3 & 266.9 & 137.7\\\bottomrule
+\end{tabular}\end{table}
+
+Two-voice had the largest estimated spectral half-scales, while the envelope median was higher for modulated calls. The posterior interval for the two-voice amplitude-spectrum half-scale was 189.4--422.3~m. Its median lies beyond the final measurement, so this parameter draws more heavily on the assumed curve shape than a crossing bracketed by two observed distances. We therefore report absolute-threshold ranges only on the measured domain.
+
+For either fit we set \(F_c(d;w)=\sum_{m=1}^3w_m\mu_{cm}(d)\), with nonnegative weights summing to one. The baseline gives each channel one third. This convention keeps temporal and spectral structure in the index; no experiment estimated their perceptual weights.
+
+\subsection{Predicting an omitted distance}\label{sec:propagation-validation}
+
+Each of seven folds withheld an entire distance from all nine call-by-channel curves before fitting. Training used 54 cell means; evaluation used the nine omitted means. A second target takes the arithmetic average of the three omitted channels for each call type. The difference matters: channel-level errors can partially cancel when the target is their average. All models use the same cells at each target level.
+
+The third comparator is an exponential curve with an asymptote, \(\mu(d)=\ell+(u-\ell)\exp[-(d-4)/L]\). Its parameters are fitted within a call-channel series. The Weibull instead averages predictions across draws of the refitted posterior. The isotonic curve interpolates between surviving distances and carries the nearest fitted level to a withheld endpoint. For target errors \(e_j=\widehat y_j-y_j\), accuracy was measured by \(\mathrm{MAE}=n^{-1}\sum_j |e_j|\) and \(\mathrm{RMSE}=\sqrt{n^{-1}\sum_j e_j^2}\).
+
+\ResultTable{q2metrics}{Held-distance MAE / RMSE. Columns use 63 individual channels, 21 equal-weight composites, 15 interior composites and 6 endpoint composites.}{tab:q2metrics}
+
+Weibull gave the smallest overall channel RMSE (0.0805 versus 0.1353 for isotonic) and fused RMSE (0.0726 versus 0.1277). At the 15 interior fused targets the difference narrowed to 0.0630 versus 0.0682. Isotonic even gave smaller fused RMSE at 16 and 32~m (Figure~\ref{fig:propagation_checks}d). Prediction near an existing pair of measurements and prediction beyond the training endpoints are distinct demands.
+
+\begin{table}[!htbp]\centering\small
+\caption{The withheld 256~m composite. The three predictions use only the other six distances.}\label{tab:q2endpoint}
+\begin{tabular}{lrrrr}\toprule
+Call & Measured & Isotonic & Weibull & Exponential\\\midrule
+Flat & 0.176 & 0.359 & 0.144 & 0.072\\
+Modulated & 0.250 & 0.553 & 0.351 & 0.355\\
+Two-voice & 0.276 & 0.654 & 0.465 & 0.640\\\bottomrule
+\end{tabular}\end{table}
+
+At 256~m all three isotonic predictions stop at the 128~m fitted level. Weibull predicts further decline, although it still overestimates the two-voice composite by 0.189. Across all 21 fused targets the difference in summed squared errors, isotonic minus Weibull, was 0.2320. The six endpoints contributed 0.2217, or 95.6\% of that difference. This percentage concerns sums of squares; the RMSE difference is computed after taking square roots.
+
+Across the seven held-distance posterior fits the largest \(\widehat R\) was 1.0047, minimum bulk ESS exceeded 1,031, minimum tail ESS exceeded 1,527 and there were no divergences. These diagnostics concern numerical sampling. Omitting measured distances tests prediction more directly, but gives seven folds in one experimental design rather than a new site or a separate set of source calls. Isotonic supplies locally anchored empirical threshold crossings; Weibull quantifies how a smooth extrapolation changes predictions and the inferred ranges.
+
+\subsection{Recognition tiers and sensitivity of the ranking}\label{sec:propagation-ranges}
+
+We use \(\tau=0.50\) for potential recognition, 0.60 for an intermediate criterion and 0.70 for a stringent criterion. The effective acoustic range for type \(c\) is the farthest measured-domain distance at which \(F_c(d;w)\geq\tau\). A monotone fit has at most one terminal crossing. We search the 4--256~m grid in 0.1~m steps and interpolate across the final passing segment. The thresholds are working similarity requirements. Hearing or recognition probabilities were not measured at these crossings.
+
+\ResultTable{q2ranges}{Equal-weight acoustic range in metres under three thresholds. Brackets give assumed-block ranges for isotonic curves and conditional 95\% credible intervals for Weibull curves.}{tab:q2ranges}
+
+Three source exemplars were used for each type, but exemplar IDs are absent from the CSVs. For isotonic sensitivity, we treat each consecutive 100 rows as one putative exemplar and resample three blocks with replacement. The 27 ordered outcomes reduce to ten count vectors; their masses are \(3!/(n_1!n_2!n_3!)\,/27\). Even the least likely vector has mass \(1/27>0.025\), so the central 95\% range spans all ten. The isotonic point estimate uses the three blocks once each. Weibull brackets instead summarize fitted parameter draws given the cell means and model.
+
+At \(\tau=0.50\), the two-voice point range was longest under both fits, and flat was shortest. With equal weights and \(\tau=0.70\), the isotonic modulated and two-voice estimates were 77.5 and 79.2~m, whereas Weibull gave 62.0 and 51.0~m. The latter's intervals overlap. A two-metre margin between isotonic crossings gives little basis for preferring one type at the strict tier.
+
+\begin{table}[!htbp]\centering\small
+\caption{Reweighting the three central isotonic channel curves. Distances are flat / modulated / two-voice in metres. The emphasized channel gets weight 0.50 and each other channel 0.25.}\label{tab:q2weights}
+\begin{tabular}{lcc}\toprule
+Channel emphasized & Potential (\(\tau=.50\)) & Stringent (\(\tau=.70\))\\\midrule
+Spectrogram & 90.8 / 148.8 / 175.0 & 43.5 / 82.7 / 99.9\\
+Amplitude spectrum & 91.5 / 153.2 / 178.3 & 38.4 / 85.0 / 106.2\\
+Envelope & 71.3 / 129.8 / 155.9 & 25.5 / 66.6 / 12.1\\\bottomrule
+\end{tabular}\end{table}
+
+The longest potential-recognition range remains two-voice in all three weight perturbations. At the strict threshold, emphasizing the weaker two-voice envelope reverses the ranking: modulated reaches 66.6~m, two-voice 12.1~m. This is a consequence of where the weighted curve crosses 0.70; it does not imply an abrupt change in hearing. For the joint analysis we pass forward the full type-specific fidelity curve and its uncertainty. The separate playback experiment can then test whether groups respond, without counting a numerical similarity crossing as an observed response.

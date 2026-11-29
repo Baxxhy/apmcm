@@ -1,0 +1,41 @@
+\section{Problem and experimental design}
+\subsection{What would count as effective communication?}
+
+Two penguins on the sea surface can lose visual contact with each other while still exchanging calls. A flat, modulated or two-voice call might carry distinctive source information, retain its acoustic structure over distance, or prompt a visible response. These three properties need separate measurements. A distant signal that closely resembles its reference may elicit no approach; a group may orient or call back without moving closer.
+
+The released data~\cite{dataset} let us ask four questions in sequence. Which source features distinguish the call types when the next recording comes from another day? How far does the received signal retain sufficient similarity to a near-field reference? How does a group's response to natural calls compare with its response to waves under comparable conditions? Finally, given an activity and group size, over what distance do acoustic and behavioral criteria hold together? Table~\ref{tab:units} specifies the units that each answer can support.
+
+\begin{table}[!htbp]\centering\small
+\caption{Experimental units and the comparisons they identify.}\label{tab:units}
+\begin{tabularx}{\linewidth}{@{}p{.18\linewidth}YY@{}}\toprule
+Experiment & Actual replication & Supported comparison\\\midrule
+Source calls & 108 calls on 16 dates; 44 flat, 40 modulated, 24 two-voice & Differences among source phenotypes and classification on a held-out recording date.\\
+Transmission & Three source exemplars per type; seven receiver distances and three acoustic representations & Loss of time--frequency, spectral and temporal-envelope similarity relative to the 1~m reference.\\
+Sea playback & 139 groups on 12 dates; one natural presentation and one wave control per experimental pair & Within-group change in visible behavior, and a conditional distribution of behaviors for a new group.\\\bottomrule
+\end{tabularx}\end{table}
+
+We use labeled source calls to describe the repertoire. In the second experiment the class of the played signal is already known. Substituting predicted labels there would add classification error without answering the transmission question. The third experiment records the assigned stimulus, distance and group condition. It contains no identification number linking the sound arriving at a group to a particular row in the transmission or production experiments.
+
+The final calculation therefore joins predictions by call type and compares alternatives at the same distance and activity. Its result is a decision radius conditional on the stated preferences. A field estimate of a joint acoustic and behavioral success probability would also require paired recordings at the receiver and observations of the corresponding group.
+
+\subsection{Working assumptions and measurable quantities}
+
+\begin{table}[!htbp]\centering\small
+\caption{Notation shared by the acoustic, behavioral and decision models.}
+\begin{tabularx}{\linewidth}{@{}p{.19\linewidth}Y@{}}\toprule
+Symbol & Definition and units\\\midrule
+\(c,k,d\) & Call type, acoustic channel and source--receiver separation in metres.\\
+\(F_c(d),\tau\) & Mean channel fidelity and the required similarity. Both are dimensionless; the reference and strict requirements are 0.50 and 0.70.\\
+\(s,N,b\) & Activity, number of birds observed and a binary head-up/vocal/approach pattern \(b=(H,V,A)\) within 60~s.\\
+\(P_c(b),P_0(b)\) & Predicted pattern probabilities after a natural call or wave sound, evaluated at the same \(s,N,d\).\\
+\(u,\Delta U,\kappa\) & Pattern utility, its expected increase above control, and the minimum fidelity-weighted gain accepted by a policy.\\
+\(R_c^{\rm ac},R_c\) & Threshold crossing for acoustic fidelity alone and the end of the connected interval satisfying both criteria (m).\\\bottomrule
+\end{tabularx}\end{table}
+
+\textbf{Recording dates.} A recording date can capture shared animals and recording conditions. In Data01, 105 observations came from False Bay and three from Sea Point. Testing on entire held-out days reduces the benefit of shared conditions. The experiment has insufficient geographic coverage to estimate performance at a new colony. Features measurable only for particular call structures retain their missing values.
+
+\textbf{Transmission repeats.} Ten reference repetitions and up to ten receiver repetitions of the same exemplar can contribute up to 100 correlations at one distance. The nine matrices contain 300 rows each. Their row count reflects repeated comparisons. The effective number of source exemplars per call type is three. Source IDs are absent from the matrices, so any calculation treating consecutive sets of 100 rows as separate exemplars is reported as a block sensitivity analysis.
+
+\textbf{Matched receiver conditions.} Each playback pair contains two presentations, giving 278 observations. The 48 flat, 33 modulated and 58 two-voice experimental pairs cover 5--200~m and groups of 1--40 birds. Common group effects permit a within-group contrast; a new track can still produce a different response. The recorded outcome concerns a group, and its size alone does not identify how many individuals participated.
+
+These assumptions determine three distinct checks. We hold out a recording date for classification, a whole receiver distance for the decay curve, and a playback date for behavioral prediction. A resampled acoustic block, a statistical posterior draw and a deliberately varied policy parameter represent three different sources of uncertainty throughout the paper.
