@@ -18,7 +18,7 @@
 \RequirePackage[a4paper,top=22mm,bottom=22mm,left=21mm,right=21mm,headheight=15pt,headsep=6mm]{geometry}
 \RequirePackage{amsmath,amssymb,graphicx,booktabs,caption,float}
 \RequirePackage{fancyhdr,lastpage,tabularx,array,verbatim,needspace}
-\RequirePackage[section]{placeins}
+\RequirePackage{placeins}
 \RequirePackage{flafter}
 \setcounter{topnumber}{3}
 \setcounter{bottomnumber}{2}
@@ -29,7 +29,9 @@
 \renewcommand{\textfraction}{.10}
 \renewcommand{\floatpagefraction}{.75}
 \ifdefined\PaperChinese
-  \linespread{1.16}
+  \linespread{1.29}
+\else
+  \linespread{1.08}
 \fi
 \RequirePackage[unicode,hidelinks]{hyperref}
 \pdfstringdefDisableCommands{\def\\{ }\def\enspace{ }}

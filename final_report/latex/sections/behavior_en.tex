@@ -14,20 +14,9 @@ comparisons share the group and its activity, whereas natural types are compared
 groups. Distance changed within 90 pairs and group size within two. Each presentation
 therefore uses its own recorded distance and size.
 
-\begin{table}[!htbp]\centering
-\caption{Paired outcomes for 139 groups. Each row counts both presentations of every group.
-The last column is the observed call minus wave risk difference in percentage points.}
-\label{tab:behpaired}\small
-\begin{tabular}{@{}lrrrrr@{}}\toprule
-Response & Neither & Waves only & Call only & Both & Difference (pp)\\\midrule
-Any behavior & 47 & 2 & 74 & 16 & 51.8\\
-Head raising & 81 & 3 & 45 & 10 & 30.2\\
-Vocalizing & 61 & 2 & 73 & 3 & 51.1\\
-Approaching & 116 & 0 & 23 & 0 & 16.5\\\bottomrule
-\end{tabular}
-\end{table}
+\PaperFigure{paired_gain}{Response of the same 139 groups to natural calls and waves. Counts in each row sum to 139. The gain is the difference between the two discordant cells divided by 139.}{fig:paired_gain}{.96}
 
-Response rates were \(90/139=64.7\%\) for calls and \(18/139=12.9\%\) for waves. Their paired
+Figure~\ref{fig:paired_gain} shows that most discordant pairs favored natural calls. Response rates were \(90/139=64.7\%\) for calls and \(18/139=12.9\%\) for waves. Their paired
 risk difference was \(\widehat{\Delta}=(74-2)/139=0.518\). Under equal marginal probabilities
 each discordant pair favors either stimulus with probability one half. An exact two-sided
 McNemar test on the 76 discordant pairs gives
@@ -196,7 +185,7 @@ After feeding & .206 / .125 / .092 & .743 / .595 / .492 & .713 / .565 / .469 & .
 For each behavior, \(T\) denotes time from stimulus onset to the first bird beginning that
 action. The event flags determine whether it occurred within 60~s. Four negative vocal flags
 had recorded latencies, as did five negative approach flags. We keep those trials as non-events.
-Nine head raises recorded at 0~s count as immediate events. Across all responders, mean onset
+Nine head raises recorded at 0~s count as immediate events. Figure~\ref{fig:onsets} separates event incidence from timing. Across all responders, mean onset
 times were 2.21, 4.69 and 10.13~s for head raising, vocalizing and approaching, with medians
 of 2.0, 3.1 and 8.0~s. If \(p=P(T\le60)\) and \(m=E[T\mid T\le60]\), the restricted mean is
 \begin{equation}
@@ -206,6 +195,8 @@ of 2.0, 3.1 and 8.0~s. If \(p=P(T\le60)\) and \(m=E[T\mid T\le60]\), the restric
 Thus a group that stays still contributes its observed 60~s of waiting. For the primary
 predictions, \(p\) comes from the joint chain and \(m\) is pooled across the recorded events
 for that behavior.
+
+\PaperFigure{onsets}{Observed incidence and first-response times. Left: 139 presentations per stimulus. Right: empirical onset distributions pooled across stimuli, conditional on the event and a recorded latency; parentheses give sample sizes.}{fig:onsets}{.96}
 
 \ResultTable{latency}{Posterior mean event probability / restricted mean waiting time (s) for eight commuting birds. The last columns give the number tested and the three event counts at that distance across observed group sizes.}{tab:latency}
 

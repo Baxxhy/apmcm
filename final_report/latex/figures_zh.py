@@ -8,7 +8,7 @@ import re
 import subprocess
 import sys
 import tempfile
-import fitz
+from shutil import copyfile
 from unittest.mock import patch
 
 import matplotlib
@@ -152,9 +152,7 @@ def main():
         for name in ("fusion_evidence", "q1_acoustic_figure", "q4_decision_figure"):
             for source, target in [(working / f"{name}.pdf", out / f"{name}_zh.pdf"),
                                    (RELEASE / "results" / f"{name}.pdf", out / f"{name}.pdf")]:
-                with fitz.open(source) as doc:
-                    doc.recolor(1)
-                    doc.save(target, garbage=4, deflate=True)
+                copyfile(source, target)
 
 
 if __name__ == "__main__":

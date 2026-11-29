@@ -2,7 +2,7 @@
 
 [英文 PDF](paper_en.pdf) · [中文 PDF](paper_zh.pdf) · [可独立编译的双语源码包](apmcm_bilingual_source.zip)
 
-两份论文均由 XeLaTeX 编译，基于标准 article 文档类及本项目的 [apmcm-paper.sty](apmcm-paper.sty)。A4、12 pt 正文、黑白图表、独立摘要页和第二页自动目录。正文小节连续排版，图表可以随相邻段落跨页。当前中英文稿各 25 页，均计入摘要、目录、参考文献与附录。研究稿沿用无队号设置，中文版供团队研读；赛方正式论文要求英文。
+两份论文均由 XeLaTeX 编译，基于标准 article 文档类及本项目的 [apmcm-paper.sty](apmcm-paper.sty)。A4、11 pt 正文、12 幅彩色图、独立摘要页和第二页自动目录。正文小节连续排版，图表可以随相邻段落跨页。当前中英文稿各 25 页，均计入摘要、目录、参考文献与附录。研究稿沿用无队号设置，中文版供团队研读；赛方正式论文要求英文。
 
 ## 编译与修改
 
@@ -19,7 +19,7 @@ python3 build.py --bundle
 ## 数值、插图和附录来源
 
 - 在仓库中运行 export_tables.py 可从冻结结果刷新 tables.tex 中的共用表。新加入的逐距误差、配对估计、预测检验、决策与总体平均对照均来自对应分析输出。[查阅冻结结果](../fusion_release/results)
-- 在仓库的分析环境中运行 figures_zh.py，可重绘三个原有图组的中英文灰度版本。该脚本需要 PyMuPDF（支持 Document.recolor）、Fontconfig、Noto Sans CJK SC、fontTools 及 Cairo 后端。acoustic_details.py、behavior_detail.py 和 decision_detail_plot.py 分别复算与重绘各章补充图。纸面上的符号、线型、数值和图例可在灰度下判读。
+- 在仓库的分析环境中运行 figures_zh.py，可重绘三个原有图组的中英文彩色版本。该脚本需要 Fontconfig、Noto Sans CJK SC、fontTools 及 Cairo 后端。acoustic_details.py、behavior_detail.py 和 decision_detail_plot.py 分别复算与重绘各章补充图。运行 results_graphics.py 可从 Data02 和冻结模型输出重绘采样覆盖气泡图、特征后验区间、带符号误差热图、配对响应增量、响应时延经验累积分布及模拟损失曲线。
 - 附录列出一段实际运行的独立复算程序。从仓库根目录执行 python3 final_report/latex/code/reproduce_headlines.py 可检查配对增量、融合目标的端点误差贡献与基准决策半径。独立源码包带有程序文本，运行统计复算另需原始数据与融合结果。完整模型代码与后验另随项目数值版本保存。正式参赛时，使用真实队号、赛事指定文件名及所需完整源代码附录。
 
 ## 范文的写作参照

@@ -82,20 +82,9 @@ To represent adverse sea conditions or additional background noise, scale the en
 \]
 This convex mixture preserves valid joint probabilities and scales response contrasts by $\eta$. At $\tau=0.50$ and zero loss $\eta=1$. A stricter $\tau$ can induce contraction even at zero proportional loss, so a pure threshold comparison uses the fixed-behavior mapping.
 
-\begin{table}[!htbp]\centering\small
-\caption{Median isotonic radii (m) as fidelity falls. The same draws, group size of eight, activity mix, $\tau=0.50$ and $\kappa=0.08$ apply in all rows.}\label{tab:decision-noise}
-\begin{tabular}{r rrr rrr}\toprule
- &\multicolumn{3}{c}{Behavior held fixed}&\multicolumn{3}{c}{Behavior contracts}\\
-Loss & Flat & Modulated & Two-voice & Flat & Modulated & Two-voice\\\midrule
-0\%  &81.3&130.9&169.6&81.3&130.9&169.6\\
-5\%  &74.9&121.7&161.5&73.1&120.9&160.2\\
-10\% &68.5&111.6&152.9&65.5&109.2&151.7\\
-15\% &59.9&101.5&143.8&51.8&96.5&138.9\\
-20\% &47.8&91.2&134.3&40.4&83.2&123.7\\\bottomrule
-\end{tabular}
-\end{table}
+\PaperFigure{disturbance}{Median decision radii for eight birds and the observed activity mix under simulated loss. Dashed curves hold behavior fixed. Solid curves move it toward the wave control. The shaded gap measures their difference.}{fig:disturbance}{.96}
 
-Under the contraction mapping at 100~m, a 20\% loss shifted the median probabilities of any behavior from 0.592 / 0.557 / 0.615 to 0.250 / 0.358 / 0.466. In the fixed-behavior case only the radii change. Neither the 20\% correlation decrement nor the assumed logistic width of 0.06 has a measured decibel equivalent.
+Figure~\ref{fig:disturbance} compares the two behavioral mappings at each loss level. Under the contraction mapping at 100~m, a 20\% loss shifted the median probabilities of any behavior from 0.592 / 0.557 / 0.615 to 0.250 / 0.358 / 0.466. In the fixed-behavior case only the radii change. Neither the 20\% correlation decrement nor the assumed logistic width of 0.06 has a measured decibel equivalent.
 
 \begin{table}[!htbp]\centering\small
 \caption{Joint sensitivity to the behavioral weights and the minimum acceptable score. Cells report median radii (m) for flat / modulated / two-voice. Baseline isotonic branch, $\tau=0.50$, zero loss.}\label{tab:decision-weights}

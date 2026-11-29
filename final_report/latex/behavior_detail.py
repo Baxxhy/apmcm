@@ -27,11 +27,12 @@ def draw(chinese):
     with plt.rc_context(settings):
         fig, axes = plt.subplots(1, 4, figsize=(7.4, 2.38), sharey=True)
         for ax, call, name in zip(axes, calls, names):
+            tone = {"control": "#70808E", "flat": "#167C80", "mod": "#BD632C", "tv": "#65559B"}[call]
             group = counts.loc[counts.call.eq(call)].set_index("state").loc[expected]
             y = np.arange(8)
             ax.axvline(0, c=".52", lw=.8, ls="--")
-            ax.hlines(y, group.low-group["median"], group.high-group["median"], color=".30", lw=1.5)
-            ax.scatter(group.observed-group["median"], y, s=17, c="black", zorder=3)
+            ax.hlines(y, group.low-group["median"], group.high-group["median"], color=tone, lw=2.1, alpha=.76)
+            ax.scatter(group.observed-group["median"], y, s=23, c=tone, edgecolor="white", linewidth=.45, zorder=3)
             ax.set(yticks=y, yticklabels=expected, ylim=(7.55,-.55), xlim=(-12,12), xticks=[-10,0,10],
                    title=f"{name}  ($n={group.observed.sum()}$)")
             ax.title.set_fontsize(10)

@@ -23,7 +23,7 @@ MODELS = ["isotonic", "weibull", "exponential"]
 DIST = np.array([4, 8, 16, 32, 64, 128, 256])
 STYLES = ["-", "--", ":"]
 MARKERS = ["o", "s", "^"]
-COLORS = ["0.05", "0.26", "0.42"]
+COLORS = ["#24678A", "#C0652E", "#387357"]
 
 
 def weighted_ranges(grid, channels):

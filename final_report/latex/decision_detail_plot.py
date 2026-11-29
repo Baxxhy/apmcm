@@ -34,10 +34,10 @@ def draw(frame, chinese):
         fig, axes = plt.subplots(1, 3, figsize=(7.1, 2.5), sharey=True)
         for ax, (tier, group) in zip(axes, frame.groupby(level="threshold")):
             base = np.zeros(len(group))
-            for column, tone, label in zip(group, ["white", ".72", ".45", ".14"], labels):
+            for column, tone, label in zip(group, ["#167C80", "#BD632C", "#65559B", "#DEE4E8"], labels):
                 mass = group[column].to_numpy()
                 ax.bar(range(3), mass, bottom=base, width=.62, color=tone,
-                       edgecolor=".18", linewidth=.55, label=label)
+                       edgecolor="white", linewidth=.55, label=label)
                 base += mass
             ax.set_title(("阈值 " if chinese else "Threshold ") + f"{tier:.2f}")
             ax.set_xticks([0, 1, 2], ["50", "100", "150"])

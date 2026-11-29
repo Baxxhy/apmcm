@@ -57,7 +57,9 @@ The other intercepts have \(\mathcal N(0,1.5^2)\) priors and standardized slopes
 
 The forest recognized 43 of 108 calls. Of 44 flat calls, 20 were correct, 16 were assigned to modulated and 8 to two-voice. Of 40 modulated calls, 15 were assigned to flat and 6 to two-voice. Of 24 two-voice calls, 7 went to flat, 13 to modulated and only 4 were recognized. The forest improved macro-F1 over the frequency model (0.362 versus 0.234), while its log loss was slightly higher (1.101 versus 1.081). Group separation does not guarantee accurate prediction of an individual call.
 
-The full-data Bayesian coefficient for Fpeak was \(-0.71\;[-1.24,-0.21]\) for modulated versus flat calls per standard deviation; F01 was \(-0.60\;[-1.22,-0.04]\) for two-voice versus flat (medians and 95\% credible intervals). Across the five folds and full fit, maximum \(\widehat R=1.0036\) with zero divergences. Replicated class-count intervals were 31--56, 27--53 and 14--36, covering all three observed counts. This check concerns marginal counts; the held-date scores directly evaluate identity prediction.
+\PaperFigure{coefficients}{Standardized posterior coefficients. Points mark medians and bars span the central 95\% credible intervals. Filled points have intervals entirely on one side of zero.}{fig:coefficients}{.96}
+
+Figure~\ref{fig:coefficients} compares the six effects on a common scale. The full-data Bayesian coefficient for Fpeak was \(-0.71\;[-1.24,-0.21]\) for modulated versus flat calls per standard deviation; F01 was \(-0.60\;[-1.22,-0.04]\) for two-voice versus flat (medians and 95\% credible intervals). Across the five folds and full fit, maximum \(\widehat R=1.0036\) with zero divergences. Replicated class-count intervals were 31--56, 27--53 and 14--36, covering all three observed counts. This check concerns marginal counts; the held-date scores directly evaluate identity prediction.
 
 Fpeak and F01 are candidates for measuring spectral cues in future received recordings. Data03--11 give correlations for a complete spectrum or envelope, without individual Fpeak or F01 tracks; Data02 measures the playback group's response. Across these experiments we can carry forward call type and spectral fidelity. Estimating the behavioral effect of an individual sender's peak would require a shared recording or track identifier.
 
@@ -116,16 +118,9 @@ The third comparator is an exponential curve with an asymptote, \(\mu(d)=\ell+(u
 
 Weibull gave the smallest overall channel RMSE (0.0805 versus 0.1353 for isotonic) and fused RMSE (0.0726 versus 0.1277). At the 15 interior fused targets the difference narrowed to 0.0630 versus 0.0682. Isotonic even gave smaller fused RMSE at 16 and 32~m (Figure~\ref{fig:propagation_checks}d). Prediction near an existing pair of measurements and prediction beyond the training endpoints are distinct demands.
 
-\begin{table}[!htbp]\centering\small
-\caption{The withheld 256~m composite. The three predictions use only the other six distances.}\label{tab:q2endpoint}
-\begin{tabular}{lrrrr}\toprule
-Call & Measured & Isotonic & Weibull & Exponential\\\midrule
-Flat & 0.176 & 0.359 & 0.144 & 0.072\\
-Modulated & 0.250 & 0.553 & 0.351 & 0.355\\
-Two-voice & 0.276 & 0.654 & 0.465 & 0.640\\\bottomrule
-\end{tabular}\end{table}
+\PaperFigure{signed_errors}{Signed prediction error at each held-out distance for equal-weight fidelity. Warm cells indicate overprediction, cool cells underprediction. Each column tests models trained at the six other distances.}{fig:signed_errors}{.96}
 
-At 256~m all three isotonic predictions stop at the 128~m fitted level. Weibull predicts further decline, although it still overestimates the two-voice composite by 0.189. Across all 21 fused targets the difference in summed squared errors, isotonic minus Weibull, was 0.2320. The six endpoints contributed 0.2217, or 95.6\% of that difference. This percentage concerns sums of squares; the RMSE difference is computed after taking square roots.
+In Figure~\ref{fig:signed_errors}, the largest positive errors cluster at the far endpoint. At 256~m all three isotonic predictions stop at the 128~m fitted level. Weibull predicts further decline, although it still overestimates the two-voice composite by 0.189. Across all 21 fused targets the difference in summed squared errors, isotonic minus Weibull, was 0.2320. The six endpoints contributed 0.2217, or 95.6\% of that difference. This percentage concerns sums of squares; the RMSE difference is computed after taking square roots.
 
 Across the seven held-distance posterior fits the largest \(\widehat R\) was 1.0047, minimum bulk ESS exceeded 1,031, minimum tail ESS exceeded 1,527 and there were no divergences. These diagnostics concern numerical sampling. Omitting measured distances tests prediction more directly, but gives seven folds in one experimental design rather than a new site or a separate set of source calls. Isotonic supplies locally anchored empirical threshold crossings; Weibull quantifies how a smooth extrapolation changes predictions and the inferred ranges.
 

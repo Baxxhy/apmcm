@@ -38,7 +38,7 @@ def source_bundle():
     files = {name: HERE / name for name in (
         "paper_en.tex", "paper_zh.tex", "apmcm-paper.sty", "tables.tex",
         "references.tex", "build.py", "README.md", "export_tables.py",
-        "figures_zh.py", "acoustic_details.py", "behavior_detail.py", "decision_detail_plot.py",
+        "results_graphics.py", "figures_zh.py", "acoustic_details.py", "behavior_detail.py", "decision_detail_plot.py",
     )}
     for pattern in ("sections/*.tex", "figures/*.pdf", "code/*.py"):
         for path in HERE.glob(pattern):
