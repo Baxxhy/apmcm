@@ -54,4 +54,4 @@ $q3cv
 
 保护应用应优先补充 100–200 米的稀疏单元，同步记录接收声谱、船噪、海况、个体身份和行为发生时间。这样才能在觅食海域比较绕航或减少高速通过前后的效果。原参考包的 74 项一致性核验与本次融合版验算分别归档。[融合版独立验算](fusion_release/results/fusion_verification.json) · [原附件核验范围](融合方案/核验说明.md)
 
-独立重建覆盖 16 项主策略的全部 1,600 次抽样（$verify_main 个半径），另对 668 项补充策略各选四链分层的 16 次（$verify_supp 个），合计 $verify_total 个。每次覆盖三种声型与四个情境输出。684 项策略还以全部保存的首次失效记录复算 $verify_rows 行半径摘要。[复现说明](fusion_release/README.md) · [第四问独立核验记录](fusion_release/results/q4_independent_verification.json)
+独立重建覆盖 19 项主策略的全部 1,600 次抽样（$verify_main 个半径），另对 665 项补充策略各选四链分层的 16 次（$verify_supp 个），合计 $verify_total 个。每次覆盖三种声型与四个情境输出。684 项策略还以全部保存的首次失效记录复算 $verify_rows 行半径摘要。[复现说明](fusion_release/README.md) · [第四问独立核验记录](fusion_release/results/q4_independent_verification.json)

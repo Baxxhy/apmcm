@@ -227,7 +227,7 @@ If fraction <i>q</i> of the birds participates in an already responding group, e
 
 ### Numerical verification
 
-Independent reconstruction from upstream draws covered 16 core policies at all 1,600 draws (307,200 radii) and the other 668 policies at 16 draws each, four per chain (128,256 radii). Both tiers included 12 call-by-context combinations, totalling 435,456 radii. For all 684 policies, saved first failures and cause codes supplied an additional check on every one of the 8,208 radius summaries.
+Independent reconstruction from upstream draws covered 19 core policies at all 1,600 draws (364,800 radii) and the other 665 policies at 16 draws each, four per chain (127,680 radii). Both tiers included 12 call-by-context combinations, totalling 492,480 radii. For all 684 policies, saved first failures and cause codes supplied an additional check on every one of the 8,208 radius summaries.
 
 Maximum R-hat was 1.0036 for the Bayesian classifiers, 1.0047 for the seven Weibull validation fits and 1.0095 across 19 joint behavior fits. Minimum bulk and tail ESS across the latter were 449 and 470, with zero divergences. For best-score frequencies at representative distances, the largest Monte Carlo standard error was 1.25 percentage points and the largest split-half difference was 4.38 points.
 

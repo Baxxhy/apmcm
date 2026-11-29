@@ -134,6 +134,7 @@ def radius_rebuild(a,b,s,r,p,policies,offset):
     indices=np.arange(len(s["q3_draw"]))
     core=policies[(policies.group_size==8)&(policies.utility=="ecological")&
                   policies.threshold.isin([.5,.7])&policies.loss.isin([0,.2])&(policies.floor==.08)]
+    core=policies.loc[core.index.union([92,116,119])]
     sampled=np.unique(np.concatenate([np.array_split(indices[s["q3_chain"]==c],4)[j][:1]
                                     for c in np.unique(s["q3_chain"]) for j in range(4)]))
     blocks=[(indices,core),(sampled,policies.drop(index=core.index))]
@@ -165,7 +166,7 @@ def radius_rebuild(a,b,s,r,p,policies,offset):
                         assert np.array_equal(cause,r["failure_reason"][row.Index,ids]),(row.Index,start,"cause")
                         checked+=boundary.size
         counts.append(checked)
-    return dict(all_draw_policies=len(core), all_draw_radii=counts[0], supplemental_policies=len(group),
+    return dict(all_draw_policy_ids=core.index.tolist(), all_draw_policies=len(core), all_draw_radii=counts[0], supplemental_policies=len(group),
                 stratified_draws=len(sampled), supplementary_radii=counts[1])
 
 
