@@ -1,6 +1,6 @@
 # 2026 APMCM C 题 · 非洲企鹅海上通信
 
-[英文研究稿（PDF）](final_report/Integrated_paper.pdf) · [中文研究结果](final_report/四问综合报告.md) · [模型、代码、数据表与复现命令](final_report/fusion_release/README.md)
+[英文研究稿（PDF）](final_report/Integrated_paper.pdf) · [中文研究结果](final_report/四问综合报告.md) · [逐页审稿与答辩问题](final_report/fusion_release/英文研究稿逐页审稿.md) · [模型、代码、数据表与复现命令](final_report/fusion_release/README.md)
 
 三项实验分别提供叫声测量、传播相关系数和配对回放行为。正式融合版统一使用录音日期留出、七个传播距离留出及两套固定回放日期折。联合模型比较同一群、同一情境、同一距离下自然声相对于海浪对照的行为收益。
 

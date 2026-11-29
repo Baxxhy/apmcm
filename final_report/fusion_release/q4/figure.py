@@ -42,7 +42,7 @@ def render(results):
     handles=[Line2D([0],[0],color=color,marker=marker,lw=1.3,ms=5,label=name)
              for _,name,color,marker,_ in models]
     fig.legend(handles=handles,ncol=2,loc="lower center",bbox_to_anchor=(.52,-.015),frameon=False)
-    fig.supxlabel("Connected effective communication radius (m)",fontsize=9,y=.15)
+    fig.supxlabel("Model-based decision radius (m)",fontsize=9,y=.15)
     fig.subplots_adjust(top=.83,bottom=.34,left=.10,right=.985,wspace=.20)
     for extension in ["pdf","png"]:
         fig.savefig(results/f"q4_decision_figure.{extension}",dpi=320,bbox_inches="tight",pad_inches=.06)

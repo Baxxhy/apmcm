@@ -89,8 +89,8 @@ def behavior(ax):
     ax.grid(axis="x",color="#d6dee0",linewidth=.65)
     ax.set_axisbelow(True)
     ax.tick_params(axis="y",length=0)
-    handles=[Line2D([0],[0],marker="o",lw=0,color=BLUE,label="Published folds"),
-             Line2D([0],[0],marker="s",lw=0,markerfacecolor="white",markeredgecolor=OCHRE,label="Regenerated")]
+    handles=[Line2D([0],[0],marker="o",lw=0,color=BLUE,label="Published partition"),
+             Line2D([0],[0],marker="s",lw=0,markerfacecolor="white",markeredgecolor=OCHRE,label="Regenerated partition")]
     ax.legend(handles=handles,ncol=2,loc="upper left",bbox_to_anchor=(-.01,-.39),frameon=False,
               handlelength=.9,columnspacing=.7,fontsize=7.7,borderaxespad=0)
     axes_title(ax,"c   Eight-state behavior prediction")

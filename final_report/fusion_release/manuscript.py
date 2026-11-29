@@ -1,4 +1,5 @@
 """Assemble manuscript tables, the English research draft and the Chinese results from one results directory."""
+import json
 from pathlib import Path
 from string import Template
 import numpy as np
@@ -43,12 +44,14 @@ def build():
     entries=[]
     for f,units in [("Duration","s"),("F01","Hz"),("Fpeak","Hz"),("Q25","Hz"),("Q50","Hz"),("Q75","Hz"),("F02","Hz"),("PulseRate","pulses/s")]:
         line=[f+" ("+units+")"]
+        counts=[]
         for c in CALLS:
             v=basic.loc[(c,f)]
             precision=2 if f=="Duration" else 1
-            line.append(f"{v['median']:.{precision}f} [{v.q25:.{precision}f}, {v.q75:.{precision}f}], {int(v.n)}" if v.n else "Unmeasured, 0")
-        entries.append(line)
-    d["descriptive"]=table(["Feature","Flat","Modulated","Two-voice"],entries)
+            line.append(f"{v['median']:.{precision}f} [{v.q25:.{precision}f}, {v.q75:.{precision}f}]" if v.n else "Unmeasured")
+            counts.append(str(int(v.n)))
+        entries.append([*line, "/".join(counts)])
+    d["descriptive"]=table(["Feature","Flat","Modulated","Two-voice","n (F/M/T)"],entries)
     metrics=csv("q1_classifier_metrics")
     d["classification"]=table(["Model","Accuracy","Bal. acc.","Macro-F1","Log loss","Recall F / M / T"],[
         [LABEL[r.model],f"{r.accuracy:.3f}",f"{r.balanced_accuracy:.3f}",f"{r.macro_f1:.3f}",f"{r.log_loss:.3f}",
@@ -73,6 +76,15 @@ def build():
         rows.append(vals)
     d["q2metrics"]=table(["Model","63 channel means","21 fused means","15 interior fused","6 endpoint fused"],rows)
     d["q2rmses"]=" / ".join(f"{v:.4f}" for v in q2.query("target=='channel' and scope=='all'").set_index("model").loc[names,"rmse"])
+    # All three scopes use the same call-by-distance target and acoustic weights.
+    fused = q2.query("target == 'equal_arithmetic' and model in ['isotonic','weibull']").copy()
+    fused["sse"] = fused.n * fused.rmse**2
+    sums = fused.pivot(index="scope", columns="model", values="sse")
+    excess = sums["isotonic"] - sums["weibull"]
+    d["endpoint_share"] = f"{100 * excess['endpoints'] / excess['all']:.1f}%"
+    for scope, tag in [("interior","interior_rmse"), ("endpoints","endpoint_rmse")]:
+        m = fused[fused.scope == scope].set_index("model")
+        d[tag] = " / ".join(f"{m.loc[k,'rmse']:.4f}" for k in ["isotonic","weibull"])
     ranges=csv("q2_ranges"); rows=[]
     for tau in [.5,.6,.7]:
         for name,label in zip(names[:2],show):
@@ -94,7 +106,7 @@ def build():
             new=s.loc[(model,"new_track")]
             known=s.loc[(model,"existing_track")]
             rows.append([LABEL[scheme],label,f"{new.joint_log_loss:.4f}",f"{known.joint_log_loss:.4f}",f"{new.brier_joint:.4f}",f"{new.brier_any:.4f}"])
-    d["q3cv"]=table(["Date folds","Model","Loss, new track","Loss, reuse if seen","Joint Brier, new","Any Brier, new"],rows)
+    d["q3cv"]=table(["Date partition","Model","Loss, new track","Loss, reuse if seen","Joint Brier, new","Any Brier, new"],rows)
     cmp=csv("q3_cv_comparisons").query("model=='ising' and reference=='chain' and target=='new_track' and metric=='log_loss'").set_index("scheme")
     for scheme in cmp.index:
         m=cmp.loc[scheme]
@@ -116,7 +128,7 @@ def build():
             cells=[f"{s.loc[k,'p60_mean']:.2f} / {s.loc[k,'rmst_mean_s']:.1f}" for k in ["HeadsUp","Vocal","Approach"]]
             rows.append([LABEL[c],dist,*cells,int(s.n_context_distance.iloc[0]),
                          "/".join(str(int(s.loc[k,"observed_events"])) for k in ["HeadsUp","Vocal","Approach"])])
-    d["latency"]=table(["Call","m","Head: p / s","Vocal: p / s","Approach: p / s","Trials","H/V/A events"],rows)
+    d["latency"]=table(["Call","Distance (m)","Head-up","Vocal","Approach","Trials","H/V/A events"],rows)
     cond=latency.dropna(subset=["modeled_conditional_mean_s"]).drop_duplicates("behavior").set_index("behavior")
     d["condmeans"]=" / ".join(f"{cond.loc[b,'modeled_conditional_mean_s']:.2f}" for b in ["HeadsUp","Vocal","Approach"])
     aux=csv("q3_secondary_cv")
@@ -163,6 +175,16 @@ def build():
     d["lossresponse"]=triplet(ss.query("propagation=='isotonic_blocks' and context=='standardized' and threshold==.5 and loss==.2 and behavior_mapping=='contract'"),"p_any_median",3)
     d["baseresponse"]=triplet(g[g.context=="standardized"],"p_any_median",3)
     d["participants"]=triplet(csv("q4_participants").query(base+" and group_size==8 and utility=='ecological' and context=='standardized' and share==.5 and distance_m==100"),"individuals_median",2)
+    policy = csv("q4_policy").query("utility=='ecological' and group_size==8 and threshold==0.7 and floor==0.08 and loss==0 and behavior_mapping=='fixed' and propagation=='isotonic_blocks'").policy_id.item()
+    eligible = csv("q4_eligible_ranks").query("policy_id==@policy and context=='standardized' and distance_m==100").set_index("call")
+    strict_tv = ss.query("propagation=='isotonic_blocks' and context=='standardized' and threshold==.7 and loss==0 and behavior_mapping=='fixed' and call=='tv'").iloc[0]
+    for key, value in {"strict_none":eligible.loc["tv","pr_none_eligible"], "strict_tv_front":strict_tv.pr_pareto,
+                       "strict_tv_best":strict_tv.pr_best, "strict_tv_eligible":eligible.loc["tv","pr_best_eligible"]}.items():
+        d[key] = f"{100*value:.1f}%"
+    checks = json.loads((R / "q4_independent_verification.json").read_text())
+    d.update(verify_main=f"{checks['all_draw_radii']:,}", verify_supp=f"{checks['supplementary_radii']:,}",
+             verify_total=f"{checks['all_draw_radii'] + checks['supplementary_radii']:,}",
+             verify_rows=f"{checks['radius_summary_rows']:,}")
     dr=csv("q3_diagnostics"); dp=csv("q2_fold_diagnostics"); dg=csv("q1_bayes_diagnostics")
     d.update(q3rhat=f"{dr.rhat_max.max():.4f}",q3ess=f"{dr.bulk_ess_min.min():.0f}",q3tail=f"{dr.tail_ess_min.min():.0f}",
              q2rhat=f"{dp.max_rhat.max():.4f}",q1rhat=f"{dg.max_rhat.max():.4f}")
