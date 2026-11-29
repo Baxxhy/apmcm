@@ -1,0 +1,15 @@
+\begin{figure}[!htbp]\centering
+\begin{tikzpicture}[font=\small,box/.style={text width=4.52cm,align=center,inner sep=4pt,minimum height=1.48cm,rounded corners=2pt},
+  arr/.style={->,>=stealth,thick,draw=black!65}]
+\node[box,fill=cyan!8] (source) at (0,0) {\textbf{\PaperText{Source calls}{声源录音}}\\\PaperText{108 calls on 16 dates\\Compare six shared features}{16 天，108 条叫声\\比较六项共有特征}};
+\node[box,fill=teal!10] (sound) at (5.12,0) {\textbf{\PaperText{Transmission}{定距传播}}\\\PaperText{Three exemplars per type\\Fit decay at seven distances}{每类三个声源样本\\拟合七个距离的衰减}};
+\node[box,fill=orange!12] (group) at (10.24,0) {\textbf{\PaperText{Paired playback}{配对回放}}\\\PaperText{139 call--wave pairs\\Estimate eight behavior states}{139 对自然声与海浪声\\估计八种行为组合的概率}};
+\node[box,draw=black!35] (class) at (0,-2.35) {\textbf{\PaperText{Identify call type}{识别声型}}\\\PaperText{Test on held-out dates}{在留出日期测试分类器}};
+\node[box,text width=9.6cm,fill=blue!5,draw=black!35] (decision) at (7.68,-2.35) {\textbf{\PaperText{Decision radius for each call type}{按声型计算决策半径}}\\
+\PaperText{Follow the distance grid until fidelity or behavioral gain\\weighted by fidelity first falls below its required level.}{沿距离网格搜索，保真度或保真度加权的行为净收益\\首次未达标时，取此前连续达标的最远距离。}};
+\draw[arr] (source.south)--(class.north);
+\draw[arr] (sound.south)--(sound.south |- decision.north);
+\draw[arr] (group.south)--(group.south |- decision.north);
+\end{tikzpicture}
+\caption{\PaperText{How the experiments enter the calculation. Transmission and playback share recorded call types; their trials have no common identifier.}{三项实验如何进入计算。传播和回放实验按已知声型衔接，两者没有共同的逐试次编号。}}\label{fig:evidenceflow}
+\end{figure}

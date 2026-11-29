@@ -10,6 +10,7 @@ For call $c$, activity $s$, distance $d$ and group size $N$, let $b=(H,V,A)\in\{
  \Delta U_c&=U_c-U_0, &
  \mathrm{ACE}_c&=F_c(d)[\Delta U_c]_+, \qquad [z]_+=\max(z,0).
 \end{align*}
+The reference floor $\kappa=0.08$ requires a gain of eight hundredths on the unit score scale; floors of 0.05 and 0.12 test how much this choice changes the radius. Eight birds is the observed median group size. With no calibration of penguin sensitivity to the three channels, we start with equal channel weights and inspect alternative weights in Section~\ref{sec:propagation-ranges}.
 The wave control supplies $U_0$ at matching covariates. The signed $\Delta U_c$ retains potential disadvantages. To summarize the observed activity mix, we average the three activity-specific scores with weights $(65,38,36)/139$ for commuting, searching and after feeding. Taking the positive part within activity prevents a loss in one activity from cancelling a gain assigned value in another.
 
 \paragraph{One draw from observations to a score.}
@@ -80,7 +81,7 @@ To represent adverse sea conditions or additional background noise, scale the en
  p'_c(b)=p_0(b)+\eta[p_c(b)-p_0(b)] .
 \end{gathered}
 \]
-This convex mixture preserves valid joint probabilities and scales response contrasts by $\eta$. At $\tau=0.50$ and zero loss $\eta=1$. A stricter $\tau$ can induce contraction even at zero proportional loss, so a pure threshold comparison uses the fixed-behavior mapping.
+The logistic reaches one half at its threshold. Its width of 0.06 fidelity units specifies a gradual transition in this scenario; the experiments supply no perceptual calibration for it. This convex mixture preserves valid joint probabilities and scales response contrasts by $\eta$. At $\tau=0.50$ and zero loss $\eta=1$. A stricter $\tau$ can induce contraction even at zero proportional loss, so a pure threshold comparison uses the fixed-behavior mapping.
 
 \PaperFigure{disturbance}{Median decision radii for eight birds and the observed activity mix under simulated loss. Dashed curves hold behavior fixed. Solid curves move it toward the wave control. The shaded gap measures their difference.}{fig:disturbance}{.96}
 

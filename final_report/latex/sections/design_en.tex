@@ -3,16 +3,9 @@
 
 Two penguins on the sea surface can lose visual contact with each other while still exchanging calls. A flat, modulated or two-voice call might carry distinctive source information, retain its acoustic structure over distance, or prompt a visible response. These three properties need separate measurements. A distant signal that closely resembles its reference may elicit no approach; a group may orient or call back without moving closer.
 
-The released data~\cite{dataset} let us ask four questions in sequence. Which source features distinguish the call types when the next recording comes from another day? How far does the received signal retain sufficient similarity to a near-field reference? How does a group's response to natural calls compare with its response to waves under comparable conditions? Finally, given an activity and group size, over what distance do acoustic and behavioral criteria hold together? Table~\ref{tab:units} specifies the units that each answer can support.
+Figure~\ref{fig:evidenceflow} traces the three experiments in the field archive~\cite{dataset}. Each answers a different question about a call heard at sea.
 
-\begin{table}[!htbp]\centering\small
-\caption{Experimental units and the comparisons they identify.}\label{tab:units}
-\begin{tabularx}{\linewidth}{@{}p{.18\linewidth}YY@{}}\toprule
-Experiment & Actual replication & Supported comparison\\\midrule
-Source calls & 108 calls on 16 dates; 44 flat, 40 modulated, 24 two-voice & Differences among source phenotypes and classification on a held-out recording date.\\
-Transmission & Three source exemplars per type; seven receiver distances and three acoustic representations & Loss of time--frequency, spectral and temporal-envelope similarity relative to the 1~m reference.\\
-Sea playback & 139 groups on 12 dates; one natural presentation and one wave control per experimental pair & Within-group change in visible behavior, and a conditional distribution of behaviors for a new group.\\\bottomrule
-\end{tabularx}\end{table}
+\input{sections/evidence_flow}
 
 We use labeled source calls to describe the repertoire. In the second experiment the class of the played signal is already known. Substituting predicted labels there would add classification error without answering the transmission question. The third experiment records the assigned stimulus, distance and group condition. It contains no identification number linking the sound arriving at a group to a particular row in the transmission or production experiments.
 
