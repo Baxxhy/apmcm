@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "draws": 1600,
+  "representative_paired_values": 1382400,
+  "representative_population_values": 1382400,
+  "paired_max_error": 6.661338147750939e-16,
+  "radius_summary_rows": 8208,
+  "field_support_rows": 468,
+  "representative_score_pareto_rows": 8208,
+  "eligibility_ranking_rows": 24624,
+  "participation_rows": 19440,
+  "population_summary_rows": 72,
+  "mc_rows": 72,
+  "all_draw_policies": 16,
+  "all_draw_radii": 307200,
+  "supplemental_policies": 668,
+  "stratified_draws": 16,
+  "supplementary_radii": 128256
+}

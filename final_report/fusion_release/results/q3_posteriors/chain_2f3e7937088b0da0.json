@@ -1,0 +1,18 @@
+{
+  "model": "chain",
+  "train_key": "2f3e7937088b0da0",
+  "subset": "full",
+  "n_train": 278,
+  "seed": 3148291,
+  "chains": 4,
+  "warmup": 1000,
+  "samples_per_chain": 1000,
+  "rhat_max": 1.00648,
+  "bulk_ess_min": 536.982,
+  "tail_ess_min": 1249.44,
+  "divergences": 0,
+  "depth_limit": 0,
+  "source_sha256": "eb7da024191de9fd4745743cf23974693cf71859dfb49537ddfed214a8b503b9",
+  "data_sha256": "d1bd11aa96dfea499022fa8fa9fc6264c98bb42c0132434cec457f4188949f54",
+  "posterior_file": "q3_chain_full.npz"
+}

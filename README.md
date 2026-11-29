@@ -1,14 +1,14 @@
-# 2026 APMCM C 题 · 非洲企鹅海上声学通信
+# 2026 APMCM C 题 · 非洲企鹅海上通信
 
-[英文综合论文（PDF）](final_report/Integrated_paper.pdf) · [中文综合报告](final_report/四问综合报告.md) · [复现命令与交付索引](final_report/复现与交付.md)
+[英文研究稿（PDF）](final_report/Integrated_paper.pdf) · [中文研究结果](final_report/四问综合报告.md) · [模型、代码、数据表与复现命令](final_report/fusion_release/README.md)
 
-项目使用 Python、Stan 和 CPU，从叫声表型、海面传播和配对回放实验估计不同声型的通信效能。四问的本轮结果位于各目录的 `results/`。原始组委会文件放在 `data/` 和 `赛题与提交模板/`。
+三项实验分别提供叫声测量、传播相关系数和配对回放行为。正式融合版统一使用录音日期留出、七个传播距离留出及两套固定回放日期折。联合模型比较同一群、同一情境、同一距离下自然声相对于海浪对照的行为收益。
 
-| 问题 | 核心模型 | 主要结果 |
+| 问题 | 正式模型 | 结果入口 |
 |---|---|---|
-| [一 · 声学特征与分类](问题1_叫声特征与分类/results/第一问研究报告.md) | 日期限制的非参数检验、两级分类 | 峰频区分 Flat 和 Modulated，单条 Two-voice 的跨日期识别仍困难 |
-| [二 · 传播距离](问题2_信号衰减与有效通信距离/results/第二问升级报告.md) | 三通道几何保真度与分层 Hill–Beta | 宽松档 Two-voice 的距离中位数最长，严格档为 Modulated |
-| [三 · 行为响应](问题3_行为响应与生态机制/results/第三问建模结果.md) | 配对检验、Ising、Hurdle、治愈 AFT | 自然声较海浪的群体响应率增加 51.8 个百分点 |
-| [四 · 综合通信效能](问题4_综合通信效能与生态决策/results/第四问分析与复现.md) | 对照校正 ACE、连续半径、Pareto 与 Sobol | 8 只、通行、基准情景的半径中位数为 70 / 130 / 150 米 |
+| Q1 声学结构 | 原始六维、日期内置换与跨日分类 | [多变量检验的三个版本](final_report/fusion_release/results/q1_permutation_tests.csv) |
+| Q2 传播 | 三通道等权保序、分层 Weibull 和指数对照 | [同折误差](final_report/fusion_release/results/q2_cv_metrics.csv) |
+| Q3 行为 | 分层八状态条件链、Ising 关联与配对响应 | [两套折、两种声轨预测目标](final_report/fusion_release/results/q3_cv_scores.csv) |
+| Q4 决策 | 配对 ACE、连续半径和三目标 Pareto | [逐情境半径和失效概率](final_report/fusion_release/results/q4_radius_summary.csv) |
 
-半径顺序为 Flat、Modulated、Two-voice。阈值、权重和噪声损失均是情景设定。后验抽样、留出预测、实验单位重采样和独立复算结果均随版本发布。
+[融合方案原文](final_report/融合方案/四问最终建模方案.md) · [逐段修订清单](final_report/fusion_release/方案逐段修订清单.md) · [本轮独立核验](final_report/fusion_release/results/fusion_verification.json) · [先前 Hill–Ising 版本](https://github.com/Baxxhy/apmcm/tree/6b5d8395bb1541110e29d309363bdf71098668a9)

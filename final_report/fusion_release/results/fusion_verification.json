@@ -1,0 +1,71 @@
+{
+  "status": "PASS",
+  "checks": {
+    "inputs": {
+      "Data01_AfricanPenguins_seasurface_calls_acoustics.csv": "1328f92601a84d81dbf8e1404fa0eeabc36cdf17a7626d9746aa62794827d02e",
+      "Data02_AfricanPenguins_playbacks_data.csv": "1480671419ace67d8e94d819c758f2954550a7a40cba92ad43fd9ffa392a61a5",
+      "Data03_correlation1m_flat_call_spectrogram.csv": "a75ab6b2828ed7f7529151c9fb9ba253cf7ab37c7e59f232395adb4d8c43f045",
+      "Data04_correlation1m_modulated_call_spectrogram.csv": "2934077adf9fc73a292c1598bc8960ed8aac0964f59dc5cf8aa644db504ac0c8",
+      "Data05_correlation1m_twovoice_call_spectrogram.csv": "7b2caf853e081badf344336204ff1a348a9251185a8fc863597ccf56eeadbd86",
+      "Data06_correlation1m_flat_call_amplitude_spectrum.csv": "3ad36a05550833806aa8eb9907ad17ef5c2ac2a49ee9360f14c60f4f6013bb64",
+      "Data07_correlation1m_modulated_call_amplitude_spectrum.csv": "242c542f98a9220e37d4dbbc9919a623adc5313ad5d090d391cdc0822033cc14",
+      "Data08_correlation1m_twovoice_call_amplitude_spectrum.csv": "0e30187ab35b9951c631b42d783b316e1c2bab8df5880f2a7245cc0b1625fdd5",
+      "Data09_correlation1m_flat_call_envelope.csv": "99fcc427448d7abac15dcf097b73095a25942ab2094fbe2a8274b51da1293ed4",
+      "Data10_correlation1m_modulated_call_envelope.csv": "100aac915d008ccc6775cd7b4b5ccbb3e65769c760b0dbacb42f617b6e09e771",
+      "Data11_correlation1m_twovoice_call_envelope.csv": "7644f11053056cfc3e86db0ebce98001ee9e7d7ee428602101cf18acd083157c"
+    },
+    "classification": {
+      "recording_rows": 108,
+      "folds": 5,
+      "predictions": 540,
+      "models": 5
+    },
+    "acoustics": {
+      "Q1": {
+        "dates": 16,
+        "samples": 108,
+        "permutations": 4999,
+        "within_date_labels_exact": true,
+        "paired_tests_recomputed": 2
+      },
+      "Q2": {
+        "held_distances": 7,
+        "fold_predictions": 252,
+        "metrics_recomputed": 18,
+        "assumed_block_crossings": 90,
+        "max_fold_prediction_error": 2.220446049250313e-16,
+        "max_isotonic_crossing_error_m": 1.4210854715202004e-13,
+        "max_exact_vs_grid_weibull_quantile_error_m": 6.727636801429071e-06,
+        "range_rows": 27,
+        "q4_grid_cells": 1951
+      }
+    },
+    "behavior": {
+      "pairs": 139,
+      "displaced_pairs_after_optimal_relabel": 44,
+      "heldout_predictions": 4448,
+      "orders_independently_refitted": 24,
+      "order_prediction_vectors_checked": 6672,
+      "maximum_probability_error": 3.3306690738754696e-16
+    },
+    "decision": {
+      "passed": true,
+      "draws": 1600,
+      "representative_paired_values": 1382400,
+      "representative_population_values": 1382400,
+      "paired_max_error": 6.661338147750939e-16,
+      "radius_summary_rows": 8208,
+      "field_support_rows": 468,
+      "representative_score_pareto_rows": 8208,
+      "eligibility_ranking_rows": 24624,
+      "participation_rows": 19440,
+      "population_summary_rows": 72,
+      "mc_rows": 72,
+      "all_draw_policies": 16,
+      "all_draw_radii": 307200,
+      "supplemental_policies": 668,
+      "stratified_draws": 16,
+      "supplementary_radii": 128256
+    }
+  }
+}

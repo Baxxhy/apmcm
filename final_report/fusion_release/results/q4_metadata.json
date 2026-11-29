@@ -1,0 +1,39 @@
+{
+  "seed": 20261129,
+  "n_draws": 1600,
+  "n_policies": 684,
+  "n_grid": 1951,
+  "domain_m": [
+    5,
+    200
+  ],
+  "grid_step_m": 0.1,
+  "population_quadrature": "15-point Gauss-Hermite for each marginal outcome probability",
+  "context_order": [
+    "commuting",
+    "searching",
+    "after",
+    "standardized"
+  ],
+  "context_counts": [
+    65,
+    38,
+    36
+  ],
+  "interval_type": {
+    "isotonic_blocks": "assumed-template-block sensitivity plus new-group and new-track posterior prediction",
+    "weibull_posterior": "model-conditional posterior prediction for a paired new group and new tracks"
+  },
+  "failure_index": "0 gives an empty set; 1..1950 indicates first failed grid point; 1951 is right censored",
+  "failure_reason": "0 right censored; 1 fidelity below threshold; 2 ACE below floor; 3 both",
+  "treatment_contrast": "same posterior draw and latent group across every stimulus; independent natural tracks by call",
+  "radius_quantiles": "empirical inverse CDF including the empty-set mass coded 0 m and censored capability coded 200 m",
+  "source_sha256": {
+    "q2_fusion_inputs.npz": "4231046168524ae146454ddc47f3d0ee6c6bfbd36b98930603a3735a0e4179e7",
+    "q3_chain_full.npz": "5653c0ddd2245c2c1b232eb2290a5f924fbd09b03b44c3685cfd9feab0ef23e6",
+    "q4_draw_sources.npz": "7e1f6fa37c566406f08985758d6b26f4963bbe160b1aaa3c711d21288f377d62",
+    "q4_draw_predictions.npz": "6d35d8cd7f1cbdc5051f89ceb608c80b9bf93ad501b23bb41628bc3ecd524005",
+    "q4_radius_draws.npz": "f96e05d2165f6cbfcbc06303ac0f9286e2a59adccb04a676a4b75ab25438c87f",
+    "q4_policy.csv": "ff2e6802a98cd5eae419e1899011b9752473b18bc1d7446833c198c2081d8a1b"
+  }
+}

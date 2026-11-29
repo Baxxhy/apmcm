@@ -1,0 +1,16 @@
+model,actual,flat,mod,tv
+prior,flat,33,11,0
+prior,mod,34,6,0
+prior,tv,20,4,0
+ridge,flat,19,18,7
+ridge,mod,19,14,7
+ridge,tv,9,13,2
+shrinkage_LDA,flat,23,13,8
+shrinkage_LDA,mod,18,14,8
+shrinkage_LDA,tv,10,13,1
+random_forest,flat,20,16,8
+random_forest,mod,15,19,6
+random_forest,tv,7,13,4
+Bayesian_multinomial,flat,19,18,7
+Bayesian_multinomial,mod,21,13,6
+Bayesian_multinomial,tv,11,12,1

@@ -1,0 +1,18 @@
+{
+  "model": "ising",
+  "train_key": "7f134ff15305fa04",
+  "subset": "date_holdout",
+  "n_train": 220,
+  "seed": 8380221,
+  "chains": 4,
+  "warmup": 1000,
+  "samples_per_chain": 2000,
+  "rhat_max": 1.0019,
+  "bulk_ess_min": 984.606,
+  "tail_ess_min": 1379.44,
+  "divergences": 0,
+  "depth_limit": 0,
+  "source_sha256": "5c43d29c52b11b56c0c435c7d245f83f6891cc3149353e54f4bb1cc2db61846f",
+  "data_sha256": "5eb0bf3b98668c8e218809242bdbfff867127e9687bb990a0e026657c9d55685",
+  "posterior_file": "q3_posteriors/ising_7f134ff15305fa04.npz"
+}

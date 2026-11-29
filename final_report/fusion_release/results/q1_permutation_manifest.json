@@ -1,0 +1,30 @@
+{
+  "classes": [
+    "flat",
+    "mod",
+    "tv"
+  ],
+  "raw_features": [
+    "Duration",
+    "F01",
+    "Fpeak",
+    "Q25",
+    "Q50",
+    "Q75"
+  ],
+  "sensitivity_features": [
+    "Duration",
+    "F01",
+    "Fpeak",
+    "Q50",
+    "Bandwidth",
+    "Asymmetry"
+  ],
+  "main_regime": "standardization over all 108 calls, ddof=0; Euclidean distance; labels within recording date",
+  "source_csv_sha256": "1328f92601a84d81dbf8e1404fa0eeabc36cdf17a7626d9746aa62794827d02e",
+  "seed": 20261128,
+  "permutation_label_sha256": "70d91662a1b842244c4492abcd24aebb982258f8a68fd4b5cbb785f5f983e704",
+  "leading_identity_row": true,
+  "bootstrap_rng_prelude": 2000,
+  "n_permutations": 4999
+}

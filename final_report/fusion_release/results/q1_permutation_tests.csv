@@ -1,0 +1,7 @@
+version,test,F,p,R_squared,n_permutations,seed,features,dispersion_method,calls,dates
+raw6_primary,PERMANOVA,2.6884326708815127,0.0216,0.04871369851929102,4999,20261128,Duration F01 Fpeak Q25 Q50 Q75,"fixed, size-corrected centroid radii",108,16
+raw6_primary,PERMDISP,2.0150021704144105,0.174,,4999,20261128,Duration F01 Fpeak Q25 Q50 Q75,"fixed, size-corrected centroid radii",108,16
+derived6_new,PERMANOVA,2.794421246086932,0.0032,0.05053712803413576,4999,20261128,Duration F01 Fpeak Q50 Bandwidth Asymmetry,"fixed, size-corrected centroid radii",108,16
+derived6_new,PERMDISP,3.4851812593043214,0.0288,,4999,20261128,Duration F01 Fpeak Q50 Bandwidth Asymmetry,"fixed, size-corrected centroid radii",108,16
+derived6_legacy,PERMANOVA,2.794421246086932,0.0025,0.05053712803413576,1999,27,Duration F01 Fpeak Q50 Bandwidth Asymmetry,"recenter each permutation, unadjusted",108,16
+derived6_legacy,PERMDISP,3.5379182993030147,0.052,,1999,27,Duration F01 Fpeak Q50 Bandwidth Asymmetry,"recenter each permutation, unadjusted",108,16

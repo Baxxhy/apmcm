@@ -1,0 +1,163 @@
+# How far does a penguin call carry, and when does a group respond?
+
+**2026 APMCM Problem C · Research draft**
+
+## Summary
+
+We linked three experiments on African penguins by call type to ask how much information survives transmission and what visible response follows a playback. The strongest direct evidence came from paired field trials. Of 139 groups exposed to both natural calls and wave sounds, 90 responded to a natural call and 18 to waves. The increase was $risk percentage points (95% paired bootstrap interval $risklo–$riskhi).
+
+Six shared measurements differed jointly among the three call types (date-restricted PERMANOVA p=$q1p), but call type explained only $q1r2 of their variation. A classifier trained on these features had difficulty identifying single calls on new recording dates. Equally weighting spectrogram, amplitude-spectrum and envelope similarity gave acoustic ranges of **$isotonic_lo m** at a 0.50 threshold, in flat, modulated and two-voice order. At 0.70 the fitted order of the two longer-ranging types depended on the shape of the curve.
+
+A hierarchical conditional chain estimated eight group behavior patterns within the 60-second observation window. An Ising model provided a second estimate and conditional associations among behaviors. Both had lower joint log loss than a fixed ridge chain on the two date partitions examined. The difference between the two hierarchical models remained uncertain.
+
+We combined similarity with the positive behavioral benefit over a matched wave control. For eight birds, averaging context-specific scores over the observed activity mix gave median connected radii of **$rbase m**. A simulated 20% decrease in similarity reduced the medians to **$rloss m**. If behavior also contracted toward the wave response, they fell to **$rcontract m**. These estimates concern a predicted group and playback track under defined criteria. Field calibration requires simultaneous measurements of received sound, vessel noise and individual responses.
+
+**Keywords**  African penguin, acoustic fidelity, paired playback, blocked validation, hierarchical behavior model
+
+<div class="newpage"></div>
+
+## Contents
+
+| Section | Question | Main evidence |
+|---|---|---|
+| 1. Call structure | Which acoustic features distinguish the calls across recording dates? | Label permutations, effect sizes and out-of-date predictions |
+| 2. Acoustic propagation | How far do three aspects of the signal remain similar to the reference? | Seven held-out distances and uncertainty in threshold crossings |
+| 3. Paired playback | Does the group respond, which behaviors occur, and how long does it wait? | Experiment pairs, eight-state distributions, response intensity and restricted waiting times |
+| 4. Communication decisions | How do acoustic criteria, behavior and activity affect the estimated radius? | Matched contrasts, decision scores, Pareto frequencies and noise scenarios |
+| Field interpretation | What should be measured before setting a management distance? | Support at individual distances and an experimental design |
+
+### Study units
+
+Data01 supplies 108 natural calls from 16 recording dates. Data03–11 supplies nine transmission matrices with seven measured distances and three source exemplars per call type. Data02 supplies 139 paired playback trials from 12 dates and 28 natural tracks. The three experiments lack a common trial identifier. We transfer estimates across experiments at the level of call type and match the behavioral predictions on activity, distance and group size. Distances are in metres and times in seconds. Intervals are labeled at their point of use. The source data and experimental protocol are archived together. [Data release](https://zenodo.org/records/21376649)
+
+![Classification errors, acoustic range and validation of joint response models. Panel A shows random-forest counts, with shading by observed-class proportion. Panel B compares assumed-block ranges with conditional Weibull posterior intervals. Panel C compares new-track prediction on both date partitions.](fusion_release/results/fusion_evidence.png)
+
+<div class="newpage"></div>
+
+## 1. Call structure
+
+The production dataset contains 44 flat, 40 modulated and 24 two-voice calls. Duration, first fundamental frequency (F01), peak frequency and the 25th, 50th and 75th spectral percentiles were available across all three classes. The second fundamental and pulse rate were described where acoustically measurable. The three illustrative waveforms provide examples of call structure. One recording per type gives no independent estimate of audio-classification accuracy.
+
+Peak frequency was higher for flat than modulated calls (two-sided Mann–Whitney test with Holm correction, p=$peakp, rank-biserial effect $peakdelta). We tested the standardized six-dimensional feature space with Euclidean distances, shuffling labels only within recording date. For the primary dispersion test, distances to the observed class centroid were corrected by √[n/(n−1)] before restricted permutation. The following reconstruction accounts for three historical results.
+
+$versions
+
+The derived space replaces Q25 and Q75 with interquartile bandwidth and quartile asymmetry. The legacy calculation also recomputed unadjusted centroid distances after each shuffle. Only the first row describes the primary analysis. Its R² measures the fraction of variation associated with class. The limited effect explains why statistical evidence of a group difference can coexist with overlap among individual calls.
+
+### Cross-date identification
+
+The published five date folds were frozen by recording identifier. Each scaler learned its parameters on the training dates. We compared a training-frequency prior, ridge multinomial regression, shrinkage discriminant analysis and a fixed random forest. A supplementary multinomial logit used flat as the reference, N(0, 1.5²) intercept priors and N(0, 0.75²) standardized coefficient priors. Its posterior predictive probabilities were averaged before scoring.
+
+$classification
+
+The standardized modulated-versus-flat coefficient for peak frequency was $peakcoef (median and 95% credible interval). For F01, the two-voice-versus-flat coefficient was $f01coef. Spectral position therefore merits follow-up in received recordings. Linking a particular sender's peak frequency to a particular group's response would require a shared recording identifier.
+
+<div class="newpage"></div>
+
+## 2. Acoustic propagation
+
+For each call type and acoustic channel, we averaged the available correlations between a 1 m reference and received recordings at 4, 8, 16, 32, 64, 128 and 256 m. Let ȳₖ be a channel mean and nₖ its number of available correlations. The primary isotonic fit minimizes Σₖ nₖ(ȳₖ−μₖ)² subject to μ₁≥⋯≥μ₇ and interpolates linearly in log₂ distance. The composite F(d) is the arithmetic mean of the three fitted channel values. Equal weights leave the relative perceptual importance of the channels open.
+
+The hierarchical comparison uses μ(d)=a exp{−log(2)[(d−4)/h]ˢ}. Initial level and half-range partially pool across calls in each channel. Its likelihood operates on the logit of a cell mean. A three-parameter exponential with an asymptote supplies a simpler baseline. All three models were refitted on the same six training distances in each fold. The table gives MAE / RMSE for identical targets. Isotonic extrapolation at a held endpoint uses the nearest fitted level.
+
+$q2metrics
+
+Weibull had the smallest held-distance errors. Isotonic was retained as the empirical primary analysis because its crossings are tied to the neighboring measurements. We show their disagreement explicitly. R(τ) is the farthest distance in [4,256] with F(d)≥τ. The three thresholds represent working similarity requirements.
+
+$q2ranges
+
+The bracketed isotonic ranges are exact quantiles across ten assumed block configurations. The protocol has three exemplars per type, but the CSVs lack exemplar IDs. Taking each consecutive hundred rows as one block gives 27 ordered bootstrap outcomes and ten distinct count vectors. Even the least likely vector has mass 1/27, so these central 95% ranges span every configuration. Weibull brackets are conditional posterior intervals. In the strict tier the ordering of modulated and two-voice calls changes with the curve. Correlation alone cannot establish a hearing threshold or a frequency-specific cause of degradation.
+
+<div class="newpage"></div>
+
+## 3. Paired playback
+
+Within 60 s, 74 groups responded only to natural sound, two only to waves, 16 to both and 47 to neither. The exact McNemar p value was $mcnemar. A paired Bayesian four-cell model gave a risk difference of $bayesrisk percentage points. Visible response is a group-level endpoint; separate birds may raise their heads, call and approach within the same window.
+
+### Eight-state prediction
+
+Let H, V and A denote the three binary behaviors. The primary chain factors their joint probability as P(H|x)P(V|H,x)P(A|H,V,x). Each logit includes stimulus, activity, log(d/80), log(N/8), previous behaviors where applicable, a shared experimental-group intercept, and a natural-track intercept for call playback. Fixed coefficients have zero-centered normal priors, with standard deviations 0.65–2.0 by term. Group and track standard deviations have half-normal priors with scales 0.7 and 0.5. The order represents factorization, without imposing an observation-time ordering. In the published folds, adding stimulus-specific log-distance slopes to the fixed ridge chain changed joint log loss from $common to $interaction for H–V–A and increased it for all six orderings.
+
+The Ising alternative assigns each pattern probability proportional to exp(θᵀb+θᴴⱽHV+θᴴᴬHA+θⱽᴬVA). It estimates associations conditional on the third behavior. For two-voice playback to eight commuting birds at 100 m, its H–V conditional log odds ratio was $edge. The experiment cannot identify which bird initiated the association.
+
+$q3cv
+
+Loss is the mean negative log probability of the observed pattern; lower values are better. All metrics use predictions from held-out dates. “Reusable” conditions on a track only if it occurred in the training fold. New groups are integrated over in both columns. Of the 139 natural presentations, 113 on the published partition and 114 on the regenerated partition used a track that also occurred in training. The two partitions reassign 44 pairs even after matching fold labels. The fixed ridge chain and empirical baseline reverse order on log loss. For new tracks, the Ising-minus-hierarchical-chain differences were $diff_published and $diff_regenerated (paired bootstrap by date). We use the chain for matched contrasts and Ising for associations.
+
+<div class="newpage"></div>
+
+### Behavior, intensity and waiting time
+
+For eight commuting birds at 100 m, the following population-average posterior means give entire joint distributions. Columns are binary HVA patterns in that order. “Trials” counts actual trials of that stimulus and activity at 100 m, across group sizes.
+
+$patterns
+
+Four commuting groups heard modulated calls at 100 m, and none showed any behavior. The predicted probabilities at that condition borrow information from other groups and distances. The data release accompanying this paper reports exact group-size support as well.
+
+Response occurrence, the time of first observed behavior and total behavioral intensity describe different outcomes. If p is the probability of an event by 60 s and m is the mean first-event time conditional on an event, the restricted mean waiting time is pm+(1−p)60. For the chain's timing summaries we use pooled observed conditional means of $condmeans s for head raising, vocalizing and approaching. Their variation across conditions was weakly predicted. Nine latency values accompanying negative event flags were treated as non-events. The table gives chain probability / restricted mean in seconds. Zero observed events in a cell are retained in the last column.
+
+$latency
+
+A supplementary fixed-effect mixture-cure Weibull model separates susceptibility π from actual 60 s incidence π[1−Sᵤ(60)]. Its held-date conditional-time MAEs versus the training median, in seconds, were $mae. We retain it for sensitivity to censoring. The 60 s data only weakly constrain long-term susceptibility.
+
+<div class="newpage"></div>
+
+### Response intensity
+
+A hierarchical hurdle model estimates the probability of positive intensity and its zero-truncated negative-binomial distribution. Vocal counts are integer events. The duration models use the recorded integer seconds and account for the 60 s cap. The count model includes pre-playback calls. At 100 m, for eight commuting birds with zero pre-playback calls, posterior medians of unconditional expected intensities are as follows.
+
+$intensity
+
+For vocal counts, the negative-binomial and Poisson hurdle alternatives had held-date log losses of $countloss. The time and intensity models supplement the joint chain. Control approaches had no observed event, so a conditional observed time for that stimulus cannot be estimated.
+
+## 4. Communication decisions
+
+For a matched activity s, group size N and distance d, let u(b)=0.20H+0.35V+0.45A. The weights value orientation, contact and possible recruitment, respectively. They express a decision preference. Denote expected utility by U꜀=Σᵦu(b)P꜀(b|s,d,N), its matched excess over waves by ΔU=U꜀−U₀, and the communication score by **ACE=F꜀(d) max(0,ΔU)**. Signed differences are also reported. The recordings and playbacks are separate experiments, and a distance effect is already present in the behavioral model. ACE has no observed joint success probability for calibration.
+
+Each of 1,600 simulations selects a complete propagation curve and a behavioral parameter draw. For each draw we generate a new group's random intercept **once**, sharing it across the natural and wave stimuli. Natural-track intercepts are drawn separately; waves have none. The same draws apply across distances and activities. This estimates variation across future groups and natural stimuli. A secondary calculation integrates random effects before contrasting population-average responses.
+
+We evaluate each activity before taking the weighted average of its ACE, with weights 65/139 commuting, 38/139 searching and 36/139 after feeding. This preserves the positive-part rule when a call's gain changes sign between activities. For each draw, the radius is the last distance before the first failure of either F≥τ or ACE≥κ, on a common 5–200 m grid at 0.1 m steps. A zero denotes failure at the first evaluated distance; 200 m is right-censored if all points pass. The position of the first failure and the local sample support are retained.
+
+<div class="newpage"></div>
+
+### Matched radii and acoustic-loss scenarios
+
+The table uses a group of eight, the standardized activity mix and κ=0.08. The reference fidelity requirement is τ=0.50 and the strict requirement is 0.70. Entries are medians and central 95% simulation ranges. For isotonic transmission the ranges combine assumed-block sensitivity with behavioral posterior prediction. The Weibull comparison uses posterior predictive ranges conditional on the two models and new-group/new-track assumptions.
+
+$rtable
+
+The three baseline probabilities of failing at 5 m were $near. A lower endpoint of zero therefore carries a specific decision meaning. Radius estimates vary across possible groups, even when the median acoustic curve at short distance lies above the threshold.
+
+For fractional acoustic loss δ, F′=(1−δ)F. The acoustic-only scenario holds behavioral predictions fixed. In the contraction scenario the excess behavioral distribution moves toward waves by η=min{1, h(F′,τ)/h(F,0.50)}, with h(f,t)=logistic[(f−t)/0.06]. Every pattern probability is then P₀+η(P꜀−P₀). At 100 m, a 20% loss plus contraction changes the standardized any-response medians from $baseresponse to $lossresponse in flat/modulated/two-voice order. Thresholds, the logistic width and proportional losses are scenario assumptions.
+
+![Connected communication radii under matched criteria, predicted for new groups and natural tracks. The assumed-block ranges reflect variation in the choice of source exemplars as well as behavioral uncertainty.](fusion_release/results/q4_decision_figure.png)
+
+<div class="newpage"></div>
+
+### Ranking, trade-offs and field use
+
+The table compares eight birds at 100 m, baseline conditions and equal arithmetic acoustic weighting. Each cell lists flat / modulated / two-voice. P(best score) ranks all three ACE values with fractional credit for ties. A separate table gives eligibility, eligible winners and the probability that no call meets both criteria. Pareto membership requires that no other call match or improve all three objectives while strictly improving at least one: fidelity, signed net utility and net approach probability. Net approach also contributes to utility, so these objectives encode related preferences.
+
+$ctx
+
+In the standardized setting the three Pareto membership frequencies were $front100. Several calls can be non-dominated in one draw. The uncertainty in approach limits any claim of a unique recruitment signal. At 100 m there were five modulated-call trials across all activities and none in the searching subgroup. The projection for searching is consequently sensitive to the assumed common slope and to sharing information across activities.
+
+If a responding group has on average a fraction q of its N birds involved, the expected number participating is NqP(any). At N=8, q=0.50 and 100 m, the standardized median estimates were $participants birds. The result files also cover q=0.25 and 0.75; cells with Nq<1 are flagged because a responding group must contain at least one responder.
+
+### Validation and limits
+
+The primary independent verification reconstructs the input hashes, restricted permutation statistics, distance-fold predictions and equal-weight thresholds, experiment pairs and date membership, probability scores for all six chain orders and the matched decision calculation. All new classifier fits had maximum R-hat $q1rhat. The seven Weibull validation fits had maximum R-hat $q2rhat. Across 19 unique full or held-date joint-model fits, maximum R-hat was $q3rhat, minimum bulk / tail effective sample sizes were $q3ess / $q3tail and no divergent transitions were recorded. At representative distances the largest Monte Carlo standard error for a best-score frequency was $mcse percentage points; the maximum difference between two halves was $half points. These checks assess numerical precision and internal consistency. The 74 checks in the earlier reference package concern its own inputs, saved predictions and calculations.
+
+### Field interpretation
+
+Paired trials establish a natural-sound response above waves. Two-voice calls may sustain contact at distance; a recruitment advantage remains uncertain. Future trials should balance independent tracks, activity and distance, particularly 100–200 m, and jointly record received sound, vessel noise, sea state, individual identity and response timing. Comparisons before and after rerouting vessels or reducing high-speed passages at active foraging sites would help calibrate local disturbance limits.
+
+<div class="newpage"></div>
+
+## Appendix · Acoustic measurements
+
+Medians [first quartile, third quartile] and the number of measured calls are shown for each feature. F02 describes the second fundamental in two-voice calls. A missing pulse rate indicates that a pulse rate was not measured for that recording.
+
+$descriptive
+
+![Peak-frequency distributions in the production measurements and spectrograms of one illustrative recording for each call type. Each spectrogram is normalized to its own maximum.](fusion_release/results/q1_acoustic_figure.png)

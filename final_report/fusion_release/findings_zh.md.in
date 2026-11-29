@@ -1,0 +1,53 @@
+# 2026 APMCM C 题｜融合研究稿结果
+
+**自然叫声提高了企鹅群体在 60 秒内出现可见反应的概率。宽松保真度要求下，Two-voice 的传播距离较长；严格要求下，它与 Modulated 的顺序取决于衰减曲线。** 最终融合版使用原始六维声学特征、三通道等权算术保真度、分层条件链和相对海浪对照的 ACE。每个研究表格均由统一结果目录生成。[英文研究稿](Integrated_paper.pdf) · [逐段修订清单](fusion_release/方案逐段修订清单.md) · [复现说明](fusion_release/README.md)
+
+## 一　共享声学特征与日期外分类
+
+108 条叫声来自 16 个日期，Flat / Modulated / Two-voice 分别为 44 / 40 / 24 条。正式结果采用 Duration、F01、Fpeak、Q25、Q50、Q75，整体标准化后在日期内置换 4,999 次。PERMANOVA 的 p=$q1p、R²=$q1r2，PERMDISP 的 p=$q1disp。旧版本的置换次数、频谱变换和质心处理各有不同，三组数值已分别还原。
+
+$versions
+
+Flat 的峰频高于 Modulated，Holm 校正 p=$peakp、方向效应 δ=$peakdelta。锁定附件的五个录音日期折，随机森林对少数类 Two-voice 的召回仍低。多项贝叶斯回归以 Flat 为参考，每高一个标准差，Fpeak 对 Modulated 对数几率的系数为 $peakcoef，F01 对 Two-voice 的系数为 $f01coef，括号内为 95% 可信区间。F02、PulseRate 的结构性缺失未进入分类特征。[逐行折外预测](fusion_release/results/q1_classifier_predictions.csv) · [效应后验](fusion_release/results/q1_bayes_coefficients.csv)
+
+## 二　传播曲线、阈值和公平比较
+
+依次留出 4、8、16、32、64、128、256 米，在同样六个距离上重拟合三个模型。63 个声型×通道×距离单元上，保序、分层 Weibull、指数基线的 RMSE 为 **$q2rmses**。保序作为经验主曲线，Weibull 在留距预测上表现更好。两者在严格档的顺序差异保留在正文。
+
+| 曲线 | 0.50 阈值，Flat / Modulated / Two-voice（米） | 0.70 阈值，同顺序（米） |
+|---|---|---|
+| 等权保序 | $isotonic_lo | $isotonic_hi |
+| 等权 Weibull | $weibull_lo | $weibull_hi |
+
+每个声型仅三个基声，CSV 没有模板编号。把连续百行作为一块后，全部十个不同组合可精确枚举。保序的区间称为假定分块敏感性范围，Weibull 的区间以模型及其误差假设为条件。距离阈值描述声学相似度，企鹅的实际听阈仍需测量。[共同目标上的 MAE 与 RMSE](fusion_release/results/q2_cv_metrics.csv) · [阈值表](fusion_release/results/q2_ranges.csv)
+
+## 三　行为关联与预测能力
+
+139 对回放中，自然声与海浪引发响应 90 次与 18 次。配对响应增量为 **$risk 个百分点**，95% 配对 Bootstrap 区间 $risklo–$riskhi。中等规模的典型群取 8 只。条件链枚举 H、V、A 八状态，允许同群中不同个体在观察窗内做出不同行为。Ising 补充估计相互条件关联。
+
+下表两套日期折逐行固定，“可复用素材”仅在该自然声轨出现在训练折时使用已学声轨效应。其他自然声轨按新素材积分，海浪无自然声素材效应。
+
+$q3cv
+
+两套划分有 44/139 对改变测试折。岭链与经验基线发生排序翻转。新声轨下 Ising 减分层条件链的损失差，发布折为 $diff_published，重生折为 $diff_regenerated，括号为按日期重采样区间。因此以分层链提供成对预测，Ising 解释行为关联。本轮正式比较使用共同对数距离斜率。强度沿用 Hurdle 负二项，固定效应治愈 AFT 作为时延补充；正式时延表区分发生率、条件时延与 60 秒限制平均等待时间。[完整折表](fusion_release/results/q3_folds.csv) · [分情境时延和支持度](fusion_release/results/q3_chain_latency.csv) · [六链序复核](fusion_release/results/q3_order_scores.csv)
+
+## 四　同群、同情境的综合效能
+
+模型在每次抽样中固定同一新实验群的随机效应，分别预测自然叫声与海浪；自然声另有新声轨效应，所有距离和活动情境共享本次参数。使用抬头、发声、靠近的效用权重 (0.20,0.35,0.45)，计算带符号净增益 ΔU 及 ACE=F·max(0,ΔU)。先在每一活动情境中截取正收益并求 ACE，再按通行、搜索、摄食后 65/139、38/139、36/139 标准化。ACE 表示决策价值。
+
+以 N=8、κ=0.08 为例，在 5–200 米、0.1 米网格上从近端检查连续达标。
+
+| 情景 | 三类综合半径中位数，Flat / Modulated / Two-voice（米） |
+|---|---|
+| 基准保序，τ=0.50 | **$rbase** |
+| 基准 Weibull，τ=0.50 | $rwbase |
+| 保序，τ=0.70 | $rstrict |
+| Weibull，τ=0.70 | $rwstrict |
+| 保序，τ=0.50，声学保真度下降 20% | $rloss |
+| 同上且行为分布向海浪收缩 | $rcontract |
+
+主模型基准情景下，三类声型在 5 米即未达标的频率为 **$near**，故中央 95% 模拟范围的下端可能为 0。保序块与行为后验给出的是假定分块下、新群和新素材的联合预测敏感性范围。另列 Weibull 分支的模型条件后验预测范围和边际化的群体平均预测。旧附件的 84.7 / 133.6 / 169.7 米以及旧仓库通行场景的 70 / 130 / 150 米各自保留原定义。
+
+在标准化的 100 米条件下，三类声型居首频率为 $best100，进入 Pareto 前沿的频率为 $front100。三个目标分别为保真度、带符号的净效用和净靠近概率。全声型未达标的抽样单计。20% 声学损失加行为收缩时，至少一种行为的预测中位概率从 $baseresponse 降至 $lossresponse。若有群体响应时平均一半个体参与，基准期望参与数中位数为 $participants 只。没有实测船噪剂量，模拟降幅无法换算为分贝或法定避让距离。[含首个失效点与支持数的半径表](fusion_release/results/q4_radius_summary.csv) · [效能与 Pareto 表](fusion_release/results/q4_scenario_scores.csv)
+
+保护应用应优先补充 100–200 米的稀疏单元，同步记录接收声谱、船噪、海况、个体身份和行为发生时间。这样才能在觅食海域比较绕航或减少高速通过前后的效果。原参考包的 74 项一致性核验与本次融合版验算分别归档。[融合版独立验算](fusion_release/results/fusion_verification.json) · [原附件核验范围](融合方案/核验说明.md)

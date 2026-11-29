@@ -1,0 +1,18 @@
+{
+  "model": "chain",
+  "train_key": "591c594736b2c2e1",
+  "subset": "date_holdout",
+  "n_train": 222,
+  "seed": 5892067,
+  "chains": 4,
+  "warmup": 1000,
+  "samples_per_chain": 1000,
+  "rhat_max": 1.00553,
+  "bulk_ess_min": 609.996,
+  "tail_ess_min": 1130.44,
+  "divergences": 0,
+  "depth_limit": 0,
+  "source_sha256": "eb7da024191de9fd4745743cf23974693cf71859dfb49537ddfed214a8b503b9",
+  "data_sha256": "98dc90f963aeeb5659d40406b26c16aa8a800d0d7b8fd8fe839cbf53de10010f",
+  "posterior_file": "q3_posteriors/chain_591c594736b2c2e1.npz"
+}
