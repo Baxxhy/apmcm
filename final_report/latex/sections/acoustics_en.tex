@@ -120,6 +120,8 @@ In Figure~\ref{fig:signed_errors}, the largest positive errors cluster at the fa
 
 Across the seven held-distance posterior fits the largest \(\widehat R\) was 1.0047, minimum bulk ESS exceeded 1,031, minimum tail ESS exceeded 1,527 and there were no divergences. These diagnostics concern numerical sampling. Omitting measured distances tests prediction more directly, but gives seven folds in one experimental design rather than a new site or a separate set of source calls. Isotonic supplies locally anchored empirical threshold crossings; Weibull quantifies how a smooth extrapolation changes predictions and the inferred ranges.
 
+We use isotonic interpolation for empirical crossings between measured distances because it imposes monotonicity without specifying a decay law. Weibull supplies a smooth predictive comparison, particularly for held-out endpoints.
+
 \subsection{Recognition tiers and sensitivity of the ranking}\label{sec:propagation-ranges}
 
 We use \(\tau=0.50\) for potential recognition, 0.60 for an intermediate criterion and 0.70 for a stringent criterion. The effective acoustic range for type \(c\) is the farthest measured-domain distance at which \(F_c(d;w)\geq\tau\). A monotone fit has at most one terminal crossing. We search the 4--256~m grid in 0.1~m steps and interpolate across the final passing segment. The thresholds are working similarity requirements. Hearing or recognition probabilities were not measured at these crossings.
