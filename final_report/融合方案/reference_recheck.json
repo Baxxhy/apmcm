@@ -1,0 +1,330 @@
+{
+  "verified_csv_members": 11,
+  "reviewed_code_sha256": {
+    "run_c.py": "5691a66dfff246fb9c54fa4ea6b38992582a4b6f9c36ace1b8b7dd9e3a8f9fb3",
+    "acoustics.py": "f70b7f5f3c9dc7a2d50abdbfdc48dd9c6a20509af507fbd7090ee4a1a0953b1f",
+    "playback.py": "133d968e528a8f74dced3b23573d56aa4e1560cdc343e68cc743a76c57b7aee0",
+    "verify_c.py": "0f5f15997cd6358cb4ae75635ef3ef5bc074202d341b31547c5832381e1a03cd"
+  },
+  "archived_full_zip_sha256_claim": "8b052fae5ca7fdda39363fedf55afba4ec4557adea26d5fb81321437e06526c3",
+  "reconstructed_csv_container_sha256": "c1f05bad5638c98256997dcb50ef6f5447f1a86a8a3e9880abf13cce8f7b2124",
+  "archived_runtime": {
+    "python": "3.13.0",
+    "numpy": "2.4.4",
+    "pandas": "3.0.2",
+    "scipy": "1.18.0",
+    "sklearn": "1.9.0",
+    "matplotlib": "3.10.9"
+  },
+  "local_runtime": {
+    "python": "3.13.9",
+    "numpy": "2.1.0",
+    "pandas": "3.0.1",
+    "scipy": "1.16.3",
+    "sklearn": "1.8.0",
+    "matplotlib": "3.10.8"
+  },
+  "locked_cv_metric_max_error": 8.881784197001252e-16,
+  "reconstructed_run_checks": {
+    "status": "PASS",
+    "checks": 74,
+    "results": [
+      {
+        "check": "code SHA256 run_c.py",
+        "pass": true
+      },
+      {
+        "check": "code SHA256 acoustics.py",
+        "pass": true
+      },
+      {
+        "check": "code SHA256 playback.py",
+        "pass": true
+      },
+      {
+        "check": "outer archive SHA256",
+        "pass": true
+      },
+      {
+        "check": "input SHA256 Data1",
+        "pass": true
+      },
+      {
+        "check": "input SHA256 Data2",
+        "pass": true
+      },
+      {
+        "check": "input SHA256 Data3",
+        "pass": true
+      },
+      {
+        "check": "input SHA256 Data4",
+        "pass": true
+      },
+      {
+        "check": "input SHA256 Data5",
+        "pass": true
+      },
+      {
+        "check": "input SHA256 Data6",
+        "pass": true
+      },
+      {
+        "check": "input SHA256 Data7",
+        "pass": true
+      },
+      {
+        "check": "input SHA256 Data8",
+        "pass": true
+      },
+      {
+        "check": "input SHA256 Data9",
+        "pass": true
+      },
+      {
+        "check": "input SHA256 Data10",
+        "pass": true
+      },
+      {
+        "check": "input SHA256 Data11",
+        "pass": true
+      },
+      {
+        "check": "Q1 raw class sizes",
+        "pass": true
+      },
+      {
+        "check": "Q1 one OOF row per model and sample",
+        "pass": true
+      },
+      {
+        "check": "Q1 dates not split between folds",
+        "pass": true
+      },
+      {
+        "check": "Q1 probabilities sum to one",
+        "pass": true
+      },
+      {
+        "check": "Q1 confusion totals by model",
+        "pass": true
+      },
+      {
+        "check": "Q1 all training folds include all classes",
+        "pass": true
+      },
+      {
+        "check": "Q1 separate annotation rule agrees with source columns",
+        "pass": true
+      },
+      {
+        "check": "Q2 fused fidelity equals the three-channel mean",
+        "pass": true
+      },
+      {
+        "check": "Q2 fidelity monotone",
+        "pass": true
+      },
+      {
+        "check": "Q2 confidence-envelope order",
+        "pass": true
+      },
+      {
+        "check": "Q2 threshold order flat",
+        "pass": true
+      },
+      {
+        "check": "Q2 crossing reconstructs flat potential",
+        "pass": true
+      },
+      {
+        "check": "Q2 crossing reconstructs flat recognition",
+        "pass": true
+      },
+      {
+        "check": "Q2 crossing reconstructs flat reliable",
+        "pass": true
+      },
+      {
+        "check": "Q2 threshold order mod",
+        "pass": true
+      },
+      {
+        "check": "Q2 crossing reconstructs mod potential",
+        "pass": true
+      },
+      {
+        "check": "Q2 crossing reconstructs mod recognition",
+        "pass": true
+      },
+      {
+        "check": "Q2 crossing reconstructs mod reliable",
+        "pass": true
+      },
+      {
+        "check": "Q2 threshold order tv",
+        "pass": true
+      },
+      {
+        "check": "Q2 crossing reconstructs tv potential",
+        "pass": true
+      },
+      {
+        "check": "Q2 crossing reconstructs tv recognition",
+        "pass": true
+      },
+      {
+        "check": "Q2 crossing reconstructs tv reliable",
+        "pass": true
+      },
+      {
+        "check": "Q3 one natural and one control per expID",
+        "pass": true
+      },
+      {
+        "check": "Q3 independently reconstruct raw risks",
+        "pass": true
+      },
+      {
+        "check": "Q3 holdout pairs and dates stay together",
+        "pass": true
+      },
+      {
+        "check": "Q3 representative prediction coverage",
+        "pass": true
+      },
+      {
+        "check": "Q3 probabilities normalize",
+        "pass": true
+      },
+      {
+        "check": "Q3 non-response complement and restricted time reconstruction",
+        "pass": true
+      },
+      {
+        "check": "Q3 zero observed control approaches receive no conditional prediction",
+        "pass": true
+      },
+      {
+        "check": "Q4 complete scenario coverage",
+        "pass": true
+      },
+      {
+        "check": "Q4 valid response and fidelity values",
+        "pass": true
+      },
+      {
+        "check": "Q4 reconstruct radius flat reference",
+        "pass": true
+      },
+      {
+        "check": "Q4 reference probabilities match Q3 flat",
+        "pass": true
+      },
+      {
+        "check": "Q4 reconstruct radius flat threshold_060",
+        "pass": true
+      },
+      {
+        "check": "Q4 reconstruct radius flat threshold_070",
+        "pass": true
+      },
+      {
+        "check": "Q4 reconstruct radius flat fidelity_loss_05",
+        "pass": true
+      },
+      {
+        "check": "Q4 reconstruct radius flat fidelity_loss_10",
+        "pass": true
+      },
+      {
+        "check": "Q4 reconstruct radius flat fidelity_loss_15",
+        "pass": true
+      },
+      {
+        "check": "Q4 reconstruct radius flat fidelity_loss_20",
+        "pass": true
+      },
+      {
+        "check": "Q4 reconstruct radius mod reference",
+        "pass": true
+      },
+      {
+        "check": "Q4 reference probabilities match Q3 mod",
+        "pass": true
+      },
+      {
+        "check": "Q4 reconstruct radius mod threshold_060",
+        "pass": true
+      },
+      {
+        "check": "Q4 reconstruct radius mod threshold_070",
+        "pass": true
+      },
+      {
+        "check": "Q4 reconstruct radius mod fidelity_loss_05",
+        "pass": true
+      },
+      {
+        "check": "Q4 reconstruct radius mod fidelity_loss_10",
+        "pass": true
+      },
+      {
+        "check": "Q4 reconstruct radius mod fidelity_loss_15",
+        "pass": true
+      },
+      {
+        "check": "Q4 reconstruct radius mod fidelity_loss_20",
+        "pass": true
+      },
+      {
+        "check": "Q4 reconstruct radius tv reference",
+        "pass": true
+      },
+      {
+        "check": "Q4 reference probabilities match Q3 tv",
+        "pass": true
+      },
+      {
+        "check": "Q4 reconstruct radius tv threshold_060",
+        "pass": true
+      },
+      {
+        "check": "Q4 reconstruct radius tv threshold_070",
+        "pass": true
+      },
+      {
+        "check": "Q4 reconstruct radius tv fidelity_loss_05",
+        "pass": true
+      },
+      {
+        "check": "Q4 reconstruct radius tv fidelity_loss_10",
+        "pass": true
+      },
+      {
+        "check": "Q4 reconstruct radius tv fidelity_loss_15",
+        "pass": true
+      },
+      {
+        "check": "Q4 reconstruct radius tv fidelity_loss_20",
+        "pass": true
+      },
+      {
+        "check": "Q4 adversity does not increase radius flat",
+        "pass": true
+      },
+      {
+        "check": "Q4 adversity does not increase radius mod",
+        "pass": true
+      },
+      {
+        "check": "Q4 adversity does not increase radius tv",
+        "pass": true
+      },
+      {
+        "check": "Four rendered figures exist",
+        "pass": true
+      }
+    ]
+  }
+}
