@@ -1,4 +1,5 @@
 """Export one set of numeric cells to LaTeX with English and Chinese labels."""
+import csv
 import re
 import sys
 from pathlib import Path
@@ -84,6 +85,15 @@ def generate():
             assert len(row) == len(header)
             output.append(" & ".join(cell(v, False) for v in row) + r"\\")
         output += [r"\bottomrule\end{tabular}}", ""]
+    with (HERE.parent / "fusion_release/results/q1_univariate.csv").open() as source:
+        ranks = [row for row in csv.DictReader(source) if row["test"] == "KW"]
+    assert len(ranks) == 6 and len({r["feature"] for r in ranks}) == 6
+    output.append(r"\newcommand{\AcousticRankRows}{%")
+    for row in ranks:
+        data = [row["feature"], f"{float(row['statistic']):.3f}",
+                f"{float(row['holm']):.4f}", f"{float(row['day_holm']):.4f}"]
+        output.append(" & ".join(data) + r"\\")
+    output.append("}")
     (HERE / "tables.tex").write_text("\n".join(output), encoding="utf-8")
 
 
